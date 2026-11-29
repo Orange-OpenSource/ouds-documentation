@@ -20,3 +20,7 @@ history/
 
 # Local opencode config (per-user, not for remote)
 opencode.json
+
+# Brand files pending approval for publication (not committed for now, 2026-11-28)
+/skills/ouds-context/ouds-design.md
+/skills/ouds-context/or-voice.md
