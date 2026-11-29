@@ -1,0 +1,30 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "OUDS iOS",
+      "description": "Skills for working with the Orange Unified Design System iOS Swift Package.",
+      "skills": [
+        "ouds-ios-framework-usage",
+        "ouds-ios-components-actions",
+        "ouds-ios-components-content-display",
+        "ouds-ios-components-controls",
+        "ouds-ios-components-dialogs",
+        "ouds-ios-components-foundations",
+        "ouds-ios-components-indicators",
+        "ouds-ios-components-layouts",
+        "ouds-ios-components-navigations",
+        "ouds-ios-guide-figma-to-swift",
+        "ouds-ios-guide-migration",
+        "ouds-ios-guide-create-theme"
+      ]
+    },
+    {
+      "title": "OUDS iOS \u2014 contributors",
+      "description": "Skills for the OUDS iOS team maintaining the library.",
+      "skills": [
+        "ouds-ios-guide-tokenator-update"
+      ]
+    }
+  ]
+}

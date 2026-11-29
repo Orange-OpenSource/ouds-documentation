@@ -15,12 +15,13 @@
 # Comments after figma_ouds_key give the OUDS component name, for reading only.
 
 name: ouds-mapping
-version: 0.9.0
+version: 0.10.0
 updated: 2026-11-29
 status: draft
 source: skills/ouds-doctor/Component-mapping.md v0.2.0 (2026-10-04), converted to YAML
 
 changelog:
+  - "0.10.0 — 2026-11-29 — Restored from Component-mapping.md 0.2.1 (Hamza, 2026-11-03; lost in the conversion from 0.2.0), confirmed by Ben: One-i Pagination: Compact, Pagination: Standard and ODS Web Pagination → Navigation button; One-i Text input: Search → Text input (match close)."
   - "0.9.0 — 2026-11-29 — Reviewed by Ben: confirmed (match close) One-i Badge, Button, Navigation bar (iOS), Tab bar (iOS), Tag: Commercial, Heading 1-4, Body 1-2, Caption, ODS Web Tags, ODS Android Backdrop, ODS iOS Navigation Bars and Bars - tab; One-i Divider: 15px → Divider; ODS Android and ODS iOS Banner → Alert banner (was Alert message); One-i FAB (x2) → none; the five tabs rows (One-i Tabs equal / unequal, ODS Web, ODS Android, ODS iOS Segmented Control) → later, Line tabs in review; One-i Icon → Themed icons library (icon list to build); One-i Flag → OUDS Flag (ouds_id flag, same country code, 257 of 257)."
   - "0.8.0 — 2026-11-29 — Confirmed by Ben: One-i Card: Action → Action card; Card: Select and Card: Divider → Card; Chatbot text input (Compact / Full page / Window) → Chat input (match close); App Banner → none (Alert banner is not a match). Links removed from the file (given in the review), candidate_links kept for the rows to confirm."
   - "0.7.0 — 2026-11-29 — mapping_refresh.py: 4 new OUDS library component(s) (android-navigation-bar-material-2, android-navigation-bar-xr, android-system-navigation-bar, content-card-container); 2 row(s) to check; 0 row(s) lost candidates not in the Figma library."
@@ -378,10 +379,16 @@ libraries:
       match: none
     - name: "Pagination: Compact"
       figma_source_key: [dfb81556d983d633c6f886651c79dd8c8377814d]
-      match: none
+      match: close
+      figma_ouds_key: 2aede5b36a45cbc1075a89b50646813e09e73069   # Navigation button
+      ouds_id: navigation-button
+      properties: "previous / next as Navigation buttons, the position as a Label « 2 / 10 »; the page numbers have no OUDS equivalent"
     - name: "Pagination: Standard"
       figma_source_key: [7581bb9028bd5c195b56d53c42d2cd575e4c31fc]
-      match: none
+      match: close
+      figma_ouds_key: 2aede5b36a45cbc1075a89b50646813e09e73069   # Navigation button
+      ouds_id: navigation-button
+      properties: "previous / next as Navigation buttons, the position as a Label « 2 / 10 »; the page numbers have no OUDS equivalent"
     - name: "Price"
       figma_source_key: [ac9ba769400a4df397c52dac1a9e854860ef0eb4]
       match: none
@@ -414,7 +421,10 @@ libraries:
       match: none
     - name: "Text input: Search"
       figma_source_key: [60d02ef6f992e22f6c60506204d7017a5a20e6ec]
-      match: none
+      match: close
+      figma_ouds_key: da7d9af1f73f1bba110f73639c0aee74884a0039   # Text input
+      ouds_id: text-input
+      properties: "Leading icon = True with the search icon (a search field is a Text input)"
     - name: "Text input: Machine Readable Zone"
       figma_source_key: [d7a9381b47515fcf0f2bd8efcf02977094feaaa6]
       match: none
@@ -698,7 +708,10 @@ libraries:
       match: none
     - name: "Pagination"
       figma_source_key: [dd5701187b0d895f780615c9b21b3c8a0a1a0d99]
-      match: none
+      match: close
+      figma_ouds_key: 2aede5b36a45cbc1075a89b50646813e09e73069   # Navigation button
+      ouds_id: navigation-button
+      properties: "previous / next as Navigation buttons, the position as a Label « 2 / 10 »; the page numbers have no OUDS equivalent"
     - name: "Pagination Dots"
       figma_source_key: [d034b63ce15da2773602c6f1ddbc534cdc339817]
       match: none

@@ -1,8 +1,8 @@
 ---
 name: ouds-router
 description: Entry point for any request involving the Orange Unified Design System (OUDS) — design, code, Figma-to-code, migration, theming, accessibility, interface text, translation or questions — on Web, Android, iOS, Flutter or Figma. Load this first; it detects the intent, the platform and the installed OUDS version, then loads the Orange design context, the needed files from ouds-context and the matching platform skill.
-version: 0.3.0
-updated: 2026-11-28
+version: 0.4.0
+updated: 2026-11-29
 status: draft
 ---
 
@@ -67,6 +67,8 @@ Also load `ouds-context/or-voice.md` whenever the answer contains interface text
 
 When a skill is "not available yet", say so plainly and continue with `-usage` only. Never invent an API.
 
+Every platform skill starts with an "OUDS core — read first" block and leaves shared content to the core files (`ouds-context/ouds-platform-skill-contract.md`). The vocabulary skills (`understanding-ouds-android-vocabulary`, `ouds-ios-guide-vocabulary`, `ouds-flutter-vocabulary`) are replaced by `ouds-context/ouds-glossary.md`: never load them for definitions. Contributor skills (`ouds-ios-guide-tokenator-update`, `ouds-android` `maintenance/`) are for the OUDS team maintaining a library, not for product work.
+
 ## 7. Hand over
 
 Stay passive once the sources are loaded. Run again only if the platform, the version or the intent changes.
@@ -88,6 +90,7 @@ Stay passive once the sources are loaded. Run again only if the platform, the ve
 | `Ouds-versions.yaml` | Design status and version of each component on each platform — the only source for them |
 | `Ouds-links.md` | Links per component (OUDS Hub, changelog, design, md documentation, platform docs) |
 | `ouds-mapping.yaml` | Older libraries (One-i, ODS) → OUDS correspondences, by Figma component key |
+| `ouds-platform-skill-contract.md` | What a platform skill contains and leaves to the core; the standard "OUDS core" block; skill roles and audiences (for skill maintainers, not loaded to answer users) |
 
 ## Versioning
 
@@ -95,6 +98,7 @@ Every file starts with YAML front matter: `name`, `description`, `version` (semv
 
 ## Changelog
 
+- 0.4.0 — 2026-11-29 — Platform skills follow `ouds-platform-skill-contract.md` (OUDS core block); vocabulary skills replaced by the glossary; contributor skills named.
 - 0.3.0 — 2026-11-28 — Moved to `skills/SKILL.md` (was `skills/ouds-router/SKILL.md`); paths point to `ouds-context/`; migration intent uses `ouds-mapping.yaml`.
 - 0.2.0 — 2026-11-28 — Moved to `skills/ouds-router/` (was `skills/ouds-context/SKILL.md`), renamed `ouds-router`; paths point to `ouds-context/`; `ouds-a11y.md` and `ouds-l10n.md` replace `ouds-a11y-l10n-principles.md`; `Ouds-links.md` now in `ouds-context`.
 - 0.1.0 — 2026-11-28 — First version, from the ouds-router spec; adds the `content` intent.
