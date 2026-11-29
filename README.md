@@ -10,11 +10,13 @@ shows. The files are plain Markdown, YAML and JSON, readable by people and by AI
 | What | Where |
 |---|---|
 | Component documentation (one file per component) | [components/](components/) · [list by category](#components) |
-| Links to every component's documentation, design and code, per platform | [skills/ouds-doctor/Ouds-links.md](skills/ouds-doctor/Ouds-links.md) |
+| Links to every component's documentation, design and code, per platform | [skills/ouds-context/Ouds-links.md](skills/ouds-context/Ouds-links.md) |
 | Component versions in Figma and on each platform, with their design status | [skills/ouds-context/Ouds-versions.yaml](skills/ouds-context/Ouds-versions.yaml) |
 | Design tokens, per brand (tables and JSON) | [tokens/md/](tokens/md/) · [tokens/jsonl-ai/](tokens/jsonl-ai/) · [details](#design-tokens) |
 | Design token changelogs | [tokens/changelog/](tokens/changelog/) · [details](#token-changelogs) |
-| Older Orange libraries (One-i, ODS) mapped to OUDS | [skills/ouds-doctor/Component-mapping.md](skills/ouds-doctor/Component-mapping.md) |
+| Older Orange libraries (One-i, ODS) mapped to OUDS | [skills/ouds-context/ouds-mapping.yaml](skills/ouds-context/ouds-mapping.yaml) · [Component-mapping.md](skills/ouds-doctor/Component-mapping.md) (OUDS Doctor) |
+| Entry point for AI tools (which sources to load for a design, code, migration or accessibility request) | [skills/SKILL.md](skills/SKILL.md) |
+| Shared AI context: glossary, guardrails, accessibility, localisation, brands and themes, token architecture and grammar, components catalogue | [skills/ouds-context/](skills/ouds-context/) |
 | AI skills | [OUDS Doctor](skills/ouds-doctor/SKILL-ouds-doctor.md) · [OUDS Component Workshop](skills/ouds-component-workshop/SKILL-ouds-component-workshop.md) |
 | Research notes on agentic design systems | [agentic-ds-doc/](agentic-ds-doc/) |
 
