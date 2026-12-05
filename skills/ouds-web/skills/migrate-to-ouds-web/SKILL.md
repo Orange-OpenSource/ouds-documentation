@@ -14,8 +14,8 @@ This skill covers OUDS Web only. What every platform shares is written once in t
 | **When the task involves** | **Core file** |
 |---|---|
 | any OUDS answer: exact names, nothing invented, version check, links, language | `ouds-guardrails.md` |
-| which component to use, its options and design rules | `ouds-components-catalogue.md` → the component's OUDS Hub documentation |
-| whether a component exists on Web, its design status and version | `Ouds-versions.yaml` |
+| which component to use, its options and design rules | `ouds-components.yaml` → the component's OUDS Hub documentation (`hub.md`) |
+| whether a component exists on Web, its design status and version | `ouds-components.yaml` |
 | OUDS terms and their Web names | `ouds-glossary.md` |
 
 **Where the core files are:** in the `ouds-context/` folder of the OUDS router skill when it is installed (`npx skills add Orange-OpenSource/ouds-documentation`); otherwise at `https://raw.githubusercontent.com/Orange-OpenSource/ouds-documentation/main/skills/ouds-context/<file>` (token values: `https://raw.githubusercontent.com/Orange-OpenSource/ouds-documentation/main/tokens/jsonl-ai/`). If neither can be read, say so once and continue with this skill only; never fill the gap from memory or another design system.

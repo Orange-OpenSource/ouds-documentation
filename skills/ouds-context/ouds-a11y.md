@@ -1,8 +1,8 @@
 ---
 name: ouds-a11y
 description: Accessibility principles shared by every platform (target level, principles A1–A12, where each platform applies them). Localisation principles are in ouds-l10n.md.
-version: 0.3.0
-updated: 2026-11-28
+version: 0.3.1
+updated: 2026-12-03
 status: draft
 ---
 
@@ -14,12 +14,12 @@ status: draft
 | Role | Accessibility principles shared by every platform. Platform `-accessibility` skills add only the code that applies them. Localisation principles are in `ouds-l10n.md`. |
 | Loaded by | `ouds-router` (intent: accessibility, and with every code task), every platform `-accessibility` and `-usage` skill |
 | Generalises | Flutter `ouds-flutter-accessibility` § 1 (core rules), Web `getting-started/accessibility.md`, iOS component skills (VoiceOver, Dynamic Type, RTL), Android content descriptions |
-| Links to | `ouds-design.md` (brand contrasts, icon colors), `ouds-l10n.md` (localisation rules, including in code), `ouds-guardrails.md`, `ouds-components-catalogue.md` (component accessibility pages), [Orange accessibility guidelines](https://a11y-guidelines.orange.com/) |
+| Links to | `ouds-design.md` (brand contrasts, icon colors), `ouds-l10n.md` (localisation rules, including in code), `ouds-guardrails.md`, `ouds-components.yaml` (each component's md documentation), [Orange accessibility guidelines](https://a11y-guidelines.orange.com/) |
 
 ## 1. Target
 
 - **WCAG 2.2, level AA** at minimum on every platform. OUDS Web is designed for WCAG 2.2 A / AA / AAA and Section 508.
-- For each component, the **accessibility part of its md documentation** (link in `ouds-components-catalogue.md`), when present, is the reference. OUDS components ship with built-in semantics: don't duplicate them.
+- For each component, the **accessibility part of its md documentation** (path in `ouds-components.yaml`, field `hub.md`), when present, is the reference. OUDS components ship with built-in semantics: don't duplicate them.
 - The [Orange accessibility guidelines](https://a11y-guidelines.orange.com/) are the reference for anything OUDS doesn't cover.
 
 ## 2. Principles
@@ -63,6 +63,7 @@ status: draft
 
 ## Changelog
 
+- 0.3.1 — 2026-12-03 — Component md documentation found in `ouds-components.yaml` (replaces `ouds-components-catalogue.md`).
 - 0.3.0 — 2026-11-28 — Renamed `ouds-a11y.md` (was `ouds-a11y-l10n-principles.md`); localisation principles moved to `ouds-l10n.md` § 7.
 - 0.2.0 — 2026-11-28 — Points to md documentation; links ouds-design.md (brand contrasts) and ouds-l10n.md (language rules); Accessible orange contrast note; moved to ouds-context.
 - 0.1.0 — 2026-11-18 — First draft.

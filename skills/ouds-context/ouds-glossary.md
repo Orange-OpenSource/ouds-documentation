@@ -1,8 +1,8 @@
 ---
 name: ouds-glossary
 description: One shared definition of every OUDS term (tokens, themes, components, categories, families, statuses), with the matching API name per platform.
-version: 0.3.0
-updated: 2026-11-28
+version: 0.4.0
+updated: 2026-12-03
 status: draft
 ---
 
@@ -14,7 +14,7 @@ status: draft
 | Role | One shared definition of every OUDS term. Platform skills link here and only add their own API name. |
 | Loaded by | `ouds-router` (intents: code, question, design), every platform `-usage` skill, OUDS Doctor once it consumes the core |
 | Replaces | `understanding-ouds-android-vocabulary` (9 terms), `ouds-ios-guide-vocabulary` (16 terms), `ouds-flutter-vocabulary` (15 terms) |
-| Links to | `ouds-design.md`, `ouds-token-architecture.md`, `ouds-brands-themes.md`, `ouds-components-catalogue.md` |
+| Links to | `ouds-design.md`, `ouds-token-architecture.md`, `ouds-brands-themes.md`, `ouds-components.yaml` |
 
 ## How to use this file
 
@@ -28,11 +28,11 @@ status: draft
 |---|---|
 | **OUDS** | Orange Unified Design System: the shared design system for Orange and Sosh digital products, with a Figma library and 4 code libraries (Web, Android, iOS, Flutter). |
 | **OUDS Hub** | The public OUDS documentation site, `unified-design-system.orange.com` (built with zeroheight). **Note:** internal conversations and older files call it the **DSM**; DSM and OUDS Hub are the same thing. Always write **OUDS Hub**. |
-| **Component page** | The OUDS Hub page for a component. Its full content also exists in Markdown, the component's **md documentation**, in the `ouds-documentation` repository (link given per component in `Ouds-links.md` and `ouds-components-catalogue.md`). |
-| **Component category** | Top-level grouping of components on the OUDS Hub: Action, Content display, Control, Dialog, Indicator, Layout, Navigation. See `ouds-components-catalogue.md`. |
-| **Component family** | Group of related components inside a category, as in Figma and on the OUDS Hub. Example: the Button family holds Assistant button, Button, Expand button, Navigation button and Social button. "None" when a component belongs to no family. |
-| **Component status** | Design status of a component (WIP, EA, DEV, LIVE, DEPRECATED, NA). Values, definitions and each component's status are only in `Ouds-versions.yaml` (`design_status`). WIP, EA and DEV are previews: say so when you use them. |
-| **Availability** | Whether a component exists in a platform library. Given only in `Ouds-versions.yaml`: a version number (available), `not-available` (planned, not released yet), `not-applicable` (will not exist on that platform), or `draft` / `wip` / `review`. |
+| **Component page** | The OUDS Hub page for a component. Its full content also exists in Markdown, the component's **md documentation**, in the `ouds-documentation` repository (path given per component in `ouds-components.yaml`, field `hub.md`). |
+| **Component category** | Top-level grouping of components on the OUDS Hub: Action, Content display, Control, Dialog, Indicator, Layout, Navigation. Given per component in `ouds-components.yaml` (`category`); left out while the component is not on the OUDS Hub. |
+| **Component family** | Group of related components: the page of the component in the Figma Components library, given per component in `ouds-components.yaml` (`family`). Two exceptions: the mobile bars are in « iOS bars » or « Android bars », and the assistant components belong to their family on the OUDS Hub (Assistant button: Button; Assistant chat input: Chat input; Assistant icon: Icon). Example: the Button family holds Assistant button, Button, Expand button, Navigation button and Social button. A component alone on its library page has that page as family (Text input). |
+| **Component status** | Design status of a component (WIP, EA, DEV, LIVE, DEPRECATED, NA). Values, definitions and each component's status are only in `ouds-components.yaml` (`figma.status`). WIP, EA and DEV are previews: say so when you use them. |
+| **Availability** | Whether a component exists in a platform library. Given only in `ouds-components.yaml` (`version` under `web`, `android`, `ios`, `flutter`): a version number (available), `not-available` (planned, not released yet), `not-applicable` (will not exist on that platform), or `draft` / `wip` / `review`. |
 
 ## 2. Tokens
 
@@ -89,6 +89,7 @@ status: draft
 
 ## Changelog
 
+- 0.4.0 — 2026-12-03 — Component category, family, status, availability and md documentation now point to `ouds-components.yaml` (replaces `Ouds-versions.yaml`, `Ouds-links.md` and `ouds-components-catalogue.md`); family follows the Figma library page, with the bars and assistant exceptions.
 - 0.3.0 — 2026-11-28 — Component status and availability now point only to `Ouds-versions.yaml`.
 - 0.2.0 — 2026-11-28 — Status definitions (from Ouds-versions.yaml and ouds-design.md); category vs family terms; OUDS Hub everywhere with one DSM note; moved to ouds-context.
 - 0.1.0 — 2026-11-18 — First draft: merges the Android, iOS and Flutter vocabulary skills.

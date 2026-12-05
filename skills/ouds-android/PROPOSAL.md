@@ -10,7 +10,7 @@
 
 | **File** | **Change** |
 |---|---|
-| `skills/using-ouds-android/SKILL.md` | Adds the audience line, the "OUDS core — read first" block and a short Android version check (§ 0). Themes: purposes and rules point to `ouds-brands-themes.md` (class table kept). Tokens: tiers and rules point to `ouds-token-architecture.md`. Strings and content descriptions tagged L1 / A3. Components reference: design guidance → OUDS Hub, availability → `Ouds-versions.yaml`. Lists the Android skills that don't exist yet. |
+| `skills/using-ouds-android/SKILL.md` | Adds the audience line, the "OUDS core — read first" block and a short Android version check (§ 0). Themes: purposes and rules point to `ouds-brands-themes.md` (class table kept). Tokens: tiers and rules point to `ouds-token-architecture.md`. Strings and content descriptions tagged L1 / A3. Components reference: design guidance → OUDS Hub, availability → `ouds-components.yaml`. Lists the Android skills that don't exist yet. |
 | `skills/maintenance/update-skills-prompt.md` | Adds a "Core boundary" section; vocabulary steps now target `references/platform-terms.md`; shared content goes to a "To propose to the OUDS core" section of the report. |
 
 ## New file

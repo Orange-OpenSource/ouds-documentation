@@ -10,7 +10,7 @@
 
 | **File** | **Change** |
 |---|---|
-| `skills/ouds-ios-framework-usage/SKILL.md` | Adds the audience line, the "OUDS core — read first" block and a short iOS version check (§ 0). Themes: purposes point to `ouds-brands-themes.md`. Tokens: tiers point to `ouds-token-architecture.md`. RTL tagged L2. Component skills: design guidance → OUDS Hub, availability → `Ouds-versions.yaml`. New § 15 lists the other iOS skills (replaces the "When to load which skill" table of the vocabulary skill). |
+| `skills/ouds-ios-framework-usage/SKILL.md` | Adds the audience line, the "OUDS core — read first" block and a short iOS version check (§ 0). Themes: purposes point to `ouds-brands-themes.md`. Tokens: tiers point to `ouds-token-architecture.md`. RTL tagged L2. Component skills: design guidance → OUDS Hub, availability → `ouds-components.yaml`. New § 15 lists the other iOS skills (replaces the "When to load which skill" table of the vocabulary skill). |
 | `skills/ouds-ios-components-*/SKILL.md` (8 skills) | One "OUDS core" note under the title: design guidance, availability and accessibility principles come from the core; where to read them is in `ouds-ios-framework-usage`. |
 | `skills/ouds-ios-guide-figma-to-swift/SKILL.md` | OUDS core block (guardrails, grammar, tokens, glossary); path anatomy points to `ouds-figma-token-grammar.md`. |
 | `skills/ouds-ios-guide-create-theme/SKILL.md` | OUDS core block (guardrails, themes, tokens, glossary). |

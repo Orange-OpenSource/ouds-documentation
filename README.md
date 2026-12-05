@@ -10,8 +10,8 @@ shows. The files are plain Markdown, YAML and JSON, readable by people and by AI
 | What | Where |
 |---|---|
 | Component documentation (one file per component) | [components/](components/) · [list by category](#components) |
-| Links to every component's documentation, design and code, per platform | [skills/ouds-context/Ouds-links.md](skills/ouds-context/Ouds-links.md) |
-| Component versions in Figma and on each platform, with their design status | [skills/ouds-context/Ouds-versions.yaml](skills/ouds-context/Ouds-versions.yaml) |
+| Every component: design status, versions in Figma and on each platform, links to its documentation, design and code | [skills/ouds-context/ouds-components.yaml](skills/ouds-context/ouds-components.yaml) |
+| Other OUDS links (guidelines, tokens, tools) | [skills/ouds-context/ouds-resources.md](skills/ouds-context/ouds-resources.md) |
 | Design tokens, per brand (tables and JSON) | [tokens/md/](tokens/md/) · [tokens/jsonl-ai/](tokens/jsonl-ai/) · [details](#design-tokens) |
 | Design token changelogs | [tokens/changelog/](tokens/changelog/) · [details](#token-changelogs) |
 | Older Orange libraries (One-i, ODS) mapped to OUDS | [skills/ouds-context/ouds-mapping.yaml](skills/ouds-context/ouds-mapping.yaml) · [Component-mapping.md](skills/ouds-doctor/Component-mapping.md) (OUDS Doctor) |
@@ -71,7 +71,7 @@ Generated from the changelog tables of the [OUDS design tokens library](https://
 - The source of the design is the OUDS Figma libraries and each component's specification file. When a specification
   changes, the component's Markdown file is updated, its images are exported again, and its hub page is regenerated
   from the file as a draft that the OUDS team reviews before it is published.
-- `Ouds-links.md` and `Ouds-versions.yaml` are refreshed from the team's links sheet and from the platform
+- `ouds-components.yaml` and `ouds-resources.md` are refreshed from the Figma library, the team's links sheet and the platform
   documentation (Web, Android, iOS, Flutter).
 - Please do not edit the generated files by hand (token changelogs, component pages): open an issue or contact the
   OUDS team instead.

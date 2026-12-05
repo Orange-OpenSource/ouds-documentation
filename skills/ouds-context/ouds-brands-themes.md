@@ -1,6 +1,6 @@
 ---
 name: ouds-brands-themes
-description: OUDS brands and themes (Orange, Orange Compact, Sosh, Wireframe, White label): purpose, availability per platform and theme rules.
+description: OUDS brands and themes (Orange, Orange Compact, Sosh, Wireframe, White label) purpose, availability per platform and theme rules.
 version: 0.2.0
 updated: 2026-11-28
 status: draft
@@ -30,10 +30,10 @@ status: draft
 | **Theme** | **Brand** | **Use it for** |
 |---|---|---|
 | **Orange** | Orange | Default choice for most Orange products. |
-| **Orange Compact** | Orange | Information-dense interfaces (business tools, operational apps). Same colors, typography and logo as Orange, with tighter spaces and dimensions. |
+| **Orange Compact** | Orange | Information-dense interfaces (business tools, operational apps, internal services). Same colors, typography and logo as Orange, with tighter spaces and dimensions. |
 | **Sosh** | Sosh | Sosh products. |
-| **Wireframe** | none | Prototypes and mockups not tied to Orange or Sosh. Development and prototyping only, never in production for a brand. |
-| **White label** | none | White-label or grey-label branded apps, based on Wireframe with a few elements to customise. |
+| **Wireframe** | none | Prototypes and mockups not tied to a dedicated brand. Development and prototyping only, never in production for a brand. |
+| **White label** | none | White-label or grey-label branded apps, based on Wireframe with a few elements to customise and default OS font. |
 
 ## 3. Availability per platform
 

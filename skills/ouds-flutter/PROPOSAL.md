@@ -10,7 +10,7 @@
 
 | **File** | **Change** |
 |---|---|
-| `skills/ouds-flutter-framework-usage/SKILL.md` | Adds the audience line, the "OUDS core — read first" block and a short Flutter version check (§ 0). Themes: purposes point to `ouds-brands-themes.md`; theme config / tweak named with the glossary terms. Tokens: tiers point to `ouds-token-architecture.md`. Localizations tagged L1; accessibility points to `ouds-a11y.md`. Contributor steps marked *(OUDS Flutter repository)*. Components: design guidance → OUDS Hub, availability → `Ouds-versions.yaml`. New § 9 lists the other Flutter skills (replaces the vocabulary skill's table). |
+| `skills/ouds-flutter-framework-usage/SKILL.md` | Adds the audience line, the "OUDS core — read first" block and a short Flutter version check (§ 0). Themes: purposes point to `ouds-brands-themes.md`; theme config / tweak named with the glossary terms. Tokens: tiers point to `ouds-token-architecture.md`. Localizations tagged L1; accessibility points to `ouds-a11y.md`. Contributor steps marked *(OUDS Flutter repository)*. Components: design guidance → OUDS Hub, availability → `ouds-components.yaml`. New § 9 lists the other Flutter skills (replaces the vocabulary skill's table). |
 | `skills/ouds-flutter-accessibility/SKILL.md` | OUDS core block; each core rule mapped to the principle it implements (A1, A3–A7, A11, L1). |
 | `skills/ouds-flutter-figma-to-dart/SKILL.md` | OUDS core block; path anatomy points to `ouds-figma-token-grammar.md`. |
 | `skills/ouds-flutter-migration-guide/SKILL.md` | OUDS core block (with `ouds-mapping.yaml`); Material is only a migration source. |

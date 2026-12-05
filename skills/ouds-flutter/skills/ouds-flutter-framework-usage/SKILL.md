@@ -17,9 +17,9 @@ This skill covers OUDS Flutter only. What every platform shares is written once 
 | **When the task involves** | **Core file** |
 |---|---|
 | any OUDS answer: exact names, nothing invented, version check, links, language | `ouds-guardrails.md` |
-| which component to use, its options and design rules | `ouds-components-catalogue.md` → the component's OUDS Hub documentation |
-| whether a component exists on Flutter, its design status and version | `Ouds-versions.yaml` |
-| a link (OUDS Hub, Figma, Flutter documentation) | `Ouds-links.md` |
+| which component to use, its options and design rules | `ouds-components.yaml` → the component's OUDS Hub documentation (`hub.md`) |
+| whether a component exists on Flutter, its design status and version | `ouds-components.yaml` |
+| a link (OUDS Hub, Figma, Flutter documentation) | `ouds-components.yaml` (per component), `ouds-resources.md` (other links) |
 | token tiers, naming, values | `ouds-token-architecture.md`, `tokens/jsonl-ai/` |
 | brands, themes, theme rules | `ouds-brands-themes.md` |
 | accessibility principles (A1–A12) | `ouds-a11y.md` |
@@ -349,7 +349,7 @@ Every new component needs a demo screen in `app/lib/ui/components/<name>/` and m
 
 ## 7. Components
 
-These sections give the Flutter API. When to use a component and its design options are in its OUDS Hub documentation (`ouds-components-catalogue.md`); whether it is available on Flutter, in `Ouds-versions.yaml`.
+These sections give the Flutter API. When to use a component and its design options are in its OUDS Hub documentation (`hub.md` in `ouds-components.yaml`); whether it is available on Flutter, in `ouds-components.yaml`.
 
 **Index:** [Alert](#alert) [Avatar](#avatar) [Badge](#badge) [Bottom Sheet](#bottom-sheet) [Button](#button) [Checkbox / Switch / Radio](#checkbox--switch--radio-button) [Checkbox / Switch / Radio item](#checkbox--switch--radio-item) [Chips](#filter-chip--suggestion-chip) [Divider](#divider) [Flag](#flag) [Link](#link) [List item](#list-item) [Navigation Bar](#navigation-bar) [Progress indicator](#progress-indicator) [Tag](#tag) [Text inputs](#text-input--password--phone--pin-code) [Top bar](#top-bar--app-bar) [Typography](#typography)
 

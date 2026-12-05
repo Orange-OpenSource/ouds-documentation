@@ -15,9 +15,9 @@ This skill covers OUDS iOS only. What every platform shares is written once in t
 | **When the task involves** | **Core file** |
 |---|---|
 | any OUDS answer: exact names, nothing invented, version check, links, language | `ouds-guardrails.md` |
-| which component to use, its options and design rules | `ouds-components-catalogue.md` → the component's OUDS Hub documentation |
-| whether a component exists on iOS, its design status and version | `Ouds-versions.yaml` |
-| a link (OUDS Hub, Figma, iOS documentation) | `Ouds-links.md` |
+| which component to use, its options and design rules | `ouds-components.yaml` → the component's OUDS Hub documentation (`hub.md`) |
+| whether a component exists on iOS, its design status and version | `ouds-components.yaml` |
+| a link (OUDS Hub, Figma, iOS documentation) | `ouds-components.yaml` (per component), `ouds-resources.md` (other links) |
 | token tiers, naming, values | `ouds-token-architecture.md`, `tokens/jsonl-ai/` |
 | brands, themes, theme rules | `ouds-brands-themes.md` |
 | accessibility principles (A1–A12) | `ouds-a11y.md` |
@@ -493,7 +493,7 @@ VStack(spacing: 0) {
 
 ## 14. Component skills
 
-These skills give the iOS API. When to use a component and its design options are in its OUDS Hub documentation (`ouds-components-catalogue.md`); whether it is available on iOS, in `Ouds-versions.yaml`. Load the matching skill for the component family you need. Each family skill mirrors `OUDS/Core/Components/Sources/<Family>/` in the repo.
+These skills give the iOS API. When to use a component and its design options are in its OUDS Hub documentation (`hub.md` in `ouds-components.yaml`); whether it is available on iOS, in `ouds-components.yaml`. Load the matching skill for the component family you need. Each family skill mirrors `OUDS/Core/Components/Sources/<Family>/` in the repo.
 
 | Family | Skill | Components |
 |---|---|---|

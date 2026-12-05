@@ -1,8 +1,8 @@
 ---
 name: ouds-platform-skill-contract
 description: What an OUDS platform skill (Web, Android, iOS, Flutter) contains, what it leaves to the OUDS core files, the standard "OUDS core" block it starts with, and how it is maintained.
-version: 0.1.0
-updated: 2026-11-29
+version: 0.2.0
+updated: 2026-12-03
 status: draft
 ---
 
@@ -41,9 +41,9 @@ The OUDS skills work as one orchestration: the **OUDS router** (`skills/SKILL.md
 | The list of themes, what each is for, "one theme per product" | `ouds-brands-themes.md` |
 | What raw, semantic, composite and component tokens are | `ouds-token-architecture.md` |
 | How to read a Figma token path | `ouds-figma-token-grammar.md` |
-| When to use a component, its design options and rules | the component's OUDS Hub documentation, via `ouds-components-catalogue.md` |
-| Component design status, platform availability, version tables | `Ouds-versions.yaml` |
-| URLs to the OUDS Hub, Figma or other platforms | `Ouds-links.md` |
+| When to use a component, its design options and rules | the component's OUDS Hub documentation, via `ouds-components.yaml` (`hub.md`) |
+| The list of components, their category, family, design status, platform availability and versions | `ouds-components.yaml` |
+| URLs to the OUDS Hub, Figma or other platforms | `ouds-components.yaml` (per component), `ouds-resources.md` (everything else) |
 | Accessibility principles, WCAG targets, contrast ratios | `ouds-a11y.md` |
 | Writing, tone, translation rules; the "no hardcoded strings" principle | `or-voice.md`, `ouds-l10n.md` |
 | "Never invent", "say when it isn't documented", "use OUDS sources only" | `ouds-guardrails.md` |
@@ -64,8 +64,8 @@ This skill covers OUDS <Platform> only. What every platform shares is written on
 | **When the task involves** | **Core file** |
 |---|---|
 | any OUDS answer: exact names, nothing invented, version check, links, language | `ouds-guardrails.md` |
-| which component to use, its options and design rules | `ouds-components-catalogue.md` → the component's OUDS Hub documentation |
-| whether a component exists on <Platform>, its design status and version | `Ouds-versions.yaml` |
+| which component to use, its options and design rules | `ouds-components.yaml` → the component's OUDS Hub documentation (`hub.md`) |
+| whether a component exists on <Platform>, its design status and version | `ouds-components.yaml` |
 | … | … |
 
 **Where the core files are:** in the `ouds-context/` folder of the OUDS router skill when it is installed (`npx skills add Orange-OpenSource/ouds-documentation`); otherwise at `https://raw.githubusercontent.com/Orange-OpenSource/ouds-documentation/main/skills/ouds-context/<file>` (token values: `https://raw.githubusercontent.com/Orange-OpenSource/ouds-documentation/main/tokens/jsonl-ai/`). If neither can be read, say so once and continue with this skill only; never fill the gap from memory or another design system.
@@ -73,7 +73,7 @@ This skill covers OUDS <Platform> only. What every platform shares is written on
 **Precedence:** for OUDS <Platform> APIs, this skill is the reference. For design rules, availability, status, terms, accessibility and writing principles, the core is. If they disagree, say so and follow the core.
 ```
 
-Available rows (pick the ones the skill needs): guardrails, catalogue, versions, links, tokens, grammar, themes, a11y, l10n, glossary, mapping — see the platform skills for examples.
+Available rows (pick the ones the skill needs): guardrails, components, resources, tokens, grammar, themes, a11y, l10n, glossary, mapping — see the platform skills for examples.
 
 ## 5. Skill roles and audiences
 
@@ -96,7 +96,9 @@ The OUDS router maps each role to these names (`skills/SKILL.md` § 6). When a s
 2. **Generated sources.** OUDS Web skills are generated at each library release from `Orange-Boosted-Bootstrap/skills/` into `ouds-web-skills`; edit the source, never the published copy. The other platforms publish from their own `skills/` folder.
 3. **Principle ids.** Tag platform accessibility and localisation patterns with the core principle they implement (`A1`–`A12` in `ouds-a11y.md`, `L1`–`L5` in `ouds-l10n.md` § 7). When a platform documents a principle that was "—" in the core tables, tell the core maintainers so the cell can be filled.
 4. **Names and options.** Component and option names follow the OUDS Hub exactly (`ouds-guardrails.md` § 1). If the library API uses another name, show the API name in code and the OUDS name in text.
+5. **Categories.** Group components by the 7 OUDS Hub categories of `ouds-components.yaml` (Action, Content display, Control, Dialog, Indicator, Layout, Navigation); never keep a component list of your own. To do: the Android and iOS skills still group components their own way (actions, controls, dialogs, indicators, layouts, navigations, content display, foundations); align them on the 7 categories.
 
 ## Changelog
 
+- 0.2.0 — 2026-12-03 — Core rows point to `ouds-components.yaml` and `ouds-resources.md` (replace the catalogue, `Ouds-versions.yaml` and `Ouds-links.md`); maintenance rule 5: align the platform skills on the 7 OUDS Hub categories.
 - 0.1.0 — 2026-11-29 — First version: layers, content rules, the OUDS core block, roles and audiences, maintenance.

@@ -29,7 +29,7 @@ Identify and integrate into the skills all of the following changes:
 - A change that is true on every platform (a new theme's purpose, a term definition, a design rule, a component status) is **not** added here: report it as "to propose to the OUDS core" in the Step 5 report.
 - New Android-only terms go to `using-ouds-android/references/platform-terms.md`, never to a vocabulary skill.
 - Keep the "OUDS core — read first" block of `using-ouds-android/SKILL.md` as it is; only adjust its rows if the skill starts or stops needing a core file.
-- Component availability on Android is read from `ouds-context/Ouds-versions.yaml`; if a new component appears in the code but is `not-available` there, report the gap.
+- Component availability on Android is read from `ouds-context/ouds-components.yaml`; if a new component appears in the code but is `not-available` there, report the gap.
 
 ## SOURCES OF TRUTH (in priority order)
 

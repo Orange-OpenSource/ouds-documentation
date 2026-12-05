@@ -14,9 +14,9 @@ This skill covers OUDS Web only. What every platform shares is written once in t
 | **When the task involves** | **Core file** |
 |---|---|
 | any OUDS answer: exact names, nothing invented, version check, links, language | `ouds-guardrails.md` |
-| which component to use, its options and design rules | `ouds-components-catalogue.md` → the component's OUDS Hub documentation |
-| whether a component exists on Web, its design status and version | `Ouds-versions.yaml` |
-| a link (OUDS Hub, Figma, Web documentation) | `Ouds-links.md` |
+| which component to use, its options and design rules | `ouds-components.yaml` → the component's OUDS Hub documentation (`hub.md`) |
+| whether a component exists on Web, its design status and version | `ouds-components.yaml` |
+| a link (OUDS Hub, Figma, Web documentation) | `ouds-components.yaml` (per component), `ouds-resources.md` (other links) |
 | token tiers, naming, values | `ouds-token-architecture.md`, `tokens/jsonl-ai/` |
 | brands, themes, theme rules | `ouds-brands-themes.md` |
 | accessibility principles (A1–A12) | `ouds-a11y.md` |
@@ -185,7 +185,7 @@ Always pin `<version>` to a specific release (e.g. `1.4.0`) rather than leaving 
 
 ### Components
 
-These pages give the OUDS Web markup and classes. When to use a component, and its design options, are in its OUDS Hub documentation (`ouds-components-catalogue.md`); names and options in the markup follow it exactly.
+These pages give the OUDS Web markup and classes. When to use a component, and its design options, are in its OUDS Hub documentation (`hub.md` in `ouds-components.yaml`); names and options in the markup follow it exactly.
 
 - [Alerts](references/components/alerts.md) - Alert messages and inline alerts
 - [Badges](references/components/badges.md) - Badge indicators
@@ -219,7 +219,7 @@ These pages give the OUDS Web markup and classes. When to use a component, and i
 
 The OUDS Web documentation site has placeholder ("Coming soon") pages for the following components — **no OUDS Web-specific markup, classes, or design guidance exists for them yet**: `accordion`, `card`, `carousel`, `close-button`, `collapse`, `local-navigation`, `nav-tab`, `navbar`, `offcanvas`, `pagination`, `popover`, `progress`, `quantity-selector`, `range`, `scrollspy`, `spinner`, `stepped-process`, `sticker`, `title-bar`, `toast`, `tooltip`.
 
-Whether a component is planned or released on OUDS Web is in `Ouds-versions.yaml` (`web_version`); this list only says the OUDS Web documentation has no markup for it yet.
+Whether a component is planned or released on OUDS Web is in `ouds-components.yaml` (`web.version`); this list only says the OUDS Web documentation has no markup for it yet.
 
 If a task requires one of these, **tell the user it isn't documented in OUDS Web yet** instead of guessing markup or falling back to plain Bootstrap classes (OUDS Web's class names, tokens, and structure regularly diverge from Bootstrap, so a Bootstrap fallback would likely be wrong).
 

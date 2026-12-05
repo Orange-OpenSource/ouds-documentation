@@ -1,26 +1,27 @@
 # OUDS component mapping — older Orange libraries → OUDS
 # For each component of an older library (One-i, ODS Web, ODS Android, ODS iOS): its Figma component keys
 # (figma_source_key) and, when one exists, the OUDS component that replaces it: its Figma component key
-# (figma_ouds_key) and its Ouds-versions id (ouds_id, written by mapping_links.py).
-# The OUDS component behind a key (id, name, design status, versions) is in Ouds-versions.yaml (field figma_ids).
-# Component status is never written here: read it in Ouds-versions.yaml.
+# (figma_ouds_key) and its id in ouds-components.yaml (ouds_id, written by mapping_links.py).
+# The OUDS component behind a key (id, name, design status, versions, links) is in ouds-components.yaml (field figma.id).
+# Component status is never written here: read it in ouds-components.yaml (figma.status).
 #
 # match:      same | close (options differ) | partial | check (to confirm) | none (no OUDS equivalent yet)
 #             | later (put aside: headers / footers being built, native components)
 # properties: property / value correspondence, older → OUDS
-# candidates: OUDS components of the Figma library (Ouds-versions.yaml records with figma_ids) added since the
+# candidates: OUDS components of the Figma library (ouds-components.yaml records with a figma.id) added since the
 #             last review that may replace this component — to confirm
 #             with the OUDS team, then set figma_ouds_key and match, and remove candidates / review_note
 #             (candidate_links: the candidates' Figma components, to compare; gone once the row is confirmed).
 # Comments after figma_ouds_key give the OUDS component name, for reading only.
 
 name: ouds-mapping
-version: 0.10.0
-updated: 2026-11-29
+version: 0.10.1
+updated: 2026-12-03
 status: draft
 source: skills/ouds-doctor/Component-mapping.md v0.2.0 (2026-10-04), converted to YAML
 
 changelog:
+  - "0.10.1 — 2026-12-03 — Header comments point to ouds-components.yaml (replaces Ouds-versions.yaml); no row changed."
   - "0.10.0 — 2026-11-29 — Restored from Component-mapping.md 0.2.1 (Hamza, 2026-11-03; lost in the conversion from 0.2.0), confirmed by Ben: One-i Pagination: Compact, Pagination: Standard and ODS Web Pagination → Navigation button; One-i Text input: Search → Text input (match close)."
   - "0.9.0 — 2026-11-29 — Reviewed by Ben: confirmed (match close) One-i Badge, Button, Navigation bar (iOS), Tab bar (iOS), Tag: Commercial, Heading 1-4, Body 1-2, Caption, ODS Web Tags, ODS Android Backdrop, ODS iOS Navigation Bars and Bars - tab; One-i Divider: 15px → Divider; ODS Android and ODS iOS Banner → Alert banner (was Alert message); One-i FAB (x2) → none; the five tabs rows (One-i Tabs equal / unequal, ODS Web, ODS Android, ODS iOS Segmented Control) → later, Line tabs in review; One-i Icon → Themed icons library (icon list to build); One-i Flag → OUDS Flag (ouds_id flag, same country code, 257 of 257)."
   - "0.8.0 — 2026-11-29 — Confirmed by Ben: One-i Card: Action → Action card; Card: Select and Card: Divider → Card; Chatbot text input (Compact / Full page / Window) → Chat input (match close); App Banner → none (Alert banner is not a match). Links removed from the file (given in the review), candidate_links kept for the rows to confirm."
@@ -31,7 +32,7 @@ changelog:
   - "0.3.0 — 2026-11-28 — Converted to YAML (was Component-mapping.md). OUDS components referenced by Figma key; status column removed (Ouds-versions.yaml only); none / later / check rows re-checked against the components added since 2026-10-04 (candidates)."
   - "0.2.0 — 2026-10-04 — Component-mapping.md, used by OUDS Doctor."
 
-# Ouds-versions ids already reviewed against this file (mapping_refresh.py compares with it).
+# ouds-components ids already reviewed against this file (mapping_refresh.py compares with it).
 known_components: [accordion-card-item, accordion-list-item, accordion-qa, action-card-container, alert-banner, alert-message, android-app-bar, android-navigation-bar-horizontal-items, android-navigation-bar-material-2, android-navigation-bar-vertical-items, android-navigation-bar-xr, android-search-bar, android-search-view-full-screen, android-search-view-modal, android-status-bar, android-system-navigation-bar, android-tool-bar, assistant-button, assistant-chat-input, assistant-icon, badge, badge-count, badge-icon, breadcrumb, bubble, bullet-list, button, categorical-tag, chat-input, checkbox, checkbox-item, circular-progress-indicator, content-card-container, divider, expand-button, expand-filter-chip, expand-link, filter-chip, fullscreen-dialog, inline-alert, input-tag, interactive-icon, ios-18-navigation-bar-navigation-bar-ipad-multitasking-compact-size-class, ios-18-navigation-bar-navigation-bar-ipad-regular-size-class, ios-18-navigation-bar-navigation-bar-iphone-compact-size-class, ios-18-system-bar-home-indicator, ios-18-system-bar-status-bar-ipad, ios-18-system-bar-status-bar-iphone, ios-18-tab-bar-tab-bar-ipad, ios-18-tab-bar-tab-bar-iphone-compact-size-class, ios-18-tab-bar-tab-bar-iphone-regular-size-class, ios-26-navigation-bar-toolbar-top-ipad, ios-26-navigation-bar-toolbar-top-iphone, ios-26-navigation-bar-toolbar-top-sheet, ios-26-system-bar-home-indicator, ios-26-system-bar-status-bar-and-menu-bar-ipad, ios-26-system-bar-status-bar-iphone, ios-26-tab-bar-tab-bar-ipad, ios-26-tab-bar-tab-bar-iphone, ios-tool-bar-bottom, linear-progress-indicator, link, modal-backdrop, modal-dialog, navigation-button, navigation-card-item, navigation-list-item, password-input, phone-number-input, pin-code-input, quantity-input, radio-button, radio-button-item, select-input, side-sheet, skeleton, social-button, static-card-item, static-list-item, status-icon, suggestion-chip, switch, switch-item, tabs, tag, text-area, text-input, toast, typography-body, typography-code, typography-display, typography-heading, typography-label]
 
 libraries:

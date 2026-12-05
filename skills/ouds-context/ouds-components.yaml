@@ -1,0 +1,2911 @@
+# OUDS components
+# Every component of the OUDS Components library ([OUDS Lib] Components library, Figma file QtOWrH1m3RHOAkfyy0XFil): its
+# category and family, its documentation (OUDS Hub page, changelog, Markdown file), its Figma component, its design status, and
+# its version and developer page on Web, Android, iOS and Flutter. The one place for component statuses, versions and links.
+#
+# How to use this file
+# - Look a component up by id or name before proposing or using it. A component that is not listed here is not an OUDS
+#   component, or not in the library yet: say so, never invent one.
+# - Before using or coding a component, read its figma.status and the version of the target platform: a design that is not
+#   released (WIP, or a version below 1.0.0) is never presented as available; not-available on a platform means planned there.
+# - For design guidance (definition, anatomy, when to use, do / don't, accessibility), read the Markdown file of hub.md.
+# - Take every link from this file, never build one; share the short link when there is one (see Links below).
+# - Use component, category and family names exactly as written here. ouds-mapping.yaml points to these records by id (ouds_id)
+#   and by Figma key (figma.id); ouds-resources.md holds the OUDS links that are not components.
+#
+# Fields of a component
+#   id          unique; lower case with hyphens; the id of ouds-mapping.yaml (ouds_id) and of the md files' front matter
+#   name        as in the Figma library
+#   category    OUDS Hub category: Action, Content display, Control, Dialog, Indicator, Layout, Navigation
+#   family      the page of the component in the Figma library; two exceptions: the bars are « iOS bars » and « Android bars »,
+#               and the assistant components take their family on the OUDS Hub (Assistant button: Button…)
+#   hub         short, url: the OUDS Hub page · changelog_short, changelog_url: its changelog · md: the Markdown file
+#   figma       id: the Figma component key(s) · status: WIP | EA (early access) | DEV | LIVE | DEPRECATED | NA (outside the status
+#               timeline) · version: the design version · short, url: the component in the library
+#   web, android, ios, flutter
+#               version: the version released on that platform · short, url: its developer documentation
+#   note        free text: a decision on the record (who, when)
+#   A bar (iOS bars, Android bars) carries the links of the section it belongs to (the iOS 18 Tab Bar iPad: the Hub page, md section
+#   and developer pages of the Tab bar).
+#
+# Values
+#   version     "1.2.0" (always quoted) · not-available: planned, not released yet · not-applicable: does not exist there ·
+#               draft | wip | review: work in progress
+#   url         an address · not-available: no page yet · not-applicable: no such page for this component. Always written.
+#   short       the oran.ge / r.orange.fr short link of url, the one to share and to show; url is where it leads today. When a
+#               redirection changes, url changes, short never does. Left out when there is none (as changelog_short).
+#   hub.md      a path in the ouds-documentation repository: page https://github.com/Orange-OpenSource/ouds-documentation/blob/main/<path>,
+#               raw file https://raw.githubusercontent.com/Orange-OpenSource/ouds-documentation/main/<path>
+#   Always written: the five versions, figma.status and every url. Left out when empty: short, changelog_short, figma.id (nothing
+#   published), category (not on the Hub yet), note. A temporary link is not recorded until its page is released.
+#
+# What is listed
+#   One record per component of the Figma library, its variants included (each iOS 18 / iOS 26 bar, each Android navigation bar).
+#   A component in the works is listed once it has a page in the library; the others stay out until then.
+#
+# How this file is maintained
+#   - Figma: id, status and version from the library (component_versions.py, library_status.py); family from the library pages.
+#   - Versions: from the Web, Android, iOS and Flutter version pages (component_versions.py refresh).
+#   - Links: from the short-links sheet, each destination resolved (ouds_links.py).
+#   - The platform skills and OUDS Doctor read this file; they never keep their own component list.
+#   - Each change: version (major: format, minor: records, patch: values), updated, and a line in the changelog at the end.
+
+name: ouds-components
+version: 2.0.0
+updated: 2026-12-03
+
+components:
+  - id: accordion-card-item
+    name: Accordion card item
+    category: Content display
+    family: Accordion
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-accordion-card-item
+      url: https://unified-design-system.orange.com/472794e18/p/973567-accordion-card-item
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-accordion-card-item_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/973567-accordion-card-item/b/3237bd/t/076fc7e886
+      md: components/accordion_card_item/accordion_card_item.md
+    figma:
+      id: [7fec7f66ad0c7f4dad94149facacb6fdd8b3b629]
+      status: EA
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-design-accordion-card-item
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=102249-40798
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: accordion-list-item
+    name: Accordion list item
+    category: Content display
+    family: Accordion
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-accordion-list-item
+      url: https://unified-design-system.orange.com/472794e18/p/09ae46-accordion-list-item
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-accordion-list-item_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/09ae46-accordion-list-item/b/286ff6/t/b7ae894cca
+      md: components/accordion_list_item/accordion_list_item.md
+    figma:
+      id: [20f527bc8561b29ac1ccb7257ec8f8e92de4f33e]
+      status: EA
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-design-accordion-list-item
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=101610-21765
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: accordion-qa
+    name: Accordion Q&A
+    category: Content display
+    family: Accordion
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-accordion-qa
+      url: https://unified-design-system.orange.com/472794e18/p/19ee91-accordion-qa
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-accordion-qa_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/19ee91-accordion-qa/b/9490a4/t/178a42a6d4
+      md: components/accordion_qa/accordion_qa.md
+    figma:
+      id: [7f21f76fb4d10ac1d5b959860fb51f5810acb4b5]
+      status: EA
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-accordion-qa
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=102249-41336
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: action-card-container
+    name: Action card
+    category: Content display
+    family: Card
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-action-card
+      url: https://unified-design-system.orange.com/472794e18/p/7538ba-action-card-container
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-action-card_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/7538ba-action-card-container/b/346773/t/423775fa8e
+      md: components/action_card_container/action_card_container.md
+    figma:
+      id: [ff71181f0bb1887bdb1c3f8656efcdacf19541db]
+      status: DEV
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-action-card
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=128768-104537
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: alert-banner
+    name: Alert banner
+    category: Dialog
+    family: Alert
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-alert-banner
+      url: https://unified-design-system.orange.com/472794e18/p/603312-alert-banner
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-alert-banner_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/603312-alert-banner/b/85e4b8/t/e877c7d569
+      md: components/alert_banner/alert_banner.md
+    figma:
+      id: [81d91bfbe9332af25b826a8e265dcc83bf0173cd]
+      status: DEV
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-alert-banner
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=114023-23526
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: alert-message
+    name: Alert message
+    category: Dialog
+    family: Alert
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-alert-message
+      url: https://unified-design-system.orange.com/472794e18/p/70b9f4-alert-message
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-alert-message_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/70b9f4-alert-message/b/347a2f/t/1fce70331d
+      md: components/alert_message/alert_message.md
+    figma:
+      id: [506707b6311231662528570fef8f442ec48d1ea5]
+      status: LIVE
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-design-alert-message
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=82210-17752
+    web:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-web-alert-message
+      url: https://web.unified-design-system.orange.com/orange/docs/components/alerts/#alert-message
+    android:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-android-alert-message
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-alert-message.html
+    ios:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-ios-alert-message
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsalertmessage/
+    flutter:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-alert-message
+      url: https://flutter.unified-design-system.orange.com/components_alert_ouds_alert_message/OudsAlertMessage-class.html
+  - id: android-app-bar
+    name: Android App bar
+    category: Navigation
+    family: Android bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-android-app-bar
+      url: https://unified-design-system.orange.com/472794e18/p/62f93c-navigation-bars--android/b/92e8c7
+      changelog_url: not-applicable
+      md: components/navigation_bar_android/navigation_bar_android.md#app-bar
+    figma:
+      id: [4946c237a3a4afaad98726b66f04ad5e1c2c332b, fb3d6e3e6ba744dd2f10ab71a2878e8fb2deca44, a8c0affca1fa82a4126fd8d9850624b88289b155]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-android-bars
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-12441
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-android-app-bar
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-top-app-bar.html
+    ios:
+      version: not-applicable
+      url: not-applicable
+    flutter:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-top-bar
+      url: https://flutter.unified-design-system.orange.com/components_top_bar_ouds_top_bar/
+  - id: android-navigation-bar-horizontal-items
+    name: Android - Navigation bar (Horizontal items)
+    category: Navigation
+    family: Android bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-android-navigation-bar
+      url: https://unified-design-system.orange.com/472794e18/p/62f93c-navigation-bars--android
+      changelog_url: not-applicable
+      md: components/navigation_bar_android/navigation_bar_android.md#navigation-bar
+    figma:
+      id: [1abc062a0f78ad1044b0fde986f7e2ab926c98f8]
+      status: DEV
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-android-bars
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-12441
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-android-navigation-bar
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-navigation-bar.html
+    ios:
+      version: not-applicable
+      url: not-applicable
+    flutter:
+      version: not-available
+      short: https://r.orange.fr/r/S-ouds-flutter-bottom-navigation
+      url: https://flutter.unified-design-system.orange.com/components_navigation_ouds_bottom_bar/OudsBottomBar-class.html
+  - id: android-navigation-bar-material-2
+    name: Android - Navigation bar (Material 2)
+    category: Navigation
+    family: Android bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-android-navigation-bar
+      url: https://unified-design-system.orange.com/472794e18/p/62f93c-navigation-bars--android
+      changelog_url: not-applicable
+      md: components/navigation_bar_android/navigation_bar_android.md#navigation-bar
+    figma:
+      id: [1ef3c4efa212c8fb131cb6a43ca770d6bfd2e508]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-android-bars
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-12441
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-android-navigation-bar
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-navigation-bar.html
+    ios:
+      version: not-applicable
+      url: not-applicable
+    flutter:
+      version: not-available
+      short: https://r.orange.fr/r/S-ouds-flutter-bottom-navigation
+      url: https://flutter.unified-design-system.orange.com/components_navigation_ouds_bottom_bar/OudsBottomBar-class.html
+  - id: android-navigation-bar-vertical-items
+    name: Android - Navigation bar (Vertical items)
+    category: Navigation
+    family: Android bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-android-navigation-bar
+      url: https://unified-design-system.orange.com/472794e18/p/62f93c-navigation-bars--android
+      changelog_url: not-applicable
+      md: components/navigation_bar_android/navigation_bar_android.md#navigation-bar
+    figma:
+      id: [34ebaaf31ff0d5c50e1d1db8a73620fa357f3fbc]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-android-bars
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-12441
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-android-navigation-bar
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-navigation-bar.html
+    ios:
+      version: not-applicable
+      url: not-applicable
+    flutter:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-bottom-navigation
+      url: https://flutter.unified-design-system.orange.com/components_navigation_ouds_bottom_bar/OudsBottomBar-class.html
+  - id: android-navigation-bar-xr
+    name: Android - Navigation bar (XR)
+    category: Navigation
+    family: Android bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-android-navigation-bar
+      url: https://unified-design-system.orange.com/472794e18/p/62f93c-navigation-bars--android
+      changelog_url: not-applicable
+      md: components/navigation_bar_android/navigation_bar_android.md#navigation-bar
+    figma:
+      id: [1a77acbe3827364a9a54736b0226bdb878df83c9]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-android-bars
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-12441
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-android-navigation-bar
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-navigation-bar.html
+    ios:
+      version: not-applicable
+      url: not-applicable
+    flutter:
+      version: not-available
+      short: https://r.orange.fr/r/S-ouds-flutter-bottom-navigation
+      url: https://flutter.unified-design-system.orange.com/components_navigation_ouds_bottom_bar/OudsBottomBar-class.html
+  - id: android-search-bar
+    name: Android - Search bar
+    category: Navigation
+    family: Android bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-android-app-bar
+      url: https://unified-design-system.orange.com/472794e18/p/62f93c-navigation-bars--android/b/92e8c7
+      changelog_url: not-applicable
+      md: components/navigation_bar_android/navigation_bar_android.md#app-bar
+    figma:
+      id: [6d4367eb47d090ddf2c60ff02afd0bb117ee9beb]
+      status: EA
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-android-bars
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-12441
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-available
+      short: https://r.orange.fr/r/S-ouds-android-app-bar
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-top-app-bar.html
+    ios:
+      version: not-applicable
+      url: not-applicable
+    flutter:
+      version: not-available
+      short: https://r.orange.fr/r/S-ouds-flutter-top-bar
+      url: https://flutter.unified-design-system.orange.com/components_top_bar_ouds_top_bar/
+  - id: android-search-view-full-screen
+    name: Android - Search view full-screen
+    category: Navigation
+    family: Android bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-android-app-bar
+      url: https://unified-design-system.orange.com/472794e18/p/62f93c-navigation-bars--android/b/92e8c7
+      changelog_url: not-applicable
+      md: components/navigation_bar_android/navigation_bar_android.md#app-bar
+    figma:
+      id: [7d592abc8954a41399f125a3051ff691ccaa01df]
+      status: EA
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-android-bars
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-12441
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-available
+      short: https://r.orange.fr/r/S-ouds-android-app-bar
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-top-app-bar.html
+    ios:
+      version: not-applicable
+      url: not-applicable
+    flutter:
+      version: not-available
+      short: https://r.orange.fr/r/S-ouds-flutter-top-bar
+      url: https://flutter.unified-design-system.orange.com/components_top_bar_ouds_top_bar/
+  - id: android-search-view-modal
+    name: Android - Search view modal
+    category: Navigation
+    family: Android bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-android-app-bar
+      url: https://unified-design-system.orange.com/472794e18/p/62f93c-navigation-bars--android/b/92e8c7
+      changelog_url: not-applicable
+      md: components/navigation_bar_android/navigation_bar_android.md#app-bar
+    figma:
+      id: [0156055ec4f5ad5587c6caa4d3d2ac72a11eab50]
+      status: EA
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-android-bars
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-12441
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-available
+      short: https://r.orange.fr/r/S-ouds-android-app-bar
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-top-app-bar.html
+    ios:
+      version: not-applicable
+      url: not-applicable
+    flutter:
+      version: not-available
+      short: https://r.orange.fr/r/S-ouds-flutter-top-bar
+      url: https://flutter.unified-design-system.orange.com/components_top_bar_ouds_top_bar/
+  - id: android-status-bar
+    name: Android Status bar
+    category: Navigation
+    family: Android bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-android-status-bar
+      url: https://unified-design-system.orange.com/472794e18/p/62f93c-navigation-bars--android/b/68bea8
+      changelog_url: not-applicable
+      md: components/navigation_bar_android/navigation_bar_android.md#status-bar
+    figma:
+      id: [ea5448f1b64b437381f882eb1e0d159f7fe6b38a, 0c1c02bcdebfd7e4543937d7e52a524bc082b6ee]
+      status: EA
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-android-bars
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-12441
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-available
+    ios:
+      version: not-applicable
+      url: not-applicable
+    flutter:
+      version: not-applicable
+      url: not-applicable
+  - id: android-system-navigation-bar
+    name: Android System navigation bar
+    category: Navigation
+    family: Android bars
+    hub:
+      url: https://unified-design-system.orange.com/472794e18/p/62f93c-navigation-bars--android
+      changelog_url: not-applicable
+      md: components/navigation_bar_android/navigation_bar_android.md#system-navigation-bar
+    figma:
+      id: [5d5e91b96f32a1631f6d529de7007ea880f6de22]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-android-bars
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-12441
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-applicable
+      url: not-applicable
+    flutter:
+      version: not-available
+      url: not-available
+  - id: android-tool-bar
+    name: Android Tool bar
+    category: Navigation
+    family: Android bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-android-tool-bar
+      url: https://unified-design-system.orange.com/472794e18/p/62f93c-navigation-bars--android/b/23f813
+      changelog_url: not-applicable
+      md: components/navigation_bar_android/navigation_bar_android.md#toolbar
+    figma:
+      id: [9840ffd48c0d6eb29ae8abbba283dea9b33c8905, af1bb9d32c0002cc5c9c79c8842ad7589330490e, 4182e58b07784aadd61430b6f6063dcd0d46026a, f850c3fc6a9b0e0cd62e2ca5b5eb188e2a39fa9b]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-android-bars
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-12441
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-applicable
+      url: not-applicable
+    flutter:
+      version: not-available
+      url: not-available
+  - id: assistant-button
+    name: Assistant button
+    category: Action
+    family: Button
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-assistant-button
+      url: https://unified-design-system.orange.com/472794e18/p/9150b9-assistant-button
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-assistant-button_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/9150b9-assistant-button/b/10d2d3/t/5238425012
+      md: components/assistant_button/assistant_button.md
+    figma:
+      id: [6b4d8843b009087cedb4de2e0b60d3cbeee54308]
+      status: DEV
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-design-assistant-button
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=102761-26500
+    web:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-web-assistant-button
+      url: https://web.unified-design-system.orange.com/orange/docs/components/buttons/#assistant-button
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: assistant-chat-input
+    name: Assistant chat input
+    category: Control
+    family: Chat input
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-assistant-chat-input
+      url: https://unified-design-system.orange.com/472794e18/p/51be80-assistant-chat-input
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-assistant-chat-input_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/51be80-assistant-chat-input/b/72bbe7/t/b72af28777
+      md: components/assistant_chat_input/assistant_chat_input.md
+    figma:
+      id: [fc3ffb677864059e52c2fcaf27bfb3773191833d]
+      status: EA
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-assistant-chat-input
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=126559-60303
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: assistant-icon
+    name: Assistant icon
+    category: Action
+    family: Icon
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-assistant-icon
+      url: https://unified-design-system.orange.com/472794e18/p/43338d-assistant-icon
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-assistant-icon_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/43338d-assistant-icon/b/10d2d3/t/5238425012
+      md: components/assistant_icon/assistant_icon.md
+    figma:
+      id: [932734c2165741e6fee849d3be8ceaab544af721]
+      status: DEV
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-assistant-icon
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=106372-16079
+    web:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-web-assistant-icon
+      url: https://web.unified-design-system.orange.com/orange/docs/components/icons/#assistant-icon
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: badge
+    name: Badge
+    category: Indicator
+    family: Badge
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-badge
+      url: https://unified-design-system.orange.com/472794e18/p/50d529-badge
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-badge_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/50d529-badge/b/10d2d3/t/b979a979ae
+      md: components/badge/badge.md
+    figma:
+      id: [998cdefb107bd31a2ad0dc714d3252502c8983fc]
+      status: LIVE
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-design-badge
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=57238-29333
+    web:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-web-badge
+      url: https://web.unified-design-system.orange.com/docs/components/badge/
+    android:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-android-badge
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-badge.html
+    ios:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-ios-badge
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgestandard/
+    flutter:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-badge
+      url: https://flutter.unified-design-system.orange.com/components_badge_ouds_badge/OudsBadge-class.html
+  - id: badge-count
+    name: Badge count
+    category: Indicator
+    family: Badge
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-badge-count
+      url: https://unified-design-system.orange.com/472794e18/p/382bb4-badge-count
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-badge-count_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/382bb4-badge-count/b/10d2d3/t/4474a42d4f
+      md: components/badge_count/badge_count.md
+    figma:
+      id: [3035eb38e3425416099eceee96428e83ac6d5c75]
+      status: LIVE
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-design-badge-count
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=59680-76565
+    web:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-web-badge-count
+      url: https://web.unified-design-system.orange.com/orange/docs/components/badges/#badge---count
+    android:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-android-badge-count
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-badge.html
+    ios:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-ios-badge-count
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgecount/
+    flutter:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-badge-count
+      url: https://flutter.unified-design-system.orange.com/components_badge_ouds_badge/OudsBadge-class.html
+  - id: badge-icon
+    name: Badge icon
+    category: Indicator
+    family: Badge
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-badge-icon
+      url: https://unified-design-system.orange.com/472794e18/p/58b2f2-badge-icon
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-badge-icon_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/58b2f2-badge-icon/b/10d2d3/t/5877916fe9
+      md: components/badge_icon/badge_icon.md
+    figma:
+      id: [b76db2425f7e14396ce2692c2d7cef6c78bdd7e1]
+      status: LIVE
+      version: "1.3.0"
+      short: https://r.orange.fr/r/S-ouds-design-badge-icon
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=59680-76848
+    web:
+      version: "1.3.0"
+      short: https://r.orange.fr/r/S-ouds-web-badge-icon
+      url: https://web.unified-design-system.orange.com/orange/docs/components/badges/#badge---icon
+    android:
+      version: "1.3.0"
+      short: https://r.orange.fr/r/S-ouds-android-badge-icon
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-badge.html
+    ios:
+      version: "1.3.0"
+      short: https://r.orange.fr/r/S-ouds-ios-badge-icon
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbadgeicon/
+    flutter:
+      version: "1.3.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-badge-icon
+      url: https://flutter.unified-design-system.orange.com/components_badge_ouds_badge/OudsBadge-class.html
+  - id: breadcrumb
+    name: Breadcrumb
+    category: Navigation
+    family: Breadcrumb
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-breadcrumb
+      url: https://unified-design-system.orange.com/472794e18/p/775908-breadcrumb
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-breadcrumb_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/775908-breadcrumb/b/927796/t/93c9a5e706
+      md: components/breadcrumb/breadcrumb.md
+    figma:
+      id: [f2656ab46d1104d25d7c6f96691b120ed11baf81]
+      status: DEV
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-design-breadcrumb
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=56310-67914
+    web:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-web-breadcrumb
+      url: https://web.unified-design-system.orange.com/orange/docs/components/breadcrumb/
+    android:
+      version: not-available
+      url: not-applicable
+    ios:
+      version: not-available
+      url: not-applicable
+    flutter:
+      version: not-available
+      url: not-applicable
+  - id: bubble
+    name: Bubble
+    family: Bubble
+    hub:
+      url: not-available
+      changelog_url: not-available
+      md: not-available
+    figma:
+      id: [5b391a0bc20ba0be66e1be3812e5ac5abd9edb4b]
+      status: NA
+      version: "0.1.0"
+      url: not-available
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: bullet-list
+    name: Bullet list
+    category: Content display
+    family: Bullet list
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-bullet-list
+      url: https://unified-design-system.orange.com/472794e18/p/49e7bf-bullet-list
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-bullet-list_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/49e7bf-bullet-list/b/65cd54/t/93c9a5e706
+      md: components/bullet_list/bullet_list.md
+    figma:
+      id: [e904cfb339cb94d7e2ecb113f945f2d2d310a172]
+      status: DEV
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-design-bullet-list
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=58210-176725
+    web:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-web-bullet-list
+      url: https://web.unified-design-system.orange.com/docs/components/bullet-list/
+    android:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-android-bullet-list
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-bullet-list.html
+    ios:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-ios-bullet-list
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbulletlist/
+    flutter:
+      version: not-available
+      url: not-applicable
+  - id: button
+    name: Button
+    category: Action
+    family: Button
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-button
+      url: https://unified-design-system.orange.com/472794e18/p/689c55-button
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-button_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/689c55-button/b/934d6e/t/6a5e5d661a
+      md: components/button/button.md
+    figma:
+      id: [4616cd237e834c1d101f7e2d603b1196e22168e0, 9d38320f41279f60039ece671436cd50f08d6425]
+      status: LIVE
+      version: "3.4.0"
+      short: https://r.orange.fr/r/S-ouds-design-button
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=61394-167792
+    web:
+      version: "3.4.0"
+      short: https://r.orange.fr/r/S-ouds-web-button
+      url: https://web.unified-design-system.orange.com/docs/components/buttons/
+    android:
+      version: "3.4.0"
+      short: https://r.orange.fr/r/S-ouds-android-button
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-button.html
+    ios:
+      version: "3.4.0"
+      short: https://r.orange.fr/r/S-ouds-ios-button
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbutton/
+    flutter:
+      version: "3.4.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-button
+      url: https://flutter.unified-design-system.orange.com/components_button_ouds_button/OudsButton-class.html
+  - id: categorical-tag
+    name: Categorical tag
+    category: Indicator
+    family: Tag
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-categorical-tag
+      url: https://unified-design-system.orange.com/472794e18/p/09aabb-categorical-tag
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-categorical-tag_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/09aabb-categorical-tag/b/63b94c/t/71bf9399bc
+      md: components/categorical_tag/categorical_tag.md
+    figma:
+      id: [d9a3e91a4cea407c077ec7153f89259627dc4564]
+      status: DEV
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-categorical-tag
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=119320-29502
+    web:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-web-categorical-tag
+      url: https://web.unified-design-system.orange.com/orange/docs/components/tags/#categorical-tag
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-ios-categorical-tag
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscategoricaltag/
+    flutter:
+      version: not-available
+      url: not-available
+  - id: chat-input
+    name: Chat input
+    category: Control
+    family: Chat input
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-chat-input
+      url: https://unified-design-system.orange.com/472794e18/p/932482-chat-input
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-chat-input_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/932482-chat-input/b/1017a5/t/39b69209fd
+      md: components/chat_input/chat_input.md
+    figma:
+      id: [8a78006007ff9d42659f856928c77c3e788ec74f]
+      status: EA
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-chat-input
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=126558-47001
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: checkbox
+    name: Checkbox
+    category: Control
+    family: Checkbox
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-checkbox
+      url: https://unified-design-system.orange.com/472794e18/p/23f1c1-checkbox
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-checkbox_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/23f1c1-checkbox/b/460045/t/93c9a5e706
+      md: components/checkbox/checkbox.md
+    figma:
+      id: [ea338697133122a7d34438b7b9d4a5a1d2912f9e]
+      status: LIVE
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-design-checkbox
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=57321-91690
+    web:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-web-checkbox
+      url: https://web.unified-design-system.orange.com/docs/components/checkbox/
+    android:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-android-checkbox
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-checkbox-item.html
+    ios:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-ios-checkbox
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxpicker/
+    flutter:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-checkbox
+      url: https://flutter.unified-design-system.orange.com/components_checkbox_ouds_checkbox_item/OudsCheckboxItem-class.html
+  - id: checkbox-indeterminate
+    name: Checkbox Indeterminate
+    category: Control
+    family: Checkbox
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-checkbox
+      url: https://unified-design-system.orange.com/472794e18/p/23f1c1-checkbox
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-checkbox_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/23f1c1-checkbox/b/460045/t/93c9a5e706
+      md: components/checkbox/checkbox.md
+    figma:
+      status: LIVE
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-design-checkbox
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=57321-91690
+    web:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-web-checkbox
+      url: https://web.unified-design-system.orange.com/docs/components/checkbox/
+    android:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-android-checkbox
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-checkbox-item.html
+    ios:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-ios-checkbox
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxpicker/
+    flutter:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-checkbox
+      url: https://flutter.unified-design-system.orange.com/components_checkbox_ouds_checkbox_item/OudsCheckboxItem-class.html
+  - id: checkbox-item
+    name: Checkbox item
+    category: Control
+    family: Checkbox
+    hub:
+      url: not-available
+      changelog_url: not-available
+      md: components/checkbox-item/checkbox-item.md
+    figma:
+      id: [97b1af5c3b0bb33d4d475c647b73a1878f6e9aba]
+      status: LIVE
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-design-checkbox-item
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=127729-4672
+    web:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-web-checkbox-item
+      url: https://web.unified-design-system.orange.com/orange/docs/components/checkboxes/#checkbox-item
+    android:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-android-checkbox-item
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-checkbox-item.html
+    ios:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-ios-checkbox-item
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxpicker
+    flutter:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-checkbox-item
+      url: https://flutter.unified-design-system.orange.com/components_checkbox_ouds_checkbox_item/OudsCheckboxItem-class.html
+  - id: checkbox-item-indeterminate
+    name: Checkbox Item Indeterminate
+    category: Control
+    family: Checkbox
+    hub:
+      url: not-available
+      changelog_url: not-available
+      md: components/checkbox-item/checkbox-item.md
+    figma:
+      status: LIVE
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-design-checkbox-item
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=127729-4672
+    web:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-web-checkbox-item
+      url: https://web.unified-design-system.orange.com/orange/docs/components/checkboxes/#checkbox-item
+    android:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-android-checkbox-item
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-checkbox-item.html
+    ios:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-ios-checkbox-item
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxpicker
+    flutter:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-checkbox-item
+      url: https://flutter.unified-design-system.orange.com/components_checkbox_ouds_checkbox_item/OudsCheckboxItem-class.html
+  - id: circular-progress-indicator
+    name: Circular progress indicator
+    category: Indicator
+    family: Progress indicator
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-circular-progress-indicator
+      url: https://unified-design-system.orange.com/472794e18/p/710f96-circular-progress-indicator
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-circular-progress-indicator_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/710f96-circular-progress-indicator/b/728eb9/t/93c9a5e706
+      md: components/circular_progress_indicator/circular_progress_indicator.md
+    figma:
+      id: [70b749264f76fb8dbdd746423896fead5ad02aa0]
+      status: DEV
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-design-circular-progress-indicator
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=108077-5924
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-android-circular-progress-indicator
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-circular-progress-indicator.html
+    ios:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-ios-circular-progress-indicator
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscircularprogressindicator/
+    flutter:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-circular-progress-indicator
+      url: https://flutter.unified-design-system.orange.com/components_progress_indicator_ouds_progress_indicator/OudsCircularProgressIndicator-class.html
+  - id: content-card-container
+    name: Card
+    category: Content display
+    family: Card
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-content-card
+      url: https://unified-design-system.orange.com/472794e18/p/78792d-content-card-container
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-content-card_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/78792d-content-card-container/b/656c01/t/0014b5a994
+      md: components/content_card_container/content_card_container.md
+    figma:
+      id: [ff0b957c0577ca9e88d7684724c2af4f887173ef]
+      status: DEV
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-content-card
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=128768-105225
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: divider
+    name: Divider
+    category: Layout
+    family: Divider
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-divider
+      url: https://unified-design-system.orange.com/472794e18/p/629e1b-divider
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-divider_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/629e1b-divider/b/75c6d9/t/93c9a5e706
+      md: components/divider/divider.md
+    figma:
+      id: [97df65d19cfc1a82123f2f733b7ee2192a8a0517]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-divider
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=58046-380546
+    web:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-web-divider
+      url: https://web.unified-design-system.orange.com/docs/components/divider/
+    android:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-android-divider
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-horizontal-divider.html
+    ios:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-ios-divider
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudshorizontaldivider/
+    flutter:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-divider
+      url: https://flutter.unified-design-system.orange.com/components_divider_ouds_divider/OudsDivider-class.html
+  - id: expand-button
+    name: Expand button
+    category: Action
+    family: Button
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-expand-button
+      url: https://unified-design-system.orange.com/472794e18/p/638d33-expand-button
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-expand-button_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/638d33-expand-button/b/934d6e/t/9b0d6fe4a1
+      md: components/expand_button/expand_button.md
+    figma:
+      id: [8ade9dd01e68221a7b51d5a03a02e7c5985a891b]
+      status: DEV
+      version: "3.3.0"
+      short: https://r.orange.fr/r/S-ouds-design-expand-button
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=75001-98817
+    web:
+      version: "3.3.0"
+      short: https://r.orange.fr/r/S-ouds-web-expand-button
+      url: https://web.unified-design-system.orange.com/orange/docs/components/buttons/#expand-button
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: expand-filter-chip
+    name: Filter chip expand
+    category: Control
+    family: Chip
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-expand-filter-chip
+      url: https://unified-design-system.orange.com/472794e18/p/868595-filterchip-expand
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-expand-filter-chip_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/868595-filter-chip-expand/b/3821c5/t/fe4a3adde1
+      md: components/filter_chip_expand/filter_chip_expand.md
+    figma:
+      id: [696f52ec183458b99a893a08ef7fe28ae2047ec8]
+      status: EA
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-design-expand-filter-chip
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=58894-15411
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: expand-link
+    name: Expand link
+    category: Navigation
+    family: Link
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-expand-link
+      url: https://unified-design-system.orange.com/472794e18/p/340239-expand-link
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-expand-link_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/340239-expand-link/b/10d2d3/t/5238425012
+      md: components/expand_link/expand_link.md
+    figma:
+      id: [4b8049b206e3e650f4d7b0f6de7bae00c8a7941f, 0aea6daa38c82740c6c043d233920f354b7c1b52]
+      status: DEV
+      version: "2.5.0"
+      short: https://r.orange.fr/r/S-ouds-design-expand-link
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=75001-98284
+    web:
+      version: "2.5.0"
+      short: https://r.orange.fr/r/S-ouds-web-expand-link
+      url: https://web.unified-design-system.orange.com/orange/docs/components/links/#expand-link
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: filter-chip
+    name: Filter chip
+    category: Control
+    family: Chip
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-filter-chip
+      url: https://unified-design-system.orange.com/472794e18/p/159c52-filter-chip
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-filter-chip_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/159c52-filter-chip/b/2337a3/t/13910caaf2
+      md: components/filter_chip/filter_chip.md
+    figma:
+      id: [c78b4065ab408717070ff0c5b837daf1fe6c9a6b]
+      status: LIVE
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-design-filter-chip
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=60056-7204
+    web:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-web-filter-chip
+      url: https://web.unified-design-system.orange.com/orange/docs/components/chips/#filter-chip
+    android:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-android-filter-chip
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-filter-chip.html
+    ios:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-ios-filter-chip
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsfilterchip/
+    flutter:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-filter-chip
+      url: https://flutter.unified-design-system.orange.com/components_chip_ouds_filter_chip/OudsFilterChip-class.html
+  - id: flag
+    name: Flag
+    family: Flag
+    hub:
+      url: not-available
+      changelog_url: not-available
+      md: not-available
+    figma:
+      status: NA
+      version: "1.0.0"
+      url: not-available
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: fullscreen-dialog
+    name: Fullscreen dialog
+    category: Dialog
+    family: Modal
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-fullscreen-dialog
+      url: https://unified-design-system.orange.com/472794e18/p/897ed9-fullscreen-dialog
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-fullscreen-dialog_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/897ed9-fullscreen-dialog/b/416db6/t/5efb528007
+      md: components/fullscreen_dialog/fullscreen_dialog.md
+    figma:
+      id: [ca6f0a147433b64ccf07126ce0362d6eeb01c437]
+      status: DEV
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-fullscreen-dialog
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=113485-4673
+    web:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-web-fullscreen-dialog
+      url: https://web.unified-design-system.orange.com/orange/docs/components/modals/#fullscreen-dialog
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: inline-alert
+    name: Inline alert
+    category: Dialog
+    family: Alert
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-inline-alert
+      url: https://unified-design-system.orange.com/472794e18/p/671a98-inline-alert
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-inline-alert_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/671a98-inline-alert/b/3872bb/t/690284268a
+      md: components/inline_alert/inline_alert.md
+    figma:
+      id: [5c8ea9a59f2fc98fa14d45c105893a42fcb00ae1]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-inline-alert
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=82210-18056
+    web:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-web-inline-alert
+      url: https://web.unified-design-system.orange.com/orange/docs/components/alerts/#inline-alert
+    android:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-android-inline-alert
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-inline-alert.html
+    ios:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-ios-inline-alert
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinlinealert/
+    flutter:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-inline-alert
+      url: https://flutter.unified-design-system.orange.com/components_alert_ouds_inline_alert/OudsInlineAlert-class.html
+  - id: input-tag
+    name: Input tag
+    category: Indicator
+    family: Tag
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-input-tag
+      url: https://unified-design-system.orange.com/472794e18/p/214f49-input-tag
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-input-tag_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/214f49-input-tag/b/10d2d3/t/eaf982e748
+      md: components/input_tag/input_tag.md
+    figma:
+      id: [d81fb090c5f52f9e39726da242ebf2522df18f16]
+      status: LIVE
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-design-input-tag
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=60936-33808
+    web:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-web-input-tag
+      url: https://web.unified-design-system.orange.com/orange/docs/components/tags/#input-tag
+    android:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-android-input-tag
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-input-tag.html
+    ios:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-ios-input-tag
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsinputtag/
+    flutter:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-input-tag
+      url: https://flutter.unified-design-system.orange.com/components_tag_ouds_input_tag/
+  - id: interactive-icon
+    name: Interactive icon
+    category: Action
+    family: Icon
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-interactive-icon
+      url: https://unified-design-system.orange.com/472794e18/p/72710b-interactive-icon
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-interactive-icon_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/72710b-interactive-icon/b/10d2d3/t/5238425012
+      md: components/interactive_icon/interactive_icon.md
+    figma:
+      id: [b3814a7a3dd7562659bf145b85e276bf8007e4aa]
+      status: DEV
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-design-interactive-icon
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=103082-32466
+    web:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-web-interactive-icon
+      url: https://web.unified-design-system.orange.com/orange/docs/components/icons/#interactive-icon
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: ios-18-navigation-bar-navigation-bar-ipad-multitasking-compact-size-class
+    name: iOS 18 - Navigation bar - Navigation Bar - iPad - Multitasking (Compact Size Class)
+    category: Navigation
+    family: iOS bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tool-bar-top
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios/b/317890
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#toolbar-top
+    figma:
+      id: [d8cea96c7c781b4cf2aede0ebf39fe35d5098031]
+      status: DEV
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-design-ios-tool-bar-top
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-ios-tool-bar-top
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbartop/
+    flutter:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-top-bar
+      url: https://flutter.unified-design-system.orange.com/components_top_bar_ouds_top_bar/
+  - id: ios-18-navigation-bar-navigation-bar-ipad-regular-size-class
+    name: iOS 18 - Navigation bar - Navigation Bar - iPad (Regular Size Class)
+    category: Navigation
+    family: iOS bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tool-bar-top
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios/b/317890
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#toolbar-top
+    figma:
+      id: [38585a87ba611eb41bbf1b6f533dbc99aa10cb08]
+      status: DEV
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-design-ios-tool-bar-top
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-ios-tool-bar-top
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbartop/
+    flutter:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-top-bar
+      url: https://flutter.unified-design-system.orange.com/components_top_bar_ouds_top_bar/
+  - id: ios-18-navigation-bar-navigation-bar-iphone-compact-size-class
+    name: iOS 18 - Navigation bar - Navigation Bar - iPhone (Compact Size Class)
+    category: Navigation
+    family: iOS bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tool-bar-top
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios/b/317890
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#toolbar-top
+    figma:
+      id: [f8616d25dba2b374a815fd84a2a1c9c62246b23e]
+      status: DEV
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-design-ios-tool-bar-top
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-ios-tool-bar-top
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbartop/
+    flutter:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-top-bar
+      url: https://flutter.unified-design-system.orange.com/components_top_bar_ouds_top_bar/
+  - id: ios-18-system-bar-home-indicator
+    name: iOS 18 - System bar - Home Indicator
+    family: iOS bars
+    hub:
+      url: not-available
+      changelog_url: not-available
+      md: components/navigation_bar_ios/navigation_bar_ios.md#home-indicator
+    figma:
+      id: [eff60dd96ea80d9139da030f9401f982f4ba5ab3]
+      status: NA
+      version: "1.0.0"
+      url: not-available
+    web:
+      version: not-applicable
+      url: not-available
+    android:
+      version: not-applicable
+      url: not-available
+    ios:
+      version: not-applicable
+      url: not-available
+    flutter:
+      version: not-applicable
+      url: not-available
+  - id: ios-18-system-bar-status-bar-ipad
+    name: iOS 18 - System bar - Status Bar - iPad
+    category: Navigation
+    family: iOS bars
+    hub:
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#status-bar
+    figma:
+      id: [100e61f42fdc9a2ae62517b6f4030bb0dc707534]
+      status: NA
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-ios-tab-bar
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: not-applicable
+      url: not-applicable
+    flutter:
+      version: not-applicable
+      url: not-applicable
+  - id: ios-18-system-bar-status-bar-iphone
+    name: iOS 18 - System bar - Status Bar - iPhone
+    category: Navigation
+    family: iOS bars
+    hub:
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#status-bar
+    figma:
+      id: [22d39141af27068c9c45237a3e2d421f844b8d9b]
+      status: NA
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-ios-tab-bar
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: not-applicable
+      url: not-applicable
+    flutter:
+      version: not-applicable
+      url: not-applicable
+  - id: ios-18-tab-bar-tab-bar-ipad
+    name: iOS 18 - Tab bar - Tab Bar - iPad
+    category: Navigation
+    family: iOS bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tab-bar
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#tab-bar
+    figma:
+      id: [3143fe0decfdd1f51acad98ef198e089a20dfb2a]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-ios-tab-bar
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-ios-tab-bar
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabbar/
+    flutter:
+      version: not-applicable
+      short: https://r.orange.fr/r/S-ouds-flutter-bottom-navigation
+      url: https://flutter.unified-design-system.orange.com/components_navigation_ouds_bottom_bar/OudsBottomBar-class.html
+  - id: ios-18-tab-bar-tab-bar-iphone-compact-size-class
+    name: iOS 18 - Tab bar - Tab Bar - iPhone (Compact Size Class)
+    category: Navigation
+    family: iOS bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tab-bar
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#tab-bar
+    figma:
+      id: [4dfb83b62d64f656e84a5989e224688a93f63298]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-ios-tab-bar
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-ios-tab-bar
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabbar/
+    flutter:
+      version: not-applicable
+      short: https://r.orange.fr/r/S-ouds-flutter-bottom-navigation
+      url: https://flutter.unified-design-system.orange.com/components_navigation_ouds_bottom_bar/OudsBottomBar-class.html
+  - id: ios-18-tab-bar-tab-bar-iphone-regular-size-class
+    name: iOS 18 - Tab bar - Tab Bar - iPhone (Regular Size Class)
+    category: Navigation
+    family: iOS bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tab-bar
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#tab-bar
+    figma:
+      id: [d7e29cc8465c862350bd1d1aae453fa9bf8510ca]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-ios-tab-bar
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-ios-tab-bar
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabbar/
+    flutter:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-bottom-navigation
+      url: https://flutter.unified-design-system.orange.com/components_navigation_ouds_bottom_bar/OudsBottomBar-class.html
+  - id: ios-26-navigation-bar-toolbar-top-ipad
+    name: iOS 26 - Navigation bar - Toolbar - Top - iPad
+    category: Navigation
+    family: iOS bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tool-bar-top
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios/b/317890
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#toolbar-top
+    figma:
+      id: [7a4aad1d3564563ed86c5fe50c4180233a8729cb]
+      status: DEV
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-design-ios-tool-bar-top
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-ios-tool-bar-top
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbartop/
+    flutter:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-top-bar
+      url: https://flutter.unified-design-system.orange.com/components_top_bar_ouds_top_bar/
+  - id: ios-26-navigation-bar-toolbar-top-iphone
+    name: iOS 26 - Navigation bar - Toolbar - Top - iPhone
+    category: Navigation
+    family: iOS bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tool-bar-top
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios/b/317890
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#toolbar-top
+    figma:
+      id: [ca3ca00bde42849e690493538820a31c105da2fa]
+      status: LIVE
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-design-ios-tool-bar-top
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-ios-tool-bar-top
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbartop/
+    flutter:
+      version: not-applicable
+      short: https://r.orange.fr/r/S-ouds-flutter-top-bar
+      url: https://flutter.unified-design-system.orange.com/components_top_bar_ouds_top_bar/
+  - id: ios-26-navigation-bar-toolbar-top-sheet
+    name: iOS 26 - Navigation bar - Toolbar - Top - Sheet
+    category: Navigation
+    family: iOS bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tool-bar-top
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios/b/317890
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#toolbar-top
+    figma:
+      id: [699aee162b6da4b3d1d8b0084577d88bd0b0f06f]
+      status: LIVE
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-design-ios-tool-bar-top
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-ios-tool-bar-top
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbartop/
+    flutter:
+      version: not-applicable
+      short: https://r.orange.fr/r/S-ouds-flutter-top-bar
+      url: https://flutter.unified-design-system.orange.com/components_top_bar_ouds_top_bar/
+  - id: ios-26-system-bar-home-indicator
+    name: iOS 26 - System bar - Home Indicator
+    family: iOS bars
+    hub:
+      url: not-available
+      changelog_url: not-available
+      md: components/navigation_bar_ios/navigation_bar_ios.md#home-indicator
+    figma:
+      id: [247580df254e7520a2da689984c275e5203eda44]
+      status: NA
+      version: "1.0.0"
+      url: not-available
+    web:
+      version: not-applicable
+      url: not-available
+    android:
+      version: not-applicable
+      url: not-available
+    ios:
+      version: not-applicable
+      url: not-available
+    flutter:
+      version: not-applicable
+      url: not-available
+  - id: ios-26-system-bar-status-bar-and-menu-bar-ipad
+    name: iOS 26 - System bar - Status bar and Menu bar- iPad
+    category: Navigation
+    family: iOS bars
+    hub:
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#status-bar
+    figma:
+      id: [2b7f9cb769ffe7b4806218af14656180655db5fa]
+      status: NA
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-ios-tab-bar
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: not-applicable
+      url: not-applicable
+    flutter:
+      version: not-applicable
+      url: not-applicable
+  - id: ios-26-system-bar-status-bar-iphone
+    name: iOS 26 - System bar - Status bar - iPhone
+    category: Navigation
+    family: iOS bars
+    hub:
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#status-bar
+    figma:
+      id: [47e14c71556961c4d811f437898e5cc5e09558bc]
+      status: NA
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-ios-tab-bar
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: not-applicable
+      url: not-applicable
+    flutter:
+      version: not-applicable
+      url: not-applicable
+  - id: ios-26-tab-bar-tab-bar-ipad
+    name: iOS 26 - Tab bar - Tab Bar - iPad
+    category: Navigation
+    family: iOS bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tab-bar
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#tab-bar
+    figma:
+      id: [1a0f478c3fb6bb00acfa1ffee263667511fc05e3]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-ios-tab-bar
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-ios-tab-bar
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabbar/
+    flutter:
+      version: not-applicable
+      short: https://r.orange.fr/r/S-ouds-flutter-bottom-navigation
+      url: https://flutter.unified-design-system.orange.com/components_navigation_ouds_bottom_bar/OudsBottomBar-class.html
+  - id: ios-26-tab-bar-tab-bar-iphone
+    name: iOS 26 - Tab bar - /Tab Bar - iPhone
+    category: Navigation
+    family: iOS bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tab-bar
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#tab-bar
+    figma:
+      id: [6f6b6ddb5fe7b053915a2604d05e7353715ffd7c]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-ios-tab-bar
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-ios-tab-bar
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstabbar/
+    flutter:
+      version: not-applicable
+      short: https://r.orange.fr/r/S-ouds-flutter-bottom-navigation
+      url: https://flutter.unified-design-system.orange.com/components_navigation_ouds_bottom_bar/OudsBottomBar-class.html
+  - id: ios-tool-bar-bottom
+    name: iOS Tool bar bottom
+    category: Navigation
+    family: iOS bars
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tool-bar-bottom
+      url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios/b/17724b
+      changelog_url: not-applicable
+      md: components/navigation_bar_ios/navigation_bar_ios.md#toolbar-bottom
+    figma:
+      id: [70fb3e2588cbefd8464361e6456bf30f74758eaa, 0df80bb8d037dc334402451234582c75daf065ea, 45111e709c229bd7c89c31a842020121bbbcb8b3]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-tool-bar-bottom
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=84794-11300
+    web:
+      version: not-applicable
+      url: not-applicable
+    android:
+      version: not-applicable
+      url: not-applicable
+    ios:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-ios-tool-bar-bottom
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstoolbarbottom/
+    flutter:
+      version: not-available
+      url: not-available
+  - id: linear-progress-indicator
+    name: Linear progress indicator
+    category: Indicator
+    family: Progress indicator
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-linear-progress-indicator
+      url: https://unified-design-system.orange.com/472794e18/p/552a01-linear-progress-indicator
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-linear-progress-indicator_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/552a01-linear-progress-indicator/b/028d74/t/93c9a5e706
+      md: components/linear_progress_indicator/linear_progress_indicator.md
+    figma:
+      id: [5d16fb5d2f4f3c7a7cc40be6b64cc7a25c2bf920]
+      status: DEV
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-design-linear-progress-indicator
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=108077-6118
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-android-linear-progress-indicator
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-linear-progress-indicator.html
+    ios:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-ios-linear-progress-indicator
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslinearprogressindicator/
+    flutter:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-linear-progress-indicator
+      url: https://flutter.unified-design-system.orange.com/components_progress_indicator_ouds_progress_indicator/OudsLinearProgressIndicator-class.html
+  - id: link
+    name: Link
+    category: Navigation
+    family: Link
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-link
+      url: https://unified-design-system.orange.com/472794e18/p/55c0d1-link
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-link_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/55c0d1-link/b/10d2d3/t/8216a5b5fe
+      md: components/link/link.md
+    figma:
+      id: [e252f380dd2aeaa5480cd14caedb6abce2dc03f9, ed25f76782737dfc98383fd6ede007b90a13c9e6]
+      status: DEV
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-design-link
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=61394-177740
+    web:
+      version: "2.3.0"
+      short: https://r.orange.fr/r/S-ouds-web-link
+      url: https://web.unified-design-system.orange.com/docs/components/links/
+    android:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-android-link
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-link.html
+    ios:
+      version: "2.3.0"
+      short: https://r.orange.fr/r/S-ouds-ios-link
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslink/
+    flutter:
+      version: "2.4.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-link
+      url: https://flutter.unified-design-system.orange.com/components_link_ouds_link/
+  - id: modal-backdrop
+    name: Modal (Backdrop)
+    family: Modal
+    hub:
+      url: not-available
+      changelog_url: not-available
+      md: not-available
+    figma:
+      id: [9e4b6c47ca1005f9669690b50ac43bba9b00cbbb]
+      status: EA
+      version: "1.0.0"
+      url: not-available
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: modal-dialog
+    name: Modal dialog
+    category: Dialog
+    family: Modal
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-modal-dialog
+      url: https://unified-design-system.orange.com/472794e18/p/073220-modal-dialog
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-modal-dialog_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/073220-modal-dialog/b/014390/t/7eb321c69d
+      md: components/modal_dialog/modal_dialog.md
+    figma:
+      id: [5b2475bb713d16034cb1b95597424966e53a06ee]
+      status: DEV
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-modal-dialog
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=113485-4585
+    web:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-web-modal-dialog
+      url: https://web.unified-design-system.orange.com/orange/docs/components/modals/#modal-dialog
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: navigation-button
+    name: Navigation button
+    category: Action
+    family: Button
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-navigation-button
+      url: https://unified-design-system.orange.com/472794e18/p/1469c4-navigation-button
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-navigation-button_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/1469c4-navigation-button/b/934d6e/t/a678b09379
+      md: components/navigation_button/navigation_button.md
+    figma:
+      id: [2aede5b36a45cbc1075a89b50646813e09e73069, f59a642f076af8df0f61fe38eb46a651e2b2c2fc]
+      status: DEV
+      version: "3.4.0"
+      short: https://r.orange.fr/r/S-ouds-design-navigation-button
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=75001-98424
+    web:
+      version: "3.4.0"
+      short: https://r.orange.fr/r/S-ouds-web-navigation-button
+      url: https://web.unified-design-system.orange.com/orange/docs/components/buttons/#navigation-button
+    android:
+      version: "3.4.0"
+      short: https://r.orange.fr/r/S-ouds-android-navigation-button
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-navigation-button-defaults/index.html
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: "3.4.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-navigation-button
+      url: https://flutter.unified-design-system.orange.com/components_button_ouds_button/OudsNavigationButton-class.html
+  - id: navigation-card-item
+    name: Navigation card item
+    category: Navigation
+    family: List item
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-navigation-card-item
+      url: https://unified-design-system.orange.com/472794e18/p/54899c-navigation-card-item
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-navigation-card-item_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/54899c-navigation-card-item/b/74b40a/t/6ad86f5e87
+      md: components/navigation_card_item/navigation_card_item.md
+    figma:
+      id: [11a362db1f2d44ad6b1bb28ebbacca089ae7ef23]
+      status: DEV
+      version: "1.3.0"
+      short: https://r.orange.fr/r/S-ouds-design-navigation-card-item
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=99894-80478
+    web:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-web-navigation-card-item
+      url: https://web.unified-design-system.orange.com/orange/docs/components/items/#navigation-card-item
+    android:
+      version: "0.1.0"
+      short: https://r.orange.fr/r/S-ouds-android-navigation-card-item
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-card-item.html
+    ios:
+      version: not-available
+      short: https://r.orange.fr/r/S-ouds-ios-navigation-card-item
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsactionlistitem/
+    flutter:
+      version: "0.3.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-navigation-card-item
+      url: https://flutter.unified-design-system.orange.com/components_list_item_ouds_card_item/OudsCardItem-class.html
+  - id: navigation-list-item
+    name: Navigation list item
+    category: Navigation
+    family: List item
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-navigation-list-item
+      url: https://unified-design-system.orange.com/472794e18/p/409caa-navigation-list-item
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-navigation-list-item_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/409caa-navigation-list-item/b/21686f/t/6793626ce5
+      md: components/navigation_list_item/navigation_list_item.md
+    figma:
+      id: [a690c5aaaedd054b01239d5366cf1fb0232b019f]
+      status: DEV
+      version: "1.3.0"
+      short: https://r.orange.fr/r/S-ouds-design-navigation-list-item
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=99146-25292
+    web:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-web-navigation-list-item
+      url: https://web.unified-design-system.orange.com/orange/docs/components/items/#navigation-list-item
+    android:
+      version: "0.1.0"
+      short: https://r.orange.fr/r/S-ouds-android-navigation-list-item
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-list-item.html
+    ios:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-ios-navigation-list-item
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsnavigationlistitem/
+    flutter:
+      version: "0.3.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-navigation-list-item
+      url: https://flutter.unified-design-system.orange.com/components_list_item_ouds_list_item/OudsListItem-class.html
+  - id: password-input
+    name: Password input
+    category: Control
+    family: Password input
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-password-input
+      url: https://unified-design-system.orange.com/472794e18/p/3543a0-password-input
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-password-input_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/3543a0-password-input/b/10d2d3/t/5238425012
+      md: components/password_input/password_input.md
+    figma:
+      id: [6814654f183957dde9dc962bcc8e38a33d80aa63]
+      status: DEV
+      version: "1.3.1"
+      short: https://r.orange.fr/r/S-ouds-design-password-input
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=68467-31481
+    web:
+      version: "1.3.0"
+      short: https://r.orange.fr/r/S-ouds-web-password-input
+      url: https://web.unified-design-system.orange.com/docs/components/password-input/
+    android:
+      version: "1.3.1"
+      short: https://r.orange.fr/r/S-ouds-android-password-input
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-password-input.html
+    ios:
+      version: "1.3.1"
+      short: https://r.orange.fr/r/S-ouds-ios-password-input
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudspasswordinput/
+    flutter:
+      version: "1.3.1"
+      short: https://r.orange.fr/r/S-ouds-flutter-password-input
+      url: https://flutter.unified-design-system.orange.com/components_form_input_password_input_ouds_password_input/OudsPasswordInput-class.html
+  - id: phone-number-input
+    name: Phone number input
+    category: Control
+    family: Phone number input
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-phone-number-input
+      url: https://unified-design-system.orange.com/472794e18/p/265c84-phone-number-input
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-phone-number-input_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/265c84-phone-number-input/b/10d2d3/t/21092d5fdb
+      md: components/phone_number_input/phone_number_input.md
+    figma:
+      id: [f04d75f1f79a2adf38de9967c6c086850e53b606]
+      status: DEV
+      version: "1.3.1"
+      short: https://r.orange.fr/r/S-ouds-design-phone-number-input
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=68375-39047
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: "1.3.1"
+      short: https://r.orange.fr/r/S-ouds-flutter-phone-number-input
+      url: https://flutter.unified-design-system.orange.com/components_form_input_ouds_phone_number_input/OudsPhoneNumberInput-class.html
+  - id: pin-code-input
+    name: PIN code input
+    category: Control
+    family: PIN code input
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-pin-code-input
+      url: https://unified-design-system.orange.com/472794e18/p/08c676-pin-code-input
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-pin-code-input_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/08c676-pin-code-input/b/10d2d3/t/57b8ae6850
+      md: components/pin_code_input/pin_code_input.md
+    figma:
+      id: [6ac1f8729dbc3a0b338104ea0408a4ea40303159]
+      status: DEV
+      version: "1.4.0"
+      short: https://r.orange.fr/r/S-ouds-design-pin-code-input
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=68467-35568
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: "1.3.0"
+      short: https://r.orange.fr/r/S-ouds-android-pin-code-input
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-pin-code-input.html
+    ios:
+      version: "1.4.0"
+      short: https://r.orange.fr/r/S-ouds-ios-pin-code-input
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudspincodeinput/
+    flutter:
+      version: "1.4.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-pin-code-input
+      url: https://flutter.unified-design-system.orange.com/components_pin_code_input_ouds_pin_code_input/OudsPinCodeInput-class.html
+  - id: quantity-input
+    name: Quantity input
+    category: Control
+    family: Quantity input
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-quantity-input
+      url: https://unified-design-system.orange.com/472794e18/p/87528d-quantity-input
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-quantity-input_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/87528d-quantity-input/b/10d2d3/t/ba7126e48c
+      md: components/quantity_input/quantity_input.md
+    figma:
+      id: [6fe91b222498e69896fe57161cf8df2a119463d9]
+      status: EA
+      version: "1.3.1"
+      short: https://r.orange.fr/r/S-ouds-design-quantity-input
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=68467-43436
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: radio-button
+    name: Radio button
+    category: Control
+    family: Radio button
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-radio-button
+      url: https://unified-design-system.orange.com/472794e18/p/90c467-radio-button
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-radio-button_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/90c467-radio-button/b/060fcf/t/93c9a5e706
+      md: components/radio_button/radio_button.md
+    figma:
+      id: [5bf03a643607b160de3ca09cc382f8957feebab7]
+      status: LIVE
+      version: "1.4.0"
+      short: https://r.orange.fr/r/S-ouds-design-radio-button
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=57321-235742
+    web:
+      version: "1.4.0"
+      short: https://r.orange.fr/r/S-ouds-web-radio-button
+      url: https://web.unified-design-system.orange.com/docs/components/radio-button/
+    android:
+      version: "1.4.0"
+      short: https://r.orange.fr/r/S-ouds-android-radio-button
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-radio-button-item.html
+    ios:
+      version: "1.4.0"
+      short: https://r.orange.fr/r/S-ouds-ios-radio-button
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradiopicker/
+    flutter:
+      version: "1.4.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-radio-button
+      url: https://flutter.unified-design-system.orange.com/components_radio_button_ouds_radio_button_item/OudsRadioButtonItem-class.html
+  - id: radio-button-item
+    name: Radio button item
+    category: Control
+    family: Radio button
+    hub:
+      url: not-available
+      changelog_url: not-available
+      md: components/radio-button-item/radio-button-item.md
+    figma:
+      id: [75ad0e109874c9c0a88ba1628ab5ab2d0a2d741c]
+      status: LIVE
+      version: "1.4.0"
+      short: https://r.orange.fr/r/S-ouds-design-radio-button-item
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=127751-7354
+    web:
+      version: "1.4.0"
+      short: https://r.orange.fr/r/S-ouds-web-radio-button-item
+      url: https://web.unified-design-system.orange.com/orange/docs/components/radio-buttons/#radio-button-item
+    android:
+      version: "1.4.0"
+      short: https://r.orange.fr/r/S-ouds-android-radio-button-item
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-radio-button-item.html
+    ios:
+      version: "1.4.0"
+      short: https://r.orange.fr/r/S-ouds-ios-radio-button-item
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradiopicker
+    flutter:
+      version: "1.4.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-radio-button-item
+      url: https://flutter.unified-design-system.orange.com/components_radio_button_ouds_radio_button_item/OudsRadioButtonItem-class.html
+  - id: select-input
+    name: Select input
+    category: Control
+    family: Select input
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-select-input
+      url: https://unified-design-system.orange.com/472794e18/p/098aa0-select-input
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-select-input_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/098aa0-select-input/b/10d2d3/t/885e7d237c
+      md: components/select_input/select_input.md
+    figma:
+      id: [88df4bc648f4ab21b921c41ca876450abc10f40a]
+      status: DEV
+      version: "1.3.1"
+      short: https://r.orange.fr/r/S-ouds-design-select-input
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=68467-25854
+    web:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-web-select-input
+      url: https://web.unified-design-system.orange.com/orange/docs/components/select-input/
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: side-sheet
+    name: Side sheet
+    category: Dialog
+    family: Sheet
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-side-sheet
+      url: https://unified-design-system.orange.com/472794e18/p/0536d0-side-sheet
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-side-sheet_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/0536d0-side-sheet/b/32b418/t/0a1a705dd7
+      md: components/side_sheet/side_sheet.md
+    figma:
+      id: [fecef6b7582132d7517ccf44d62c926cf147cbf9]
+      status: EA
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-side-sheet
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=114312-23538
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: skeleton
+    name: Skeleton
+    category: Indicator
+    family: Skeleton
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-skeleton
+      url: https://unified-design-system.orange.com/472794e18/p/134e85-skeleton
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-skeleton_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/134e85-skeleton/b/60df60/t/93c9a5e706
+      md: components/skeleton/skeleton.md
+    figma:
+      id: [4649d35b6a29ecc1d075534036c797a46ce0c507]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-skeleton
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=54421-87833
+    web:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-web-skeleton
+      url: https://web.unified-design-system.orange.com/orange/docs/components/skeleton/
+    android:
+      version: "1.0.0"
+      url: not-available
+    ios:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-ios-skeleton
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsskeleton/
+    flutter:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-skeleton
+      url: https://flutter.unified-design-system.orange.com/components_skeleton_ouds_skeleton/OudsSkeleton-class.html
+    note: "Ben 2026-11-27: v1.0.0 on every platform (Figma changelog 1.0.0; the iOS wiki says 1.1.0)"
+  - id: social-button
+    name: Social button
+    category: Action
+    family: Button
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-social-button
+      url: https://unified-design-system.orange.com/472794e18/p/16906d-social-button
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-social-button_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/16906d-social-button/b/159292/t/163216f63c
+      md: components/social_button/social_button.md
+    figma:
+      id: [e06e193a79fc5500663dcfec96345bf2ce378a98]
+      status: EA
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-social-button
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=120339-33665
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: static-card-item
+    name: Static card item
+    category: Content display
+    family: List item
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-static-card-item
+      url: https://unified-design-system.orange.com/472794e18/p/965616-static-card-item
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-static-card-item_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/965616-static-card-item/b/19ef15/t/353577aa45
+      md: components/static_card_item/static_card_item.md
+    figma:
+      id: [5622f51feead0df6fe3220c7cd6f01c8ddf716ec]
+      status: DEV
+      version: "1.3.0"
+      short: https://r.orange.fr/r/S-ouds-design-static-card-item
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=102380-30944
+    web:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-web-static-card-item
+      url: https://web.unified-design-system.orange.com/orange/docs/components/items/#static-card-item
+    android:
+      version: "0.1.0"
+      url: not-available
+    ios:
+      version: not-available
+      short: https://r.orange.fr/r/S-ouds-ios-static-card-item
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsstaticlistitem/
+    flutter:
+      version: "0.3.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-static-card-item
+      url: https://flutter.unified-design-system.orange.com/components_list_item_ouds_card_item/OudsCardItem-class.html
+  - id: static-list-item
+    name: Static list item
+    category: Content display
+    family: List item
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-static-list-item
+      url: https://unified-design-system.orange.com/472794e18/p/27313f-static-list-item
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-static-list-item_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/27313f-static-list-item/b/2629cf/t/c170500968
+      md: components/static_list_item/static_list_item.md
+    figma:
+      id: [900d63347f03bf67a962fdd36bf0e7b47debab6f]
+      status: DEV
+      version: "1.3.0"
+      short: https://r.orange.fr/r/S-ouds-design-static-list-item
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=99894-80379
+    web:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-web-static-list-item
+      url: https://web.unified-design-system.orange.com/orange/docs/components/items/#static-list-item
+    android:
+      version: "0.1.0"
+      url: not-available
+    ios:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-ios-static-list-item
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsstaticlistitem/
+    flutter:
+      version: "0.3.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-static-list-item
+      url: https://flutter.unified-design-system.orange.com/components_list_item_ouds_list_item/OudsListItem-class.html
+  - id: status-icon
+    name: Status icon
+    category: Indicator
+    family: Icon
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-status-icon
+      url: https://unified-design-system.orange.com/472794e18/p/0019dd-status-icon
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-status-icon_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/0019dd-status-icon/b/10d2d3/t/5238425012
+      md: components/status_icon/status_icon.md
+    figma:
+      id: [9f4ec781cd1b666057f5f2a01d13a0cdf19b2f53]
+      status: EA
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-status-icon
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=103082-34807
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: suggestion-chip
+    name: Suggestion chip
+    category: Control
+    family: Chip
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-suggestion-chip
+      url: https://unified-design-system.orange.com/472794e18/p/281b3c-suggestion-chip
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-suggestion-chip_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/281b3c-suggestion-chip/b/77758c/t/e1f8e4db7f
+      md: components/suggestion_chip/suggestion_chip.md
+    figma:
+      id: [1c2d8d0a48cdcc17917b712dd369546a61cfedc4]
+      status: LIVE
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-design-suggestion-chip
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=60056-7360
+    web:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-web-suggestion-chip
+      url: https://web.unified-design-system.orange.com/orange/docs/components/chips/#suggestion-chip
+    android:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-android-suggestion-chip
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-suggestion-chip.html
+    ios:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-ios-suggestion-chip
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudssuggestionchip/
+    flutter:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-suggestion-chip
+      url: https://flutter.unified-design-system.orange.com/components_chip_ouds_suggestion_chip/OudsSuggestionChip-class.html
+  - id: switch
+    name: Switch
+    category: Control
+    family: Switch
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-switch
+      url: https://unified-design-system.orange.com/472794e18/p/18acc0-switch
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-switch_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/18acc0-switch/b/983d41/t/3337162b85
+      md: components/switch/switch.md
+    figma:
+      id: [2ee7abc83c95b75ebac37cb0c31d440becb18715]
+      status: LIVE
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-design-switch
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=54907-94545
+    web:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-web-switch
+      url: https://web.unified-design-system.orange.com/docs/components/switch/
+    android:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-android-switch
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-switch-item.html
+    ios:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-ios-switch
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem/
+    flutter:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-switch
+      url: https://flutter.unified-design-system.orange.com/components_switch_ouds_switch_item/OudsSwitchButtonItem-class.html
+  - id: switch-item
+    name: Switch item
+    category: Control
+    family: Switch
+    hub:
+      url: not-available
+      changelog_url: not-available
+      md: components/switch-item/switch-item.md
+    figma:
+      id: [f4b5f4559a798e651bda21eb96816fbc93caed11]
+      status: LIVE
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-design-switch-item
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=127751-10651
+    web:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-web-switch-item
+      url: https://web.unified-design-system.orange.com/orange/docs/components/switches/#switch-item
+    android:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-android-switch-item
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-switch-item.html
+    ios:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-ios-switch-item
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem
+    flutter:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-switch-item
+      url: https://flutter.unified-design-system.orange.com/components_switch_ouds_switch_item/OudsSwitchButtonItem-class.html
+  - id: tabs
+    name: Tabs
+    family: Tabs
+    hub:
+      url: not-available
+      changelog_url: not-available
+      md: not-available
+    figma:
+      id: [fd68dec05a41b962afd5fcc718c525630e428e14]
+      status: WIP
+      version: "0.1.0"
+      url: not-available
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: tag
+    name: Tag
+    category: Indicator
+    family: Tag
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-tag
+      url: https://unified-design-system.orange.com/472794e18/p/63fecb-tag
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-tag_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/63fecb-tag/b/10d2d3/t/18f187f1cc
+      md: components/tag/tag.md
+    figma:
+      id: [b3bb1a621c089f968f0fcb8b5120f3cd0e9573d2]
+      status: LIVE
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-design-tag
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=60936-33943
+    web:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-web-tag
+      url: https://web.unified-design-system.orange.com/orange/docs/components/tags/
+    android:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-android-tag
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-tag.html
+    ios:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-ios-tag
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstag/
+    flutter:
+      version: "1.5.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-tag
+      url: https://flutter.unified-design-system.orange.com/components_tag_ouds_tag/
+  - id: text-area
+    name: Text area
+    category: Control
+    family: Text area
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-text-area
+      url: https://unified-design-system.orange.com/472794e18/p/412969-text-area
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-text-area_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/412969-text-area/b/10d2d3/t/5238425012
+      md: components/text_area/text_area.md
+    figma:
+      id: [be2b4798d601cd9e69ed4fc251dea31164fc6f01]
+      status: DEV
+      version: "1.2.1"
+      short: https://r.orange.fr/r/S-ouds-design-text-area
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=68467-48345
+    web:
+      version: "1.2.0"
+      short: https://r.orange.fr/r/S-ouds-web-text-area
+      url: https://web.unified-design-system.orange.com/docs/components/text-area/
+    android:
+      version: "1.2.1"
+      short: https://r.orange.fr/r/S-ouds-android-text-area
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-text-area.html
+    ios:
+      version: "1.2.1"
+      short: https://r.orange.fr/r/S-ouds-ios-text-area
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextarea/
+    flutter:
+      version: not-available
+      url: not-available
+  - id: text-input
+    name: Text input
+    category: Control
+    family: Text input
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-text-input
+      url: https://unified-design-system.orange.com/472794e18/p/721815-text-input
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-text-input_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/721815-text-input/b/10d2d3/t/5238425012
+      md: components/text_input/text_input.md
+    figma:
+      id: [da7d9af1f73f1bba110f73639c0aee74884a0039]
+      status: DEV
+      version: "1.4.1"
+      short: https://r.orange.fr/r/S-ouds-design-text-input
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=65346-30487
+    web:
+      version: "1.4.0"
+      short: https://r.orange.fr/r/S-ouds-web-text-input
+      url: https://web.unified-design-system.orange.com/docs/components/text-input/
+    android:
+      version: "1.4.1"
+      short: https://r.orange.fr/r/S-ouds-android-text-input
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-text-input.html
+    ios:
+      version: "1.4.1"
+      short: https://r.orange.fr/r/S-ouds-ios-text-input
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudstextinput/
+    flutter:
+      version: "1.4.1"
+      short: https://r.orange.fr/r/S-ouds-flutter-text-input
+      url: https://flutter.unified-design-system.orange.com/components_form_input_ouds_text_input/OudsTextField-class.html
+  - id: toast
+    name: Toast
+    category: Dialog
+    family: Alert
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-toast
+      url: https://unified-design-system.orange.com/472794e18/p/599393-toast
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-toast_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/599393-toast/b/97f484/t/ea2ca2ba0a
+      md: components/toast/toast.md
+    figma:
+      id: [f45947abac8df620be49d9d5b67ea2cb0bfdd43d]
+      status: EA
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-toast
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=114138-21075
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
+  - id: typography-body
+    name: Typography body
+    category: Content display
+    family: Typography
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-typography-body
+      url: https://unified-design-system.orange.com/472794e18/p/0545f0-body
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-typography-body_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/0545f0-body/b/10d2d3/t/5238425012
+      md: components/body/body.md
+    figma:
+      id: [67c713e4f78a5d71beb7ec6ede2d31266be4b309]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-typography-body
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=125713-127376
+    web:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-web-typography-body
+      url: https://web.unified-design-system.orange.com/orange/docs/components/typography/#body
+    android:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-android-typography-body
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-body-text.html
+    ios:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-ios-typography-body
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsbody/
+    flutter:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-typography-body
+      url: https://flutter.unified-design-system.orange.com/components_typography_ouds_body_text/OudsBodyText-class.html
+  - id: typography-code
+    name: Typography code
+    category: Content display
+    family: Typography
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-typography-code
+      url: https://unified-design-system.orange.com/472794e18/p/961c20-code
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-typography-code_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/961c20-code/b/10d2d3/t/5238425012
+      md: components/code/code.md
+    figma:
+      id: [5b095ce0d87e15865127c08327231d34ad70ca07]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-typography-code
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=125713-129502
+    web:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-web-typography-code
+      url: https://web.unified-design-system.orange.com/orange/docs/components/typography/#code
+    android:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-android-typography-code
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-code-text.html
+    ios:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-ios-typography-code
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscode/
+    flutter:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-typography-code
+      url: https://flutter.unified-design-system.orange.com/components_typography_ouds_code_text/OudsCodeText-class.html
+  - id: typography-display
+    name: Typography display
+    category: Content display
+    family: Typography
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-typography-display
+      url: https://unified-design-system.orange.com/472794e18/p/950a91-display
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-typography-display_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/950a91-display/b/10d2d3/t/5238425012
+      md: components/display/display.md
+    figma:
+      id: [6c02c8478e551702c21c7eeee8d36b9ad5508f05]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-typography-display
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=125713-125077
+    web:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-web-typography-display
+      url: https://web.unified-design-system.orange.com/orange/docs/components/typography/#display
+    android:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-android-typography-display
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-display-text.html
+    ios:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-ios-typography-display
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsdisplay/
+    flutter:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-typography-display
+      url: https://flutter.unified-design-system.orange.com/components_typography_ouds_display_text/OudsDisplayText-class.html
+  - id: typography-heading
+    name: Typography heading
+    category: Content display
+    family: Typography
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-typography-heading
+      url: https://unified-design-system.orange.com/472794e18/p/33ae42-heading
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-typography-heading_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/33ae42-heading/b/10d2d3/t/5238425012
+      md: components/heading/heading.md
+    figma:
+      id: [510be83a075eaa6e81d0edd670271c56b3f14230]
+      status: LIVE
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-design-typography-heading
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=125713-126190
+    web:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-web-typography-heading
+      url: https://web.unified-design-system.orange.com/orange/docs/components/typography/#heading
+    android:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-android-typography-heading
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-heading-text.html
+    ios:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-ios-typography-heading
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsheading/
+    flutter:
+      version: "1.1.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-typography-heading
+      url: https://flutter.unified-design-system.orange.com/components_typography_ouds_heading_text/OudsHeadingText-class.html
+  - id: typography-label
+    name: Typography label
+    category: Content display
+    family: Typography
+    hub:
+      short: https://r.orange.fr/r/S-ouds-doc-typography-label
+      url: https://unified-design-system.orange.com/472794e18/p/10161f-label
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-typography-label_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/10161f-label/b/10d2d3/t/5238425012
+      md: components/label/label.md
+    figma:
+      id: [fa318f62cf05dd9e2d87061e36d7f3a5cd462d9f]
+      status: LIVE
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-typography-label
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=125713-128308
+    web:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-web-typography-label
+      url: https://web.unified-design-system.orange.com/orange/docs/components/typography/#label
+    android:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-android-typography-label
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-label-text.html
+    ios:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-ios-typography-label
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudslabel/
+    flutter:
+      version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-flutter-typography-label
+      url: https://flutter.unified-design-system.orange.com/components_typography_ouds_label_text/OudsLabelText-class.html
+
+# Changelog
+# 2.0.0 — 2026-12-03 — Ouds-versions.yaml renamed ouds-components.yaml, with the component pages of Ouds-links.md 2.4.0 merged
+#   into each record (decisions with Ben, 2026-12-01 → 03). Format: hub (short, url, changelog_short, changelog_url, md as a path),
+#   figma (id, status, version, short, url), web / android / ios / flutter (version, short, url); figma_ids → figma.id,
+#   design_status → figma.status, design_version → figma.version, pinned → note; component (the variant's documented page) removed:
+#   each bar carries the links of its section. Families from the Figma library pages (bars: iOS bars, Android bars; assistant
+#   components: their OUDS Hub family). Temporary links are no longer recorded. Listed: the components with a page in the Figma
+#   library — 96 records; 20 records of 1.6.0 in the works without a page left out (AI assistant card container, generate text
+#   and notice, Android navigation rail, Bottom sheet, Button FAB and group, Color picker, Dropdown, Footer, Header, Legal notice,
+#   Media placeholder, Page indicator, Pagination bar, Price tag, Sheet top, Star rating, Table, Tooltip). The five page-only
+#   entries of Ouds-links (iOS Tab bar, iOS Tool bar top, Android Navigation bar, Home indicator, Typography) are not components:
+#   their links are on their bars and on Typography body, code, display, heading and label. The usage rules and the maintenance
+#   of ouds-components-catalogue.md 0.4.1 moved to this header; the catalogue is removed. The other redirections of Ouds-links.md
+#   are in ouds-resources.md 3.0.0.
+#
+# Ouds-versions.yaml (1.x)
+# 1.6.0 — 2026-11-29 — Moved to skills/ouds-context (shared AI context); figma_ids on each record; new records, among them the
+#   Android System navigation bar and two Android Navigation bar variants (Material 2, XR).
+# 1.2.0 — 2026-11-27 — Flat component folders; Checkbox, Radio button and Switch split into control and item; Skeleton at 1.0.0
+#   on every platform (pinned by Ben).
+# 1.1.0 — 2026-11-24 — Refreshed from the Web, Android, iOS and Flutter version pages: Categorical tag iOS 1.0.0 → 1.1.0.
+# 1.0.0 — 2026-11-23 — First version: for each component, the version in Figma and on Web, Android, iOS and Flutter, and its
+#   design status, first imported from the team's versioning sheet.
+#
+# Ouds-links.md, component pages (1.x – 2.x)
+# 2.4.0 — 2026-11-27 — Checkbox item, Radio button item and Switch item entries; md documentation links follow the flat folders.
+# 2.3.0 — 2026-11-25 — 12 Design links restored, each opening the component's Overview frame in the library; new links: iOS Tool bar
+#   top and bottom, Navigation button (Flutter).
+# 2.2.0 — 2026-11-23 — Refreshed from the short-links sheet, each destination resolved; 20 new platform links; md documentation
+#   links for the bars; links in error removed.
+# 2.1.0 — 2026-11-21 — Short links written with their destination (shortLink -> full link): the short link to share, the full link
+#   for AI; wrong links and duplicates corrected.
+# 2.0.0 — 2026-11-18 — New format: one section per component with id, category, family, OUDS Hub, changelog, md documentation,
+#   Design and the four platforms; DSM renamed OUDS Hub.
+# 1.1.0 — 2026-11-13 — Latest components added.
+# 2026-10-04 — Updated with the OUDS Doctor skill and context.
+# 2026-09-30 — First version, with the OUDS Doctor skill.

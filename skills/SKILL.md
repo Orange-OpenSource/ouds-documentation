@@ -1,8 +1,8 @@
 ---
 name: ouds-router
 description: Entry point for any request involving the Orange Unified Design System (OUDS) — design, code, Figma-to-code, migration, theming, accessibility, interface text, translation or questions — on Web, Android, iOS, Flutter or Figma. Load this first; it detects the intent, the platform and the installed OUDS version, then loads the Orange design context, the needed files from ouds-context and the matching platform skill.
-version: 0.4.0
-updated: 2026-11-29
+version: 0.5.0
+updated: 2026-12-03
 status: draft
 ---
 
@@ -36,7 +36,7 @@ Several matches → use the open file, else ask. No match and intent `code` → 
 
 ## 4. Detect the installed version
 
-Read the resolved version (lockfile or resolved dependency), never the declared range. Compare `major.minor` with the platform skill's version. On mismatch, warn and propose the matching skill; never fall back silently. A component's design status and version on each platform are only in `ouds-context/Ouds-versions.yaml`.
+Read the resolved version (lockfile or resolved dependency), never the declared range. Compare `major.minor` with the platform skill's version. On mismatch, warn and propose the matching skill; never fall back silently. A component's design status and version on each platform are only in `ouds-context/ouds-components.yaml`.
 
 ## 5. Load the files the intent needs
 
@@ -44,14 +44,14 @@ All paths are relative to this file (`skills/SKILL.md`).
 
 | **Intent** | **Files** | **Platform skills** |
 |---|---|---|
-| `design` | `ouds-context/ouds-components-catalogue.md` + the component's md documentation, `ouds-context/Ouds-versions.yaml`, `ouds-context/ouds-brands-themes.md`, `ouds-context/ouds-glossary.md` | none, or `-usage` for platform details |
-| `code` | `ouds-context/ouds-glossary.md`, `ouds-context/ouds-token-architecture.md`, `ouds-context/ouds-components-catalogue.md`, `ouds-context/Ouds-versions.yaml` | `-usage` |
+| `design` | `ouds-context/ouds-components.yaml` + the component's md documentation, `ouds-context/ouds-brands-themes.md`, `ouds-context/ouds-glossary.md` | none, or `-usage` for platform details |
+| `code` | `ouds-context/ouds-glossary.md`, `ouds-context/ouds-token-architecture.md`, `ouds-context/ouds-components.yaml` | `-usage` |
 | `figma-to-code` | `ouds-context/ouds-figma-token-grammar.md`, `ouds-context/ouds-token-architecture.md`, `../tokens/jsonl-ai/` | `-usage` + `-figma-to-code` |
-| `migration` | `ouds-context/ouds-mapping.yaml`, `ouds-context/ouds-components-catalogue.md`, `ouds-context/Ouds-versions.yaml` | `-usage` + `-migration` |
+| `migration` | `ouds-context/ouds-mapping.yaml`, `ouds-context/ouds-components.yaml` | `-usage` + `-migration` |
 | `theme` | `ouds-context/ouds-brands-themes.md`, `ouds-context/ouds-token-architecture.md`, `../tokens/jsonl-ai/` | `-usage` + `-theme` |
 | `accessibility` | `ouds-context/ouds-a11y.md` | `-usage` + `-accessibility` |
 | `content` | `ouds-context/or-voice.md`, `ouds-context/ouds-l10n.md` | `-usage` for the localisation API |
-| `question` | `ouds-context/ouds-glossary.md`, `ouds-context/ouds-components-catalogue.md`, `ouds-context/Ouds-versions.yaml`, `ouds-context/Ouds-links.md` | only if platform-specific |
+| `question` | `ouds-context/ouds-glossary.md`, `ouds-context/ouds-components.yaml`, `ouds-context/ouds-resources.md` | only if platform-specific |
 
 Also load `ouds-context/or-voice.md` whenever the answer contains interface text, and `ouds-context/ouds-l10n.md` § 7 whenever code displays user-facing strings.
 
@@ -86,9 +86,8 @@ Stay passive once the sources are loaded. Run again only if the platform, the ve
 | `ouds-token-architecture.md` | Token layers, generation, access per platform |
 | `ouds-figma-token-grammar.md` | How to read a Figma token path |
 | `ouds-brands-themes.md` | Brands, themes, availability, theme rules |
-| `ouds-components-catalogue.md` | Components by category and family, with md documentation links |
-| `Ouds-versions.yaml` | Design status and version of each component on each platform — the only source for them |
-| `Ouds-links.md` | Links per component (OUDS Hub, changelog, design, md documentation, platform docs) |
+| `ouds-components.yaml` | Every component of the Figma library: category, family, design status, version on each platform and links (OUDS Hub, changelog, md documentation, design, platform docs) — the only source for them |
+| `ouds-resources.md` | The other OUDS links (guidelines, tokens, tools, roadmap…) |
 | `ouds-mapping.yaml` | Older libraries (One-i, ODS) → OUDS correspondences, by Figma component key |
 | `ouds-platform-skill-contract.md` | What a platform skill contains and leaves to the core; the standard "OUDS core" block; skill roles and audiences (for skill maintainers, not loaded to answer users) |
 
@@ -98,6 +97,7 @@ Every file starts with YAML front matter: `name`, `description`, `version` (semv
 
 ## Changelog
 
+- 0.5.0 — 2026-12-03 — `ouds-components.yaml` replaces `ouds-components-catalogue.md`, `Ouds-versions.yaml` and the component part of `Ouds-links.md`; `ouds-resources.md` holds the other links.
 - 0.4.0 — 2026-11-29 — Platform skills follow `ouds-platform-skill-contract.md` (OUDS core block); vocabulary skills replaced by the glossary; contributor skills named.
 - 0.3.0 — 2026-11-28 — Moved to `skills/SKILL.md` (was `skills/ouds-router/SKILL.md`); paths point to `ouds-context/`; migration intent uses `ouds-mapping.yaml`.
 - 0.2.0 — 2026-11-28 — Moved to `skills/ouds-router/` (was `skills/ouds-context/SKILL.md`), renamed `ouds-router`; paths point to `ouds-context/`; `ouds-a11y.md` and `ouds-l10n.md` replace `ouds-a11y-l10n-principles.md`; `Ouds-links.md` now in `ouds-context`.

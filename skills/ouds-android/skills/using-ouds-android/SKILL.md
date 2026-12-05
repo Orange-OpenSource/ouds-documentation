@@ -15,9 +15,9 @@ This skill covers OUDS Android only. What every platform shares is written once 
 | **When the task involves** | **Core file** |
 |---|---|
 | any OUDS answer: exact names, nothing invented, version check, links, language | `ouds-guardrails.md` |
-| which component to use, its options and design rules | `ouds-components-catalogue.md` → the component's OUDS Hub documentation |
-| whether a component exists on Android, its design status and version | `Ouds-versions.yaml` |
-| a link (OUDS Hub, Figma, Android documentation) | `Ouds-links.md` |
+| which component to use, its options and design rules | `ouds-components.yaml` → the component's OUDS Hub documentation (`hub.md`) |
+| whether a component exists on Android, its design status and version | `ouds-components.yaml` |
+| a link (OUDS Hub, Figma, Android documentation) | `ouds-components.yaml` (per component), `ouds-resources.md` (other links) |
 | token tiers, naming, values | `ouds-token-architecture.md`, `tokens/jsonl-ai/` |
 | brands, themes, theme rules | `ouds-brands-themes.md` |
 | accessibility principles (A1–A12) | `ouds-a11y.md` |
@@ -436,7 +436,7 @@ error = OudsError(
 
 ### Components reference
 
-These files give the Android API. When to use a component and its design options are in its OUDS Hub documentation (`ouds-components-catalogue.md`); whether it is available on Android, in `Ouds-versions.yaml`. Component documentation is organized by category:
+These files give the Android API. When to use a component and its design options are in its OUDS Hub documentation (`hub.md` in `ouds-components.yaml`); whether it is available on Android, in `ouds-components.yaml`. Component documentation is organized by category:
 
 - **Action components** (buttons, FAB): [`references/action-components.md`](references/action-components.md)
     - OudsButton, OudsFloatingActionButton, OudsNavigationButton, OudsSmallButton
