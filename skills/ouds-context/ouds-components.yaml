@@ -51,8 +51,8 @@
 #   - Each change: version (major: format, minor: records, patch: values), updated, and a line in the changelog at the end.
 
 name: ouds-components
-version: 2.0.0
-updated: 2026-12-03
+version: 2.1.1
+updated: 2026-12-06
 
 components:
   - id: accordion-card-item
@@ -159,7 +159,7 @@ components:
       version: not-available
       url: not-available
     android:
-      version: not-available
+      version: "1.0.0"
       url: not-available
     ios:
       version: not-available
@@ -190,7 +190,7 @@ components:
       version: not-available
       url: not-available
     ios:
-      version: not-available
+      version: "1.0.0"
       url: not-available
     flutter:
       version: not-available
@@ -1048,6 +1048,31 @@ components:
       version: "1.2.0"
       short: https://r.orange.fr/r/S-ouds-flutter-circular-progress-indicator
       url: https://flutter.unified-design-system.orange.com/components_progress_indicator_ouds_progress_indicator/OudsCircularProgressIndicator-class.html
+  - id: contained-tabs
+    name: Contained tabs
+    category: Navigation
+    family: Tabs
+    hub:
+      url: not-available
+      changelog_url: not-available
+      md: components/contained-tabs/contained-tabs.md
+    figma:
+      id: [644674395236356a2ff0916da7c827239c92bb1b]
+      status: EA
+      version: "1.0.0"
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=130129-89643
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
   - id: content-card-container
     name: Card
     category: Content display
@@ -1068,7 +1093,7 @@ components:
       version: not-available
       url: not-available
     android:
-      version: not-available
+      version: "1.0.0"
       url: not-available
     ios:
       version: not-available
@@ -1870,6 +1895,31 @@ components:
     flutter:
       version: not-available
       url: not-available
+  - id: line-tabs
+    name: Line tabs
+    category: Navigation
+    family: Tabs
+    hub:
+      url: not-available
+      changelog_url: not-available
+      md: components/line-tabs/line-tabs.md
+    figma:
+      id: [0e58b94db89dcbead1645c8246729127fbfe18ae]
+      status: EA
+      version: "1.0.0"
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=130129-88304
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
   - id: linear-progress-indicator
     name: Linear progress indicator
     category: Indicator
@@ -1918,7 +1968,7 @@ components:
       short: https://r.orange.fr/r/S-ouds-design-link
       url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=61394-177740
     web:
-      version: "2.3.0"
+      version: "2.4.0"
       short: https://r.orange.fr/r/S-ouds-web-link
       url: https://web.unified-design-system.orange.com/docs/components/links/
     android:
@@ -2038,7 +2088,7 @@ components:
       short: https://r.orange.fr/r/S-ouds-web-navigation-card-item
       url: https://web.unified-design-system.orange.com/orange/docs/components/items/#navigation-card-item
     android:
-      version: "0.1.0"
+      version: "0.3.0"
       short: https://r.orange.fr/r/S-ouds-android-navigation-card-item
       url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-card-item.html
     ios:
@@ -2070,7 +2120,7 @@ components:
       short: https://r.orange.fr/r/S-ouds-web-navigation-list-item
       url: https://web.unified-design-system.orange.com/orange/docs/components/items/#navigation-list-item
     android:
-      version: "0.1.0"
+      version: "0.3.0"
       short: https://r.orange.fr/r/S-ouds-android-navigation-list-item
       url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-list-item.html
     ios:
@@ -2162,7 +2212,7 @@ components:
       version: not-available
       url: not-available
     android:
-      version: "1.3.0"
+      version: "1.4.0"
       short: https://r.orange.fr/r/S-ouds-android-pin-code-input
       url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-pin-code-input.html
     ios:
@@ -2401,7 +2451,7 @@ components:
       short: https://r.orange.fr/r/S-ouds-web-static-card-item
       url: https://web.unified-design-system.orange.com/orange/docs/components/items/#static-card-item
     android:
-      version: "0.1.0"
+      version: "0.3.0"
       url: not-available
     ios:
       version: not-available
@@ -2432,7 +2482,7 @@ components:
       short: https://r.orange.fr/r/S-ouds-web-static-list-item
       url: https://web.unified-design-system.orange.com/orange/docs/components/items/#static-list-item
     android:
-      version: "0.1.0"
+      version: "0.3.0"
       url: not-available
     ios:
       version: "1.2.0"
@@ -2873,6 +2923,9 @@ components:
       url: https://flutter.unified-design-system.orange.com/components_typography_ouds_label_text/OudsLabelText-class.html
 
 # Changelog
+# 2.1.1 — 2026-12-06 — component_versions.py refresh: 9 change(s) from the platform pages and the Figma changelogs.
+# 2.1.0 — 2026-12-06 — New records: Line tabs and Contained tabs (Navigation, Tabs; EA 1.0.0 in Figma; hidden OUDS Hub
+#   pages, so no Hub link yet; no short links yet). The Tabs record (WIP 0.1.0) is kept until Ben decides.
 # 2.0.0 — 2026-12-03 — Ouds-versions.yaml renamed ouds-components.yaml, with the component pages of Ouds-links.md 2.4.0 merged
 #   into each record (decisions with Ben, 2026-12-01 → 03). Format: hub (short, url, changelog_short, changelog_url, md as a path),
 #   figma (id, status, version, short, url), web / android / ios / flutter (version, short, url); figma_ids → figma.id,
