@@ -112,7 +112,7 @@ When Reduced Motion is enabled, the skeleton animation should therefore be remov
 | Platform | Developer documentation |
 |---|---|
 | OUDS Web | [S-ouds-web-skeleton](https://r.orange.fr/r/S-ouds-web-skeleton) |
-| OUDS Android | Not available yet |
+| OUDS Android | [S-ouds-android-skeleton](https://r.orange.fr/r/S-ouds-android-skeleton) |
 | OUDS iOS | [S-ouds-ios-skeleton](https://r.orange.fr/r/S-ouds-ios-skeleton) |
 | OUDS Flutter | [S-ouds-flutter-skeleton](https://r.orange.fr/r/S-ouds-flutter-skeleton) |
 
@@ -124,7 +124,7 @@ When Reduced Motion is enabled, the skeleton animation should therefore be remov
 |---|---|---|---|
 | Figma | [Skeleton component](https://r.orange.fr/r/S-ouds-design-skeleton) | Live | 1.0.0 |
 | OUDS Web (former Boosted) | [Web dev documentation](https://r.orange.fr/r/S-ouds-web-skeleton) | Live | 1.0.0 |
-| OUDS Android - Jetpack Compose | Not available yet | Live | 1.0.0 |
+| OUDS Android - Jetpack Compose | [Android dev documentation](https://r.orange.fr/r/S-ouds-android-skeleton) | Live | 1.0.0 |
 | OUDS iOS - Swift | [iOS dev documentation](https://r.orange.fr/r/S-ouds-ios-skeleton) | Live | 1.0.0 |
 | OUDS Flutter | [Flutter dev documentation](https://r.orange.fr/r/S-ouds-flutter-skeleton) | Live | 1.0.0 |
 

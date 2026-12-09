@@ -605,7 +605,7 @@ Design guidance supporting reduced-motion user preferences
 |---|---|
 | OUDS Web | Not available yet |
 | OUDS Android | Not available yet |
-| OUDS iOS | Not available yet |
+| OUDS iOS | [S-ouds-ios-alert-banner](https://r.orange.fr/r/S-ouds-ios-alert-banner) |
 | OUDS Flutter | Not available yet |
 
 # Changelog
@@ -617,7 +617,7 @@ Design guidance supporting reduced-motion user preferences
 | Figma | [Alert banner component](https://r.orange.fr/r/S-ouds-design-alert-banner) | Live | 1.0.0 |
 | OUDS Web (former Boosted) | Not available yet | To do | – |
 | OUDS Android - Jetpack Compose | Not available yet | To do | – |
-| OUDS iOS - Swift | Not available yet | To do | – |
+| OUDS iOS - Swift | [iOS dev documentation](https://r.orange.fr/r/S-ouds-ios-alert-banner) | Live | 1.0.0 |
 | OUDS Flutter | Not available yet | To do | – |
 
 ## Design changelog

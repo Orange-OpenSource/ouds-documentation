@@ -1164,7 +1164,7 @@ Design guidance supporting motion and cognitive accessibility
 |---|---|---|---|
 | Figma | [Static list item component](https://r.orange.fr/r/S-ouds-design-static-list-item) | Live | 1.3.0 |
 | OUDS Web (former Boosted) | [Web dev documentation](https://r.orange.fr/r/S-ouds-web-static-list-item) | Live | 1.2.0 |
-| OUDS Android - Jetpack Compose | Not available yet | Live | 0.1.0 |
+| OUDS Android - Jetpack Compose | Not available yet | Live | 0.3.0 |
 | OUDS iOS - Swift | [iOS dev documentation](https://r.orange.fr/r/S-ouds-ios-static-list-item) | Live | 1.2.0 |
 | OUDS Flutter | [Flutter dev documentation](https://r.orange.fr/r/S-ouds-flutter-static-list-item) | Live | 0.3.0 |
 

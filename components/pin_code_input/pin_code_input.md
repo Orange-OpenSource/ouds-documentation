@@ -182,7 +182,7 @@ Work is in progress to deliver this content.
 |---|---|---|---|
 | Figma | [PIN code input component](https://r.orange.fr/r/S-ouds-design-pin-code-input) | Live | 1.4.0 |
 | OUDS Web (former Boosted) | Not available yet | To do | – |
-| OUDS Android - Jetpack Compose | [Android dev documentation](https://r.orange.fr/r/S-ouds-android-pin-code-input) | Live | 1.3.0 |
+| OUDS Android - Jetpack Compose | [Android dev documentation](https://r.orange.fr/r/S-ouds-android-pin-code-input) | Live | 1.4.0 |
 | OUDS iOS - Swift | [iOS dev documentation](https://r.orange.fr/r/S-ouds-ios-pin-code-input) | Live | 1.4.0 |
 | OUDS Flutter | [Flutter dev documentation](https://r.orange.fr/r/S-ouds-flutter-pin-code-input) | Live | 1.4.0 |
 

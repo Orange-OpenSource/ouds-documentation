@@ -199,7 +199,7 @@ Work is in progress to deliver this content.
 | Platform | Resource | Status | Version |
 |---|---|---|---|
 | Figma | [Link component](https://r.orange.fr/r/S-ouds-design-link) | Live | 2.4.0 |
-| OUDS Web (former Boosted) | [Web dev documentation](https://r.orange.fr/r/S-ouds-web-link) | Live | 2.3.0 |
+| OUDS Web (former Boosted) | [Web dev documentation](https://r.orange.fr/r/S-ouds-web-link) | Live | 2.4.0 |
 | OUDS Android - Jetpack Compose | [Android dev documentation](https://r.orange.fr/r/S-ouds-android-link) | Live | 2.4.0 |
 | OUDS iOS - Swift | [iOS dev documentation](https://r.orange.fr/r/S-ouds-ios-link) | Live | 2.3.0 |
 | OUDS Flutter | [Flutter dev documentation](https://r.orange.fr/r/S-ouds-flutter-link) | Live | 2.4.0 |

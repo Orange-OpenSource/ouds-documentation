@@ -51,8 +51,8 @@
 #   - Each change: version (major: format, minor: records, patch: values), updated, and a line in the changelog at the end.
 
 name: ouds-components
-version: 2.1.1
-updated: 2026-12-06
+version: 2.2.0
+updated: 2026-12-09
 
 components:
   - id: accordion-card-item
@@ -160,7 +160,8 @@ components:
       url: not-available
     android:
       version: "1.0.0"
-      url: not-available
+      short: https://r.orange.fr/r/S-ouds-android-action-card
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-card.html
     ios:
       version: not-available
       url: not-available
@@ -191,7 +192,8 @@ components:
       url: not-available
     ios:
       version: "1.0.0"
-      url: not-available
+      short: https://r.orange.fr/r/S-ouds-ios-alert-banner
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsalertbanner
     flutter:
       version: not-available
       url: not-available
@@ -491,6 +493,7 @@ components:
     category: Navigation
     family: Android bars
     hub:
+      short: https://r.orange.fr/r/S-ouds-doc-android-navigation-bar
       url: https://unified-design-system.orange.com/472794e18/p/62f93c-navigation-bars--android
       changelog_url: not-applicable
       md: components/navigation_bar_android/navigation_bar_android.md#system-navigation-bar
@@ -903,7 +906,7 @@ components:
       short: https://r.orange.fr/r/S-ouds-doc-checkbox
       url: https://unified-design-system.orange.com/472794e18/p/23f1c1-checkbox
       changelog_short: https://r.orange.fr/r/S-ouds-doc-checkbox_changelog
-      changelog_url: https://unified-design-system.orange.com/472794e18/p/23f1c1-checkbox/b/460045/t/93c9a5e706
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/23f1c1-checkbox/b/460045/t/4229231594
       md: components/checkbox/checkbox.md
     figma:
       id: [ea338697133122a7d34438b7b9d4a5a1d2912f9e]
@@ -914,19 +917,19 @@ components:
     web:
       version: "2.4.0"
       short: https://r.orange.fr/r/S-ouds-web-checkbox
-      url: https://web.unified-design-system.orange.com/docs/components/checkbox/
+      url: https://web.unified-design-system.orange.com/orange/docs/components/checkboxes/#checkbox
     android:
       version: "2.4.0"
       short: https://r.orange.fr/r/S-ouds-android-checkbox
-      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-checkbox-item.html
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-checkbox.html
     ios:
       version: "2.4.0"
       short: https://r.orange.fr/r/S-ouds-ios-checkbox
-      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxpicker/
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox
     flutter:
       version: "2.4.0"
       short: https://r.orange.fr/r/S-ouds-flutter-checkbox
-      url: https://flutter.unified-design-system.orange.com/components_checkbox_ouds_checkbox_item/OudsCheckboxItem-class.html
+      url: https://flutter.unified-design-system.orange.com/components_checkbox_ouds_checkbox/OudsCheckbox-class.html
   - id: checkbox-indeterminate
     name: Checkbox Indeterminate
     category: Control
@@ -935,7 +938,7 @@ components:
       short: https://r.orange.fr/r/S-ouds-doc-checkbox
       url: https://unified-design-system.orange.com/472794e18/p/23f1c1-checkbox
       changelog_short: https://r.orange.fr/r/S-ouds-doc-checkbox_changelog
-      changelog_url: https://unified-design-system.orange.com/472794e18/p/23f1c1-checkbox/b/460045/t/93c9a5e706
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/23f1c1-checkbox/b/460045/t/4229231594
       md: components/checkbox/checkbox.md
     figma:
       status: LIVE
@@ -945,26 +948,27 @@ components:
     web:
       version: "2.4.0"
       short: https://r.orange.fr/r/S-ouds-web-checkbox
-      url: https://web.unified-design-system.orange.com/docs/components/checkbox/
+      url: https://web.unified-design-system.orange.com/orange/docs/components/checkboxes/#checkbox
     android:
       version: "2.4.0"
       short: https://r.orange.fr/r/S-ouds-android-checkbox
-      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-checkbox-item.html
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-checkbox.html
     ios:
       version: "2.4.0"
       short: https://r.orange.fr/r/S-ouds-ios-checkbox
-      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckboxpicker/
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscheckbox
     flutter:
       version: "2.4.0"
       short: https://r.orange.fr/r/S-ouds-flutter-checkbox
-      url: https://flutter.unified-design-system.orange.com/components_checkbox_ouds_checkbox_item/OudsCheckboxItem-class.html
+      url: https://flutter.unified-design-system.orange.com/components_checkbox_ouds_checkbox/OudsCheckbox-class.html
   - id: checkbox-item
     name: Checkbox item
     category: Control
     family: Checkbox
     hub:
-      url: not-available
-      changelog_url: not-available
+      url: https://unified-design-system.orange.com/472794e18/p/086f5e-checkbox-item
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-checkbox-item_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/086f5e-checkbox-item/b/52bd55/t/90aa1c18c8
       md: components/checkbox-item/checkbox-item.md
     figma:
       id: [97b1af5c3b0bb33d4d475c647b73a1878f6e9aba]
@@ -993,8 +997,9 @@ components:
     category: Control
     family: Checkbox
     hub:
-      url: not-available
-      changelog_url: not-available
+      url: https://unified-design-system.orange.com/472794e18/p/086f5e-checkbox-item
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-checkbox-item_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/086f5e-checkbox-item/b/52bd55/t/90aa1c18c8
       md: components/checkbox-item/checkbox-item.md
     figma:
       status: LIVE
@@ -1053,13 +1058,16 @@ components:
     category: Navigation
     family: Tabs
     hub:
-      url: not-available
-      changelog_url: not-available
+      short: https://r.orange.fr/r/S-ouds-doc-contained-tabs
+      url: https://unified-design-system.orange.com/472794e18/p/29d702-contained-tabs
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-contained-tabs_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/29d702-contained-tabs/b/5494b9/t/6fe245598d
       md: components/contained-tabs/contained-tabs.md
     figma:
       id: [644674395236356a2ff0916da7c827239c92bb1b]
       status: EA
       version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-contained-tabs
       url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=130129-89643
     web:
       version: not-available
@@ -1094,7 +1102,8 @@ components:
       url: not-available
     android:
       version: "1.0.0"
-      url: not-available
+      short: https://r.orange.fr/r/S-ouds-android-content-card
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-card.html
     ios:
       version: not-available
       url: not-available
@@ -1512,6 +1521,7 @@ components:
     category: Navigation
     family: iOS bars
     hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tab-bar
       url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios
       changelog_url: not-applicable
       md: components/navigation_bar_ios/navigation_bar_ios.md#status-bar
@@ -1538,6 +1548,7 @@ components:
     category: Navigation
     family: iOS bars
     hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tab-bar
       url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios
       changelog_url: not-applicable
       md: components/navigation_bar_ios/navigation_bar_ios.md#status-bar
@@ -1762,6 +1773,7 @@ components:
     category: Navigation
     family: iOS bars
     hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tab-bar
       url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios
       changelog_url: not-applicable
       md: components/navigation_bar_ios/navigation_bar_ios.md#status-bar
@@ -1788,6 +1800,7 @@ components:
     category: Navigation
     family: iOS bars
     hub:
+      short: https://r.orange.fr/r/S-ouds-doc-ios-tab-bar
       url: https://unified-design-system.orange.com/472794e18/p/6782de-navigation-bars---ios
       changelog_url: not-applicable
       md: components/navigation_bar_ios/navigation_bar_ios.md#status-bar
@@ -1900,13 +1913,16 @@ components:
     category: Navigation
     family: Tabs
     hub:
-      url: not-available
-      changelog_url: not-available
+      short: https://r.orange.fr/r/S-ouds-doc-line-tabs
+      url: https://unified-design-system.orange.com/472794e18/p/044768-line-tabs
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-line-tabs_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/044768-line-tabs/b/719485/t/829401dabf
       md: components/line-tabs/line-tabs.md
     figma:
       id: [0e58b94db89dcbead1645c8246729127fbfe18ae]
       status: EA
       version: "1.0.0"
+      short: https://r.orange.fr/r/S-ouds-design-line-tabs
       url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=130129-88304
     web:
       version: not-available
@@ -2231,7 +2247,7 @@ components:
       short: https://r.orange.fr/r/S-ouds-doc-quantity-input
       url: https://unified-design-system.orange.com/472794e18/p/87528d-quantity-input
       changelog_short: https://r.orange.fr/r/S-ouds-doc-quantity-input_changelog
-      changelog_url: https://unified-design-system.orange.com/472794e18/p/87528d-quantity-input/b/10d2d3/t/ba7126e48c
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/87528d-quantity-input/b/829a17/t/4acfb588c6
       md: components/quantity_input/quantity_input.md
     figma:
       id: [6fe91b222498e69896fe57161cf8df2a119463d9]
@@ -2259,7 +2275,7 @@ components:
       short: https://r.orange.fr/r/S-ouds-doc-radio-button
       url: https://unified-design-system.orange.com/472794e18/p/90c467-radio-button
       changelog_short: https://r.orange.fr/r/S-ouds-doc-radio-button_changelog
-      changelog_url: https://unified-design-system.orange.com/472794e18/p/90c467-radio-button/b/060fcf/t/93c9a5e706
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/90c467-radio-button/b/060fcf/t/ea42344952
       md: components/radio_button/radio_button.md
     figma:
       id: [5bf03a643607b160de3ca09cc382f8957feebab7]
@@ -2270,26 +2286,27 @@ components:
     web:
       version: "1.4.0"
       short: https://r.orange.fr/r/S-ouds-web-radio-button
-      url: https://web.unified-design-system.orange.com/docs/components/radio-button/
+      url: https://web.unified-design-system.orange.com/orange/docs/components/radio-buttons/#radio-button
     android:
       version: "1.4.0"
       short: https://r.orange.fr/r/S-ouds-android-radio-button
-      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-radio-button-item.html
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-radio-button.html
     ios:
       version: "1.4.0"
       short: https://r.orange.fr/r/S-ouds-ios-radio-button
-      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradiopicker/
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsradio
     flutter:
       version: "1.4.0"
       short: https://r.orange.fr/r/S-ouds-flutter-radio-button
-      url: https://flutter.unified-design-system.orange.com/components_radio_button_ouds_radio_button_item/OudsRadioButtonItem-class.html
+      url: https://flutter.unified-design-system.orange.com/components_radio_button_ouds_radio_button/OudsRadioButton-class.html
   - id: radio-button-item
     name: Radio button item
     category: Control
     family: Radio button
     hub:
-      url: not-available
-      changelog_url: not-available
+      url: https://unified-design-system.orange.com/472794e18/p/31f999-radio-button-item
+      changelog_short: https://r.orange.fr/r/S-ouds-doc-radio-button-item_changelog
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/31f999-radio-button-item/b/3022c8/t/37895e4b2c
       md: components/radio-button-item/radio-button-item.md
     figma:
       id: [75ad0e109874c9c0a88ba1628ab5ab2d0a2d741c]
@@ -2392,7 +2409,8 @@ components:
       url: https://web.unified-design-system.orange.com/orange/docs/components/skeleton/
     android:
       version: "1.0.0"
-      url: not-available
+      short: https://r.orange.fr/r/S-ouds-android-skeleton
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-skeleton.html
     ios:
       version: "1.0.0"
       short: https://r.orange.fr/r/S-ouds-ios-skeleton
@@ -2560,7 +2578,7 @@ components:
       short: https://r.orange.fr/r/S-ouds-doc-switch
       url: https://unified-design-system.orange.com/472794e18/p/18acc0-switch
       changelog_short: https://r.orange.fr/r/S-ouds-doc-switch_changelog
-      changelog_url: https://unified-design-system.orange.com/472794e18/p/18acc0-switch/b/983d41/t/3337162b85
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/18acc0-switch/b/983d41/t/676b354395
       md: components/switch/switch.md
     figma:
       id: [2ee7abc83c95b75ebac37cb0c31d440becb18715]
@@ -2571,26 +2589,27 @@ components:
     web:
       version: "1.5.0"
       short: https://r.orange.fr/r/S-ouds-web-switch
-      url: https://web.unified-design-system.orange.com/docs/components/switch/
+      url: https://web.unified-design-system.orange.com/orange/docs/components/switches/#switch
     android:
       version: "1.5.0"
       short: https://r.orange.fr/r/S-ouds-android-switch
-      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-switch-item.html
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-switch.html
     ios:
       version: "1.5.0"
       short: https://r.orange.fr/r/S-ouds-ios-switch
-      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitchitem/
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsswitch
     flutter:
       version: "1.5.0"
       short: https://r.orange.fr/r/S-ouds-flutter-switch
-      url: https://flutter.unified-design-system.orange.com/components_switch_ouds_switch_item/OudsSwitchButtonItem-class.html
+      url: https://flutter.unified-design-system.orange.com/components_switch_ouds_switch/OudsSwitch-class.html
   - id: switch-item
     name: Switch item
     category: Control
     family: Switch
     hub:
-      url: not-available
-      changelog_url: not-available
+      short: https://r.orange.fr/r/S-ouds-doc-switch-item
+      url: https://unified-design-system.orange.com/472794e18/p/0325c6-switch-item
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/0325c6-switch-item/b/004968/t/69308bf939
       md: components/switch-item/switch-item.md
     figma:
       id: [f4b5f4559a798e651bda21eb96816fbc93caed11]
@@ -2614,30 +2633,6 @@ components:
       version: "1.5.0"
       short: https://r.orange.fr/r/S-ouds-flutter-switch-item
       url: https://flutter.unified-design-system.orange.com/components_switch_ouds_switch_item/OudsSwitchButtonItem-class.html
-  - id: tabs
-    name: Tabs
-    family: Tabs
-    hub:
-      url: not-available
-      changelog_url: not-available
-      md: not-available
-    figma:
-      id: [fd68dec05a41b962afd5fcc718c525630e428e14]
-      status: WIP
-      version: "0.1.0"
-      url: not-available
-    web:
-      version: not-available
-      url: not-available
-    android:
-      version: not-available
-      url: not-available
-    ios:
-      version: not-available
-      url: not-available
-    flutter:
-      version: not-available
-      url: not-available
   - id: tag
     name: Tag
     category: Indicator
@@ -2923,6 +2918,15 @@ components:
       url: https://flutter.unified-design-system.orange.com/components_typography_ouds_label_text/OudsLabelText-class.html
 
 # Changelog
+# 2.2.0 — 2026-12-09 — Short links from Ben (each checked: it redirects to the URL written): Line tabs and Contained tabs (OUDS
+#   Hub page and changelog, Figma), Skeleton Android, Action card Android, Card Android, Alert banner iOS. Record "Tabs"
+#   (WIP 0.1.0, the planned name replaced by Line tabs and Contained tabs on 2026-12-06) removed (Ben).
+#   Every short link checked against the URL written: changelog_url of Checkbox, Quantity input, Radio button and
+#   Switch (and their Indeterminate records) set to where the short links go (the Design changelog heading of the
+#   page today); url of Checkbox, Radio button and Switch on Web, Android, iOS and Flutter set to where the short
+#   links go (the base component docs, not the item docs). Short links that already existed added: Switch item page,
+#   Checkbox item and Radio button item changelogs; their page URLs added (switch-item changelog_url from the page).
+#   hub.short of Android System navigation bar and the 4 iOS status bar records: the short link of their page.
 # 2.1.1 — 2026-12-06 — component_versions.py refresh: 9 change(s) from the platform pages and the Figma changelogs.
 # 2.1.0 — 2026-12-06 — New records: Line tabs and Contained tabs (Navigation, Tabs; EA 1.0.0 in Figma; hidden OUDS Hub
 #   pages, so no Hub link yet; no short links yet). The Tabs record (WIP 0.1.0) is kept until Ben decides.

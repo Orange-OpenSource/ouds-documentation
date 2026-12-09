@@ -1234,7 +1234,7 @@ Design guidance supporting WCAG 2.1 — 2.2.2 Pause, Stop, Hide, Level A
 |---|---|---|---|
 | Figma | [Static card item component](https://r.orange.fr/r/S-ouds-design-static-card-item) | Live | 1.3.0 |
 | OUDS Web (former Boosted) | [Web dev documentation](https://r.orange.fr/r/S-ouds-web-static-card-item) | Live | 1.2.0 |
-| OUDS Android - Jetpack Compose | Not available yet | Live | 0.1.0 |
+| OUDS Android - Jetpack Compose | Not available yet | Live | 0.3.0 |
 | OUDS iOS - Swift | [iOS dev documentation](https://r.orange.fr/r/S-ouds-ios-static-card-item) | To do | – |
 | OUDS Flutter | [Flutter dev documentation](https://r.orange.fr/r/S-ouds-flutter-static-card-item) | Live | 0.3.0 |
 

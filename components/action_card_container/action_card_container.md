@@ -325,7 +325,7 @@ Unlike the Loading state, Skeleton represents content that has not yet been load
 | Platform | Developer documentation |
 |---|---|
 | OUDS Web | Not available yet |
-| OUDS Android | Not available yet |
+| OUDS Android | [S-ouds-android-action-card](https://r.orange.fr/r/S-ouds-android-action-card) |
 | OUDS iOS | Not available yet |
 | OUDS Flutter | Not available yet |
 
@@ -337,7 +337,7 @@ Unlike the Loading state, Skeleton represents content that has not yet been load
 |---|---|---|---|
 | Figma | [Action card component](https://r.orange.fr/r/S-ouds-design-action-card) | Live | 1.0.0 |
 | OUDS Web (former Boosted) | Not available yet | To do | – |
-| OUDS Android - Jetpack Compose | Not available yet | To do | – |
+| OUDS Android - Jetpack Compose | [Android dev documentation](https://r.orange.fr/r/S-ouds-android-action-card) | Live | 1.0.0 |
 | OUDS iOS - Swift | Not available yet | To do | – |
 | OUDS Flutter | Not available yet | To do | – |
 

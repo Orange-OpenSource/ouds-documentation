@@ -776,17 +776,15 @@ For the three layouts that include an asset (Text + Leading asset, Text + Top as
 
 **`Slot`** Provides a flexible content area allowing designers to insert their own asset and freely define its size.
 
-### ⚠️ Consistency between vector and bitmap assets
-It is strongly recommended to avoid mixing vector assets (Icon) and bitmap assets (Image) within the same Tabs component.  
-Combining different asset rendering types can create visual inconsistencies in terms of proportions, rendering quality and overall appearance. Prefer using a consistent asset type across all tabs within the same component.
-
-&nbsp;
-
-### ⚠️ Consistent asset sizing when using Slot
-When the Slot asset type is used, all slots within the same Tabs component must use the same dimensions.  
-Although Slot allows flexibility in defining asset sizes, maintaining consistent dimensions is mandatory to ensure visual alignment, balanced spacing and overall harmony across the tabs.
-
 <img src="images/line-tabs@asset_type_img.png" alt="line-tabs@asset_type_img" width="433">
+
+> ### ⚠️ Consistency between vector and bitmap assets
+> It is strongly recommended to avoid mixing vector assets (Icon) and bitmap assets (Image) within the same Tabs component.  
+> Combining different asset rendering types can create visual inconsistencies in terms of proportions, rendering quality and overall appearance. Prefer using a consistent asset type across all tabs within the same component.
+
+> ### ⚠️ Consistent asset sizing when using Slot
+> When the Slot asset type is used, all slots within the same Tabs component must use the same dimensions.  
+> Although Slot allows flexibility in defining asset sizes, maintaining consistent dimensions is mandatory to ensure visual alignment, balanced spacing and overall harmony across the tabs.
 
 # Specs
 
@@ -1026,7 +1024,7 @@ Avoid announcing redundant information when the badge or description is already 
 
 | Platform | Resource | Status | Version |
 |---|---|---|---|
-| Figma | Not available yet | Early Access | 1.0.0 |
+| Figma | [Line tabs Design](https://r.orange.fr/r/S-ouds-design-line-tabs) | Early Access | 1.0.0 |
 | OUDS Web (former Boosted) | Not available yet | To do | – |
 | OUDS Android - Jetpack Compose | Not available yet | To do | – |
 | OUDS iOS - Swift | Not available yet | To do | – |

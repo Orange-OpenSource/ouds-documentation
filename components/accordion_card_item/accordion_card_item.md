@@ -1023,7 +1023,7 @@ If an animation conveys essential information, that same information must remain
 
 | Platform | Resource | Status | Version |
 |---|---|---|---|
-| Figma | Design component | Early Access | 1.1.0 |
+| Figma | [Design component](https://r.orange.fr/r/S-ouds-design-accordion-card-item) | Early Access | 1.1.0 |
 | OUDS Web (former Boosted) | Web dev documentation | To do | – |
 | OUDS Android - Jetpack Compose | Android dev documentation | To do | – |
 | OUDS iOS - Swift | iOS dev documentation | To do | – |

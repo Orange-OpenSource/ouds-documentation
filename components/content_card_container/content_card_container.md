@@ -264,7 +264,7 @@ During the Skeleton state, the card must display non-interactive placeholders on
 | Platform | Developer documentation |
 |---|---|
 | OUDS Web | Not available yet |
-| OUDS Android | Not available yet |
+| OUDS Android | [S-ouds-android-content-card](https://r.orange.fr/r/S-ouds-android-content-card) |
 | OUDS iOS | Not available yet |
 | OUDS Flutter | Not available yet |
 
@@ -276,7 +276,7 @@ During the Skeleton state, the card must display non-interactive placeholders on
 |---|---|---|---|
 | Figma | [Card component](https://r.orange.fr/r/S-ouds-design-content-card) | Live | 1.0.0 |
 | OUDS Web (former Boosted) | Not available yet | To do | – |
-| OUDS Android - Jetpack Compose | Not available yet | To do | – |
+| OUDS Android - Jetpack Compose | [Android dev documentation](https://r.orange.fr/r/S-ouds-android-content-card) | Live | 1.0.0 |
 | OUDS iOS - Swift | Not available yet | To do | – |
 | OUDS Flutter | Not available yet | To do | – |
 

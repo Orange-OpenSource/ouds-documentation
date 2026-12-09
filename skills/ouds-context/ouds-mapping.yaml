@@ -15,12 +15,13 @@
 # Comments after figma_ouds_key give the OUDS component name, for reading only.
 
 name: ouds-mapping
-version: 0.10.1
-updated: 2026-12-03
+version: 0.11.0
+updated: 2026-12-09
 status: draft
 source: skills/ouds-doctor/Component-mapping.md v0.2.0 (2026-10-04), converted to YAML
 
 changelog:
+  - "0.11.0 — 2026-12-09 — mapping_refresh.py: 2 new OUDS library component(s) (contained-tabs, line-tabs); 0 row(s) to check; 0 row(s) lost candidates not in the Figma library."
   - "0.10.1 — 2026-12-03 — Header comments point to ouds-components.yaml (replaces Ouds-versions.yaml); no row changed."
   - "0.10.0 — 2026-11-29 — Restored from Component-mapping.md 0.2.1 (Hamza, 2026-11-03; lost in the conversion from 0.2.0), confirmed by Ben: One-i Pagination: Compact, Pagination: Standard and ODS Web Pagination → Navigation button; One-i Text input: Search → Text input (match close)."
   - "0.9.0 — 2026-11-29 — Reviewed by Ben: confirmed (match close) One-i Badge, Button, Navigation bar (iOS), Tab bar (iOS), Tag: Commercial, Heading 1-4, Body 1-2, Caption, ODS Web Tags, ODS Android Backdrop, ODS iOS Navigation Bars and Bars - tab; One-i Divider: 15px → Divider; ODS Android and ODS iOS Banner → Alert banner (was Alert message); One-i FAB (x2) → none; the five tabs rows (One-i Tabs equal / unequal, ODS Web, ODS Android, ODS iOS Segmented Control) → later, Line tabs in review; One-i Icon → Themed icons library (icon list to build); One-i Flag → OUDS Flag (ouds_id flag, same country code, 257 of 257)."
@@ -33,7 +34,7 @@ changelog:
   - "0.2.0 — 2026-10-04 — Component-mapping.md, used by OUDS Doctor."
 
 # ouds-components ids already reviewed against this file (mapping_refresh.py compares with it).
-known_components: [accordion-card-item, accordion-list-item, accordion-qa, action-card-container, alert-banner, alert-message, android-app-bar, android-navigation-bar-horizontal-items, android-navigation-bar-material-2, android-navigation-bar-vertical-items, android-navigation-bar-xr, android-search-bar, android-search-view-full-screen, android-search-view-modal, android-status-bar, android-system-navigation-bar, android-tool-bar, assistant-button, assistant-chat-input, assistant-icon, badge, badge-count, badge-icon, breadcrumb, bubble, bullet-list, button, categorical-tag, chat-input, checkbox, checkbox-item, circular-progress-indicator, content-card-container, divider, expand-button, expand-filter-chip, expand-link, filter-chip, fullscreen-dialog, inline-alert, input-tag, interactive-icon, ios-18-navigation-bar-navigation-bar-ipad-multitasking-compact-size-class, ios-18-navigation-bar-navigation-bar-ipad-regular-size-class, ios-18-navigation-bar-navigation-bar-iphone-compact-size-class, ios-18-system-bar-home-indicator, ios-18-system-bar-status-bar-ipad, ios-18-system-bar-status-bar-iphone, ios-18-tab-bar-tab-bar-ipad, ios-18-tab-bar-tab-bar-iphone-compact-size-class, ios-18-tab-bar-tab-bar-iphone-regular-size-class, ios-26-navigation-bar-toolbar-top-ipad, ios-26-navigation-bar-toolbar-top-iphone, ios-26-navigation-bar-toolbar-top-sheet, ios-26-system-bar-home-indicator, ios-26-system-bar-status-bar-and-menu-bar-ipad, ios-26-system-bar-status-bar-iphone, ios-26-tab-bar-tab-bar-ipad, ios-26-tab-bar-tab-bar-iphone, ios-tool-bar-bottom, linear-progress-indicator, link, modal-backdrop, modal-dialog, navigation-button, navigation-card-item, navigation-list-item, password-input, phone-number-input, pin-code-input, quantity-input, radio-button, radio-button-item, select-input, side-sheet, skeleton, social-button, static-card-item, static-list-item, status-icon, suggestion-chip, switch, switch-item, tabs, tag, text-area, text-input, toast, typography-body, typography-code, typography-display, typography-heading, typography-label]
+known_components: [accordion-card-item, accordion-list-item, accordion-qa, action-card-container, alert-banner, alert-message, android-app-bar, android-navigation-bar-horizontal-items, android-navigation-bar-material-2, android-navigation-bar-vertical-items, android-navigation-bar-xr, android-search-bar, android-search-view-full-screen, android-search-view-modal, android-status-bar, android-system-navigation-bar, android-tool-bar, assistant-button, assistant-chat-input, assistant-icon, badge, badge-count, badge-icon, breadcrumb, bubble, bullet-list, button, categorical-tag, chat-input, checkbox, checkbox-item, circular-progress-indicator, contained-tabs, content-card-container, divider, expand-button, expand-filter-chip, expand-link, filter-chip, fullscreen-dialog, inline-alert, input-tag, interactive-icon, ios-18-navigation-bar-navigation-bar-ipad-multitasking-compact-size-class, ios-18-navigation-bar-navigation-bar-ipad-regular-size-class, ios-18-navigation-bar-navigation-bar-iphone-compact-size-class, ios-18-system-bar-home-indicator, ios-18-system-bar-status-bar-ipad, ios-18-system-bar-status-bar-iphone, ios-18-tab-bar-tab-bar-ipad, ios-18-tab-bar-tab-bar-iphone-compact-size-class, ios-18-tab-bar-tab-bar-iphone-regular-size-class, ios-26-navigation-bar-toolbar-top-ipad, ios-26-navigation-bar-toolbar-top-iphone, ios-26-navigation-bar-toolbar-top-sheet, ios-26-system-bar-home-indicator, ios-26-system-bar-status-bar-and-menu-bar-ipad, ios-26-system-bar-status-bar-iphone, ios-26-tab-bar-tab-bar-ipad, ios-26-tab-bar-tab-bar-iphone, ios-tool-bar-bottom, line-tabs, linear-progress-indicator, link, modal-backdrop, modal-dialog, navigation-button, navigation-card-item, navigation-list-item, password-input, phone-number-input, pin-code-input, quantity-input, radio-button, radio-button-item, select-input, side-sheet, skeleton, social-button, static-card-item, static-list-item, status-icon, suggestion-chip, switch, switch-item, tag, text-area, text-input, toast, typography-body, typography-code, typography-display, typography-heading, typography-label]
 
 libraries:
   one-i:   # One-i
@@ -489,16 +490,18 @@ libraries:
       properties: "Version Left action → Reverse=True? (OUDS Switch item has the switch at the end); Toggled → Selected; Disabled=True → State Disabled"
     - name: "Tabs: Equal distribution"
       figma_source_key: [fbf4abbfa4764d78f96348ee7f0b13ba6f5b0d03]
-      match: later
-      figma_ouds_key: fd68dec05a41b962afd5fcc718c525630e428e14   # Line tabs (in review)
-      ouds_id: tabs
+      match: check
       properties: "Will be Line tabs, justified (OUDS Tabs in review, Ben 2026-11-29)"
+      candidates: [line-tabs, contained-tabs]
+      candidate_links: ["https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/?node-id=130129-84414", "https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/?node-id=130129-86131"]
+      review_note: "Was 'later' on 2026-12-03 (figma_ouds_key = the planned Tabs record, removed 2026-12-09); OUDS component(s) added since: Line tabs, Contained tabs"
     - name: "Tabs: Unequal distribution"
       figma_source_key: [cd9cdbccb2719ebc6d4586602111891f2c5ad3bc]
-      match: later
-      figma_ouds_key: fd68dec05a41b962afd5fcc718c525630e428e14   # Line tabs (in review)
-      ouds_id: tabs
+      match: check
       properties: "Will be Line tabs, start aligned (OUDS Tabs in review, Ben 2026-11-29)"
+      candidates: [line-tabs, contained-tabs]
+      candidate_links: ["https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/?node-id=130129-84414", "https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/?node-id=130129-86131"]
+      review_note: "Was 'later' on 2026-12-03 (figma_ouds_key = the planned Tabs record, removed 2026-12-09); OUDS component(s) added since: Line tabs, Contained tabs"
     - name: "Tag: Status"
       figma_source_key: [f7c1c1c6e533ef6cabbd9762423f365312801942]
       match: close
@@ -837,10 +840,11 @@ libraries:
       properties: "use OUDS space tokens instead"
     - name: "Tabs"
       figma_source_key: [301cf4dfbdb8bcfff848d47bb1130a4e24c53875]
-      match: later
-      figma_ouds_key: fd68dec05a41b962afd5fcc718c525630e428e14   # Line tabs (in review)
-      ouds_id: tabs
+      match: check
       properties: "Will be Line tabs (OUDS Tabs in review, Ben 2026-11-29)"
+      candidates: [line-tabs, contained-tabs]
+      candidate_links: ["https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/?node-id=130129-84414", "https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/?node-id=130129-86131"]
+      review_note: "Was 'later' on 2026-12-03 (figma_ouds_key = the planned Tabs record, removed 2026-12-09); OUDS component(s) added since: Line tabs, Contained tabs"
     - name: "Tags"
       figma_source_key: [0266346ed6f85e952d88ab9ebf06fe6230cb0a11]
       match: close
@@ -981,10 +985,11 @@ libraries:
       properties: "Selected On/Off → True/False"
     - name: "Tabs"
       figma_source_key: [0ec489ff14c34618294bf093617ea6f582aa7632, d05c28ffe1ba2ea38099165570550acdc4d59502]
-      match: later
-      figma_ouds_key: fd68dec05a41b962afd5fcc718c525630e428e14   # Line tabs (in review)
-      ouds_id: tabs
+      match: check
       properties: "Will be Line tabs (OUDS Tabs in review, Ben 2026-11-29)"
+      candidates: [line-tabs, contained-tabs]
+      candidate_links: ["https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/?node-id=130129-84414", "https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/?node-id=130129-86131"]
+      review_note: "Was 'later' on 2026-12-03 (figma_ouds_key = the planned Tabs record, removed 2026-12-09); OUDS component(s) added since: Line tabs, Contained tabs"
     - name: "Text field"
       figma_source_key: [82ce7c7801352eb559b80c0f31e5f866c8b796b7, 96f7b0661e71e0cf4cd316f53628832f68c3ba66, 937a6aca7bed63d9baf5b57258f5a010cf2589ea]
       match: same
@@ -1144,10 +1149,11 @@ libraries:
       ouds_id: linear-progress-indicator
     - name: "Segmented Control / Tabs"
       figma_source_key: [982c1add2e3d8833178571dfa20b83f109550ff6, 2ed17287b4737d284bc9dcc2c58938c39cf5ac16]
-      match: later
-      figma_ouds_key: fd68dec05a41b962afd5fcc718c525630e428e14   # Line tabs (in review)
-      ouds_id: tabs
+      match: check
       properties: "Will be Line tabs (OUDS Tabs in review, Ben 2026-11-29)"
+      candidates: [line-tabs, contained-tabs]
+      candidate_links: ["https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/?node-id=130129-84414", "https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/?node-id=130129-86131"]
+      review_note: "Was 'later' on 2026-12-03 (figma_ouds_key = the planned Tabs record, removed 2026-12-09); OUDS component(s) added since: Line tabs, Contained tabs"
     - name: "Edit / text field"
       figma_source_key: [c5a0b6aeed057773bcbda3438e6967ad5e75c204, 58fe4bc319e07945d56b30bb98c24acc48245f2b]
       match: same

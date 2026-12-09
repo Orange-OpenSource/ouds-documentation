@@ -1546,7 +1546,7 @@ Design guidance supporting WCAG 2.1 — 2.3.1 Three Flashes or Below Threshold, 
 |---|---|---|---|
 | Figma | [Navigation card item component](https://r.orange.fr/r/S-ouds-design-navigation-card-item) | Live | 1.3.0 |
 | OUDS Web (former Boosted) | [Web dev documentation](https://r.orange.fr/r/S-ouds-web-navigation-card-item) | Live | 1.2.0 |
-| OUDS Android - Jetpack Compose | [Android dev documentation](https://r.orange.fr/r/S-ouds-android-navigation-card-item) | Live | 0.1.0 |
+| OUDS Android - Jetpack Compose | [Android dev documentation](https://r.orange.fr/r/S-ouds-android-navigation-card-item) | Live | 0.3.0 |
 | OUDS iOS - Swift | [iOS dev documentation](https://r.orange.fr/r/S-ouds-ios-navigation-card-item) | To do | – |
 | OUDS Flutter | [Flutter dev documentation](https://r.orange.fr/r/S-ouds-flutter-navigation-card-item) | Live | 0.3.0 |
 
