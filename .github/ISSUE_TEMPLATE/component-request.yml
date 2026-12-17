@@ -1,0 +1,107 @@
+name: Component request
+description: Request a new component design using the standard Definition of Read checklist.
+labels:
+  - "🎨 Design"
+  - "💎 new"
+  - "💠 component"
+body:
+  - type: input
+    id: component_name
+    attributes:
+      label: Component name
+      description: Name of the component being requested.
+      placeholder: Page Indicator
+    validations:
+      required: true
+  - type: textarea
+    id: component_description
+    attributes:
+      label: Description
+      description: Optional summary of the component's purpose and expected behavior.
+      placeholder: Describe the component or leave blank.
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        # Component Definition of Read
+        The transition to “ready for dev” must be approved by the developers based on this checklist. If the checklist is incomplete, they may decide to begin development anyway, with full knowledge of the situation.
+        In the following list some highlighted items with ⚠️ have been pain points in the past and should idealy be mandatory. 
+
+        ## Documentation Checklist
+        ### Naming
+        - [ ] Name of the component type 
+        - [ ] Name of the group 
+
+        ### Overview page 
+        - Changelog 
+             - [ ] Designer in charge (i.e. component creator or updater) 
+             - [ ] Version 
+             - [ ] ⚠️ Tokens version 
+        - [ ] Definition (copied from [components definition](https://www.figma.com/board/HyR289DW0RDnENzRq9zpvI/Components-definition-across-documentations?node-id=77-194&p=f&t=iWIglaW0XLuMKuYB-0)) 
+        - [ ] Properties 
+        - [ ] Initial settings 
+        - [ ] Selected status 
+        - [ ] Error status
+        - [ ] Layout (text, text + icon, icon only) 
+        - [ ] Sizes 
+        - [ ] Interactive elements/zones 
+        - [ ] States (enabled, hover, focus, pressed, loading, disabled, skeleton, selected) 
+        - [ ] Alignment 
+        - [ ] Leading/trailing content 
+        - [ ] Component max width 
+        - [ ] Input Status
+        - Multiline and responsiveness 
+             - [ ] Typical spacing between 2 components 
+             - [ ] Inline, stacked examples 
+             - [ ] Component positioning and size in the grid 
+             - [ ] Responsive display (through breakpoints) 
+             - [ ] List example if the component is meant to be used in a list (list item, checkbox, chip, toast...) 
+        - [ ] Rounded corners 
+        - [ ] ⚠️ Rich texts behaviour 
+        - [ ] ⚠️ Slots definition 
+        - [ ] ⚠️ Configurable elements and their default values (ie H2 marker): 
+             - [ ] by component 
+             - [ ] by project 
+             - [ ] ⚠️ by theme/brand 
+        - [ ] ⚠️ RTL example and spec (what should be flipped)
+        - [ ] ⚠️ Incompatibilities between variants, sizes, states, … 
+        - ⚠️ Accessibility:  
+             - [ ] ⚠️ User zoom (global or text) : what grows up and what does not
+             - [ ] ⚠️ Reduced motion 
+             - [ ] ⚠️ Forced colors/high contrast 
+             - [ ] Readability and max width 
+             - [ ] Do not use colors only to pass on information 
+             - [ ] Non decorative elements, hidden labels (a11y annotation and a11y name)
+             - [ ] Interactivity zones (and their sizes) 
+             - [ ] Keyboard focus display and order 
+             - [ ] gesture and shortcut actions
+             - [ ] haptic feedbacks
+             - [ ] Large content Viewer behavior
+        - [ ] ⚠️ Ecodesign: weight of bundle, multiplicity of component versions, ... 
+
+        ### Specifications
+        - [ ] Anatomy 
+        - [ ] Properties
+        - [ ] Layout and spacing Tokens repository 
+        - [ ] Add version of the component in the specs page
+
+        ### Multi-Theme
+        - [ ] Orange light/dark 
+        - [ ] Orange compact light/dark  
+        - [ ] Sosh light/dark 
+        - [ ] Wireframe light/dark 
+        - [ ] Add version of the component in the multi-theme page
+
+        ### Tokens repository page
+        - [ ] Add version of the component in the token repo page
+
+        ### ⚠️ Motion
+        - [ ] Example 
+        - [ ] Description of the animations - not just an example 
+        - [ ] Framework and version, if it is based on an existing framework 
+
+        ### ⚠️ Use cases
+        - [ ] (some examples of typical usage or future use cases) 
+        - [ ] Component - Lamba > Vx.y - date page
+        - [ ] (one page per version of each component)
