@@ -1,18 +1,14 @@
 name: Component request
+title: "Design `Component name`"
 description: Request a new component design using the standard Definition of Read checklist.
 labels:
   - "🎨 Design"
   - "💎 new"
   - "💠 component"
 body:
-  - type: input
-    id: component_name
+  - type: markdown
     attributes:
-      label: Component name
-      description: Name of the component being requested.
-      placeholder: Page Indicator
-    validations:
-      required: true
+      value: "# Context"
   - type: textarea
     id: component_description
     attributes:
