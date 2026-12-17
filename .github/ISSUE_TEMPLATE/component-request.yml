@@ -10,11 +10,11 @@ body:
     attributes:
       value: "# Context"
   - type: textarea
-    id: component_description
+    id: component_definition
     attributes:
-      label: Description
-      description: Optional summary of the component's purpose and expected behavior.
-      placeholder: Describe the component or leave blank.
+      label: Definition
+      description: Optional component definition from the FigJam component definitions board.
+      placeholder: Paste the FigJam definition here, or leave blank.
     validations:
       required: false
   - type: markdown
