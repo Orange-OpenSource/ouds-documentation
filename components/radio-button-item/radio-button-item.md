@@ -328,7 +328,7 @@ Use aria-live to notify screen readers of changes.
 
 | Platform | Resource | Status | Version |
 |---|---|---|---|
-| Figma | [Radio button item component](https://r.orange.fr/r/S-ouds-design-radio-button-item) | Live | 1.4.0 |
+| Figma | [Radio button item component](https://r.orange.fr/r/S-ouds-design-radio-button-item) | Live | 1.5.0 |
 | OUDS Web (former Boosted) | [Web dev documentation](https://r.orange.fr/r/S-ouds-web-radio-button-item) | Live | 1.4.0 |
 | OUDS Android - Jetpack Compose | [Android dev documentation](https://r.orange.fr/r/S-ouds-android-radio-button-item) | Live | 1.4.0 |
 | OUDS iOS - Swift | [iOS dev documentation](https://r.orange.fr/r/S-ouds-ios-radio-button-item) | Live | 1.4.0 |
@@ -338,6 +338,7 @@ Use aria-live to notify screen readers of changes.
 
 | Date | Number | Notes |
 |------|--------|-------|
+| Nov 30, 2026 | 1.5.0 | Component updates:<ul><li>Added a new boolean property “Helper link”, allowing an optional link to be displayed below the Radio button item. The Helper link is hidden by default.</ul>Documentation updates:<ul><li>Added usage and accessibility guidelines for the Helper link.<li>Updated the Rich text guidelines to clarify the use of hyperlinks.<li>Replaced “Helper text” with “Description” in the State descriptions to ensure naming consistency.</ul> |
 | Nov 16, 2026 | - | <ul><li>Documentation update: Radio button item Overview separation<ul><li>Created a dedicated Overview for Radio button item, clarifying its properties, supporting content, layout behavior, and accessibility guidelines.</ul></ul> |
 | Apr 8, 2026 | - | <ul><li>Documentation writing: Rich text</ul> |
 | Mar 16, 2026 | - | <ul><li>Documentation writing:<ul><li>Mandatory field indication<li>Multiline and responsiveness<li>Technical layout adjustments</ul></ul> |

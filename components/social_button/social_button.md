@@ -180,11 +180,8 @@ Work is in progress to deliver this content.
 | OUDS iOS - Swift | iOS dev documentation | To do | – |
 | OUDS Flutter | Flutter dev documentation | To do | – |
 
-|  |  | N/A |  | To do |  | Draft |  |  |  | In progress |  | Early Access |  | Live |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-
 ## Design changelog
 
 | Date | Number | Notes |
 |------|--------|-------|
-| 17 Sep, 2025 | 1.0.0 | **Version 2.7 of the design tokens is required for the development of this update.**<ul><li>Component creation</ul> |
+| Sep 17, 2026 | 1.0.0 | **Version 2.7 of the design tokens is required for the development of this update.**<ul><li>Component creation</ul> |

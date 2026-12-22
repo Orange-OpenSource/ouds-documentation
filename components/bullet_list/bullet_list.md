@@ -200,7 +200,7 @@ The behavior of the text during user zoom in/out must follow a fundamental princ
 
 Use semantic HTML: `<ul>` or `<ol>` with `<li>`.
 
-Avoid additional ARIA roles.  
+Avoid additional ARIA roles.
   
 Add `aria-label` or `aria-labelledby` if the list purpose is not otherwise clear.
 
@@ -212,7 +212,7 @@ Lists are not keyboard operable, unless the list items themselves are operable. 
 
 ## Support screen readers
 
-Ensure that the lists are correctly announced by screen readers. Add explicit labels if necessary `aria-label` or `aria-labelledby` on `<ul>` or `<ol>` if the context is unclear.   
+Ensure that the lists are correctly announced by screen readers. Add explicit labels if necessary `aria-label` or `aria-labelledby` on `<ul>` or `<ol>` if the context is unclear.  
 It is recommend to use a label property in all lists. The label will be announced by the screen reader describing the purpose or content of the list. Even though text preceding the list can introduce the list, screen readers will read both pieces of information in sequential order. When using the label property, the information is embedded into the list announcement supporting the comprehension of the list.
 
 ## Alt text
@@ -242,7 +242,7 @@ Icons or images inside lists should include `alt` text or be marked `aria-hidden
 
 | Platform | Resource | Status | Version |
 |---|---|---|---|
-| Figma | [Bullet list component](https://r.orange.fr/r/S-ouds-design-bullet-list) | Live | 1.1.0 |
+| Figma | [Bullet list component](https://r.orange.fr/r/S-ouds-design-bullet-list) | Live | 1.2.0 |
 | OUDS Web (former Boosted) | [Web dev documentation](https://r.orange.fr/r/S-ouds-web-bullet-list) | Live | 1.1.0 |
 | OUDS Android - Jetpack Compose | [Android dev documentation](https://r.orange.fr/r/S-ouds-android-bullet-list) | Live | 1.1.0 |
 | OUDS iOS - Swift | [iOS dev documentation](https://r.orange.fr/r/S-ouds-ios-bullet-list) | Live | 1.1.0 |
@@ -252,6 +252,7 @@ Icons or images inside lists should include `alt` text or be marked `aria-hidden
 
 | Date | Number | Notes |
 |------|--------|-------|
+| Nov 27, 2026 | 1.2.0 | Component update: Bottom slot<br>Added an optional "Slot (Bottom)" below the Label text to accommodate additional supporting content. Introduced a Text container grouping the Label text and Bottom slot to support vertical content alignment and flexible content composition.<br>Component update: Label strong property<br>Renamed the "Bold" property to "Label strong" to ensure consistency with other OUDS components. No visual changes related to this property rename.<br>Documentation update<br>Updated the Overview and Specifications to reflect the new component architecture, slot usage and spacing customization guidelines. |
 | Apr 21, 2026 | 1.1.0 | <ul><li>Version 2.4 of the design tokens is required for the development of this update.<li>Update: To ensure the viability of RTL mode (and especially the use of Helvetica Neue Arabic), control of the width of the leading containers (bullets, numbers, empty) is no longer handled via the "width" property but via the "min-width" property. The tokens remain unchanged (size-icon-with-body-large/medium-size-medium).</ul> |
 | Mar 16, 2026 | - | <ul><li>Documentation writing: Multiline and responsiveness</ul> |
 | Jan 6, 2026 | - | <ul><li>Documentation writing: Definition update</ul> |

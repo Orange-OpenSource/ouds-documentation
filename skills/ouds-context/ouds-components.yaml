@@ -51,8 +51,8 @@
 #   - Each change: version (major: format, minor: records, patch: values), updated, and a line in the changelog at the end.
 
 name: ouds-components
-version: 2.2.0
-updated: 2026-12-09
+version: 2.2.4
+updated: 2026-12-22
 
 components:
   - id: accordion-card-item
@@ -68,7 +68,7 @@ components:
     figma:
       id: [7fec7f66ad0c7f4dad94149facacb6fdd8b3b629]
       status: EA
-      version: "1.1.0"
+      version: "1.1.1"
       short: https://r.orange.fr/r/S-ouds-design-accordion-card-item
       url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=102249-40798
     web:
@@ -96,7 +96,7 @@ components:
     figma:
       id: [20f527bc8561b29ac1ccb7257ec8f8e92de4f33e]
       status: EA
-      version: "1.1.0"
+      version: "1.1.1"
       short: https://r.orange.fr/r/S-ouds-design-accordion-list-item
       url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=101610-21765
     web:
@@ -124,7 +124,7 @@ components:
     figma:
       id: [7f21f76fb4d10ac1d5b959860fb51f5810acb4b5]
       status: EA
-      version: "1.0.0"
+      version: "1.0.1"
       short: https://r.orange.fr/r/S-ouds-design-accordion-qa
       url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=102249-41336
     web:
@@ -163,11 +163,11 @@ components:
       short: https://r.orange.fr/r/S-ouds-android-action-card
       url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-card.html
     ios:
-      version: not-available
-      url: not-available
+      version: "1.0.0"
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsactioncard/
     flutter:
-      version: not-available
-      url: not-available
+      version: "1.0.0"
+      url: https://flutter.unified-design-system.orange.com/components_card_ouds_action_card/OudsActionCard-class.html
   - id: alert-banner
     name: Alert banner
     category: Dialog
@@ -591,8 +591,8 @@ components:
       version: not-available
       url: not-available
     android:
-      version: not-available
-      url: not-available
+      version: "1.0.0"
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-assistant-chat-input.html
     ios:
       version: not-available
       url: not-available
@@ -790,7 +790,7 @@ components:
     figma:
       id: [e904cfb339cb94d7e2ecb113f945f2d2d310a172]
       status: DEV
-      version: "1.1.0"
+      version: "1.2.0"
       short: https://r.orange.fr/r/S-ouds-design-bullet-list
       url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=58210-176725
     web:
@@ -890,8 +890,8 @@ components:
       version: not-available
       url: not-available
     android:
-      version: not-available
-      url: not-available
+      version: "1.0.0"
+      url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-chat-input.html
     ios:
       version: not-available
       url: not-available
@@ -1105,11 +1105,11 @@ components:
       short: https://r.orange.fr/r/S-ouds-android-content-card
       url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-card.html
     ios:
-      version: not-available
-      url: not-available
+      version: "1.0.0"
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscard/
     flutter:
-      version: not-available
-      url: not-available
+      version: "1.0.0"
+      url: https://flutter.unified-design-system.orange.com/components_card_ouds_card/OudsCard-class.html
   - id: divider
     name: Divider
     category: Layout
@@ -2096,7 +2096,7 @@ components:
     figma:
       id: [11a362db1f2d44ad6b1bb28ebbacca089ae7ef23]
       status: DEV
-      version: "1.3.0"
+      version: "1.3.1"
       short: https://r.orange.fr/r/S-ouds-design-navigation-card-item
       url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=99894-80478
     web:
@@ -2108,11 +2108,11 @@ components:
       short: https://r.orange.fr/r/S-ouds-android-navigation-card-item
       url: https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-card-item.html
     ios:
-      version: not-available
+      version: "1.2.0"
       short: https://r.orange.fr/r/S-ouds-ios-navigation-card-item
-      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsactionlistitem/
+      url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsnavigationlistitem/
     flutter:
-      version: "0.3.0"
+      version: "0.4.0"
       short: https://r.orange.fr/r/S-ouds-flutter-navigation-card-item
       url: https://flutter.unified-design-system.orange.com/components_list_item_ouds_card_item/OudsCardItem-class.html
   - id: navigation-list-item
@@ -2128,7 +2128,7 @@ components:
     figma:
       id: [a690c5aaaedd054b01239d5366cf1fb0232b019f]
       status: DEV
-      version: "1.3.0"
+      version: "1.3.1"
       short: https://r.orange.fr/r/S-ouds-design-navigation-list-item
       url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=99146-25292
     web:
@@ -2144,7 +2144,7 @@ components:
       short: https://r.orange.fr/r/S-ouds-ios-navigation-list-item
       url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsnavigationlistitem/
     flutter:
-      version: "0.3.0"
+      version: "0.4.0"
       short: https://r.orange.fr/r/S-ouds-flutter-navigation-list-item
       url: https://flutter.unified-design-system.orange.com/components_list_item_ouds_list_item/OudsListItem-class.html
   - id: password-input
@@ -2239,6 +2239,31 @@ components:
       version: "1.4.0"
       short: https://r.orange.fr/r/S-ouds-flutter-pin-code-input
       url: https://flutter.unified-design-system.orange.com/components_pin_code_input_ouds_pin_code_input/OudsPinCodeInput-class.html
+  - id: price
+    name: Price
+    category: Content display
+    family: None
+    hub:
+      url: https://unified-design-system.orange.com/472794e18/p/9558a5-price
+      changelog_url: https://unified-design-system.orange.com/472794e18/p/9558a5-price/b/34f777/t/c4cd6e975d
+      md: components/price/price.md
+    figma:
+      id: [11b5088b60b4fd30f756e68bb774c557a51ac0d7]
+      status: EA
+      version: "1.0.0"
+      url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=130730-26243
+    web:
+      version: not-available
+      url: not-available
+    android:
+      version: not-available
+      url: not-available
+    ios:
+      version: not-available
+      url: not-available
+    flutter:
+      version: not-available
+      url: not-available
   - id: quantity-input
     name: Quantity input
     category: Control
@@ -2311,7 +2336,7 @@ components:
     figma:
       id: [75ad0e109874c9c0a88ba1628ab5ab2d0a2d741c]
       status: LIVE
-      version: "1.4.0"
+      version: "1.5.0"
       short: https://r.orange.fr/r/S-ouds-design-radio-button-item
       url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=127751-7354
     web:
@@ -2461,7 +2486,7 @@ components:
     figma:
       id: [5622f51feead0df6fe3220c7cd6f01c8ddf716ec]
       status: DEV
-      version: "1.3.0"
+      version: "1.3.1"
       short: https://r.orange.fr/r/S-ouds-design-static-card-item
       url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=102380-30944
     web:
@@ -2472,11 +2497,11 @@ components:
       version: "0.3.0"
       url: not-available
     ios:
-      version: not-available
+      version: "1.2.0"
       short: https://r.orange.fr/r/S-ouds-ios-static-card-item
       url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsstaticlistitem/
     flutter:
-      version: "0.3.0"
+      version: "0.4.0"
       short: https://r.orange.fr/r/S-ouds-flutter-static-card-item
       url: https://flutter.unified-design-system.orange.com/components_list_item_ouds_card_item/OudsCardItem-class.html
   - id: static-list-item
@@ -2492,7 +2517,7 @@ components:
     figma:
       id: [900d63347f03bf67a962fdd36bf0e7b47debab6f]
       status: DEV
-      version: "1.3.0"
+      version: "1.3.1"
       short: https://r.orange.fr/r/S-ouds-design-static-list-item
       url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=99894-80379
     web:
@@ -2507,7 +2532,7 @@ components:
       short: https://r.orange.fr/r/S-ouds-ios-static-list-item
       url: https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudsstaticlistitem/
     flutter:
-      version: "0.3.0"
+      version: "0.4.0"
       short: https://r.orange.fr/r/S-ouds-flutter-static-list-item
       url: https://flutter.unified-design-system.orange.com/components_list_item_ouds_list_item/OudsListItem-class.html
   - id: status-icon
@@ -2583,7 +2608,7 @@ components:
     figma:
       id: [2ee7abc83c95b75ebac37cb0c31d440becb18715]
       status: LIVE
-      version: "1.5.0"
+      version: "1.6.0"
       short: https://r.orange.fr/r/S-ouds-design-switch
       url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=54907-94545
     web:
@@ -2614,7 +2639,7 @@ components:
     figma:
       id: [f4b5f4559a798e651bda21eb96816fbc93caed11]
       status: LIVE
-      version: "1.5.0"
+      version: "1.6.0"
       short: https://r.orange.fr/r/S-ouds-design-switch-item
       url: https://www.figma.com/design/QtOWrH1m3RHOAkfyy0XFil/-OUDS-Lib--Components-library?node-id=127751-10651
     web:
@@ -2918,6 +2943,11 @@ components:
       url: https://flutter.unified-design-system.orange.com/components_typography_ouds_label_text/OudsLabelText-class.html
 
 # Changelog
+# 2.2.4 — 2026-12-22 — Ben: iOS Navigation card item 1.2.0 (in the Navigation list item iOS doc) and Static card item 1.2.0 (in the Static list item iOS doc); Flutter 4.0.0 Card and Action card 1.0.0 (release notes; not in the Flutter "Components version" table yet). Dev doc urls added: iOS OUDSCard / OUDSActionCard, Android OudsChatInput / OudsAssistantChatInput, Flutter OudsCard / OudsActionCard. Short links still to create (Ben).
+# 2.2.3 — 2026-12-21 — component_versions.py refresh: 8 change(s) from the platform pages and the Figma changelogs.
+# 2.2.2 — 2026-12-18 — Record "Price" added (Content display, Figma EA 1.0.0, page published by Ben 18/12). Short links
+#   to be made by Ben (S-ouds-doc-price, S-ouds-doc-price_changelog, S-ouds-design-price).
+# 2.2.1 — 2026-12-09 — component_versions.py refresh: 11 change(s) from the platform pages and the Figma changelogs.
 # 2.2.0 — 2026-12-09 — Short links from Ben (each checked: it redirects to the URL written): Line tabs and Contained tabs (OUDS
 #   Hub page and changelog, Figma), Skeleton Android, Action card Android, Card Android, Alert banner iOS. Record "Tabs"
 #   (WIP 0.1.0, the planned name replaced by Line tabs and Contained tabs on 2026-12-06) removed (Ben).

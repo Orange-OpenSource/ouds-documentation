@@ -324,6 +324,7 @@ Use aria-live to notify screen readers of changes.
 
 | Date | Number | Notes |
 |------|--------|-------|
+| Nov 30, 2026 | 2.5.0 | <ul><li>Component updates:<ul><li>Added a new boolean property “Helper link”, allowing an optional link to be displayed below the Checkbox item. The Helper link is hidden by default.</ul><li>Documentation updates:<ul><li>Updated the Overview and Component Specifications to reflect the new property.<li>Added usage and accessibility guidelines for the Helper link.</ul></ul> |
 | Nov 16, 2026 | - | <ul><li>Documentation update: Checkbox item Overview separation<ul><li>Created a dedicated Overview for Checkbox item, focusing on its properties, supporting content, layout behavior, and accessibility guidelines.</ul></ul> |
 | Apr 8, 2026 | - | <ul><li>Documentation writing: Rich text</ul> |
 | Mar 16, 2026 | - | <ul><li>Documentation writing:<ul><li>Mandatory field indication<li>Multiline and responsiveness<li>Technical layout adjustments</ul></ul> |

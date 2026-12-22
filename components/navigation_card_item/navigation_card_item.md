@@ -1544,16 +1544,17 @@ Design guidance supporting WCAG 2.1 — 2.3.1 Three Flashes or Below Threshold, 
 
 | Platform | Resource | Status | Version |
 |---|---|---|---|
-| Figma | [Navigation card item component](https://r.orange.fr/r/S-ouds-design-navigation-card-item) | Live | 1.3.0 |
+| Figma | [Navigation card item component](https://r.orange.fr/r/S-ouds-design-navigation-card-item) | Live | 1.3.1 |
 | OUDS Web (former Boosted) | [Web dev documentation](https://r.orange.fr/r/S-ouds-web-navigation-card-item) | Live | 1.2.0 |
 | OUDS Android - Jetpack Compose | [Android dev documentation](https://r.orange.fr/r/S-ouds-android-navigation-card-item) | Live | 0.3.0 |
-| OUDS iOS - Swift | [iOS dev documentation](https://r.orange.fr/r/S-ouds-ios-navigation-card-item) | To do | – |
-| OUDS Flutter | [Flutter dev documentation](https://r.orange.fr/r/S-ouds-flutter-navigation-card-item) | Live | 0.3.0 |
+| OUDS iOS - Swift | [iOS dev documentation](https://r.orange.fr/r/S-ouds-ios-navigation-card-item) | Live | 1.2.0 |
+| OUDS Flutter | [Flutter dev documentation](https://r.orange.fr/r/S-ouds-flutter-navigation-card-item) | Live | 0.4.0 |
 
 ## Design changelog
 
 | Date | Number | Notes |
 |------|--------|-------|
+| Nov 23, 2026 | 1.3.1 | Component update: Label strong property<br>Renamed the "Label bold" property to "Label strong" for Small text containers and the "Label type" value from "Bold" to "Strong" for Default text containers.<br>Updated the component documentation accordingly. No visual changes.<br>Bug fix: Disabled Helper text color<br>Updated the Disabled Helper text to use color/content-disabled instead of color/action/disabled through the shared nested component. |
 | Nov 10, 2026 | - | <ul><li>Documentation update: Slot spacing customization<ul><li>Added guidelines clarifying that slot padding is customizable using semantic spacing tokens, without affecting mandatory component spacing or navigation behavior.</ul><li>Documentation update: Rich text colour customization<ul><li>Clarified that all OUDS color/content tokens can be used within the Text container, provided their semantic meaning and accessibility contrast requirements are respected.</ul></ul> |
 | Nov 2, 2026 | 1.3.0 | <ul><li>For the nested components “Avatar” and “Icon”, remove the control/list-item/color/badge-safety-area token.<br>The token is replaced with a core-team-specific token (ouds/color/bg-selection), allowing designers to manage visual rendering more precisely in Figma based on the backgrounds used.</ul> |
 | Sep 3, 2026 | 1.2.0 | <ul><li>Removal of the “Video” variant in leading and trailing positions.<li>Removal of the “Divider flexibility” parameter when “Outlined=True”.<li>For the nested “Image” component, addition of a new boolean variant, “Animated=True/False”, allowing the use of animated images in GIF or WEBP formats.</ul>**Bug fix**<ul><li>The “Icon”, “Image”, and “Avatar” assets in the trailing position of the “Size: Small” / “Alignment: Top alignment” variants no longer offer “Medium/Large” sizes.<li>Updated size tokens applied to “Icon” assets:<ul><li>Size “Small”: size/icon/with-label/large/size-small<li>Size “Medium”: size/icon/with-label/large/size-medium<li>Size “Large”: size/icon/with-label/large/size-xlarge</ul><li>Flag sizes have been updated for the “Small” and “Default” variants:<ul><li>Removal of the height token: list-item/size/flag/height<li>To replace it with the width tokens:<ul><li>Size “Small”: ouds/control/list-item/size/asset/small<li>Size “Medium”: ouds/control/list-item/size/asset/medium</ul></ul></ul> |

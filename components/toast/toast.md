@@ -675,4 +675,4 @@ Design guidance supporting motion and cognitive accessibility
 | Date | Number | Notes |
 |------|--------|-------|
 | Sep 1, 2026 | - | <ul><li>Documentation writing: Motion & Animation accessibility rules.</ul> |
-| Aug 7, 2026 | 1.0.0 | **Version 2.7 of the design tokens is required for the development of this update.**<ul><li>Component creation</ul> |
+| Jul 31, 2026 | 1.0.0 | **Version 2.7 of the design tokens is required for the development of this update.**<ul><li>Component creation</ul> |

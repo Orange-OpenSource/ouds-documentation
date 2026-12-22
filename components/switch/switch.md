@@ -181,7 +181,7 @@ When Reduced Motion is enabled, use an instantaneous state transition. The Switc
 
 | Platform | Resource | Status | Version |
 |---|---|---|---|
-| Figma | [Switch component](https://r.orange.fr/r/S-ouds-design-switch) | Live | 1.5.0 |
+| Figma | [Switch component](https://r.orange.fr/r/S-ouds-design-switch) | Live | 1.6.0 |
 | OUDS Web (former Boosted) | [Web dev documentation](https://r.orange.fr/r/S-ouds-web-switch) | Live | 1.5.0 |
 | OUDS Android - Jetpack Compose | [Android dev documentation](https://r.orange.fr/r/S-ouds-android-switch) | Live | 1.5.0 |
 | OUDS iOS - Swift | [iOS dev documentation](https://r.orange.fr/r/S-ouds-ios-switch) | Live | 1.5.0 |
@@ -191,6 +191,7 @@ When Reduced Motion is enabled, use an instantaneous state transition. The Switc
 
 | Date | Number | Notes |
 |------|--------|-------|
+| Nov 30, 2026 | 1.6.0 | **Version 2.10 of the design tokens is required for the development of this update.**<br>Design token updates:<ul><li>Merged the Cursor width and height tokens in the .Switch.indicator component.<li>The following tokens have been renamed:<li>ouds-control-switch-size-width-cursor-selected → ouds-control-switch-size-cursor-selected<li>ouds-control-switch-size-width-cursor-unselected → ouds-control-switch-size-cursor-unselected</ul>The following tokens have been deprecated:<ul><li>ouds-control-switch-size-height-cursor-selected<li>ouds-control-switch-size-height-cursor-unselected</ul>The shared size tokens are now used for both the width and height of the Cursor. Token values remain unchanged. |
 | Nov 16, 2026 | - | <ul><li>Documentation update: Switch Overview separation<ul><li>Created a dedicated Overview for the standalone Switch component, clarifying its properties, states, selection behavior, and accessibility requirements.</ul></ul> |
 | Sep 1, 2026 | - | <ul><li>Documentation writing: Motion & Animation accessibility rules.</ul> |
 | Apr 8, 2026 | - | <ul><li>Documentation writing: Rich text</ul> |

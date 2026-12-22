@@ -1162,16 +1162,17 @@ Design guidance supporting motion and cognitive accessibility
 
 | Platform | Resource | Status | Version |
 |---|---|---|---|
-| Figma | [Static list item component](https://r.orange.fr/r/S-ouds-design-static-list-item) | Live | 1.3.0 |
+| Figma | [Static list item component](https://r.orange.fr/r/S-ouds-design-static-list-item) | Live | 1.3.1 |
 | OUDS Web (former Boosted) | [Web dev documentation](https://r.orange.fr/r/S-ouds-web-static-list-item) | Live | 1.2.0 |
 | OUDS Android - Jetpack Compose | Not available yet | Live | 0.3.0 |
 | OUDS iOS - Swift | [iOS dev documentation](https://r.orange.fr/r/S-ouds-ios-static-list-item) | Live | 1.2.0 |
-| OUDS Flutter | [Flutter dev documentation](https://r.orange.fr/r/S-ouds-flutter-static-list-item) | Live | 0.3.0 |
+| OUDS Flutter | [Flutter dev documentation](https://r.orange.fr/r/S-ouds-flutter-static-list-item) | Live | 0.4.0 |
 
 ## Design changelog
 
 | Date | Number | Notes |
 |------|--------|-------|
+| Nov 23, 2026 | 1.3.1 | Component update: Label strong property<br>Renamed the "Label bold" property to "Label strong" for Small text containers and the "Label type" value from "Bold" to "Strong" for Default text containers.<br>Updated the component documentation accordingly. No visual changes.<br>Bug fix: Disabled text color tokens<br>Replaced the incorrect color/action/disabled token with color/content-disabled for the Trailing text in the Disabled state. |
 | Nov 10, 2026 | - | <ul><li>Documentation update: Slot spacing customization<ul><li>Added guidelines for customizing padding within the Below text and Bottom slots using semantic spacing tokens, while preserving mandatory spacing outside the slots.</ul><li>Documentation update: Rich text colour customization<ul><li>Clarified that all OUDS color/content tokens can be used within the Text container, provided their semantic meaning and accessibility contrast requirements are respected.</ul><li>Documentation update: Multiline and responsiveness<ul><li>Refined guidelines for multiline content, max-width and user zoom to clarify text wrapping, content alignment and readability across different screen sizes.</ul></ul> |
 | Nov 2, 2026 | 1.3.0 | <ul><li>For the nested components “Avatar” and “Icon”, remove the control/list-item/color/badge-safety-area token.<br>The token is replaced with a core-team-specific token (ouds/color/bg-selection), allowing designers to manage visual rendering more precisely in Figma based on the backgrounds used.</ul> |
 | Sep 3, 2026 | 1.2.0 | <ul><li>Removal of the “Video” variant in leading and trailing positions.<li>For the nested “Image” component, addition of a new boolean variant, “Animated=True/False”, allowing the use of animated images in GIF or WEBP formats.</ul>**Bug fix**<ul><li>The “Icon”, “Image”, and “Avatar” assets in the trailing position of the “Size: Small” / “Alignment: Top alignment” variants no longer offer “Medium/Large” sizes.<li>Updated size tokens applied to “Icon” assets:<ul><li>Size “Small”: size/icon/with-label/large/size-small<li>Size “Medium”: size/icon/with-label/large/size-medium<li>Size “Large”: size/icon/with-label/large/size-xlarge</ul><li>Flag sizes have been updated for the “Small” and “Default” variants:<ul><li>Removal of the height token: list-item/size/flag/height<li>To replace it with the width tokens:<ul><li>Size “Small”: ouds/control/list-item/size/asset/small<li>Size “Medium”: ouds/control/list-item/size/asset/medium</ul></ul></ul> |

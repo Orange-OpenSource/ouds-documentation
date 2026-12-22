@@ -202,7 +202,7 @@ Suggestion chips announce two key pieces of information:
 
 | Platform | Resource | Status | Version |
 |---|---|---|---|
-| Figma | [Chips component](https://r.orange.fr/r/S-ouds-design-expand-filter-chip) | Live | 1.5.0 |
+| Figma | [Chips component](https://r.orange.fr/r/S-ouds-design-expand-filter-chip) | Early Access | 1.5.0 |
 | OUDS Web (former Boosted) | Web dev documentation | To do | – |
 | OUDS Android - Jetpack Compose | Android dev documentation | To do | – |
 | OUDS iOS - Swift | iOS dev documentation | To do | – |

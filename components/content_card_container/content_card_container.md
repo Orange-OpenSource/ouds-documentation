@@ -215,8 +215,7 @@ Use case: The card contains two links, "Check device compatibility" and "Learn h
 
 <!-- zh-row -->
 
-**`Enabled`** The card displays its content normally. Interactive elements within the slot remain independently accessible and retain their own
-interaction states.
+**`Enabled`** The card displays its content normally. Interactive elements within the slot remain independently accessible and retain their own interaction states.
 
 The card can be displayed on different predefined OUDS background surfaces according to its layout context. The background context must remain consistent when switching between card states. Interactive elements placed within the slot retain their own states independently of the container.
 
@@ -265,8 +264,8 @@ During the Skeleton state, the card must display non-interactive placeholders on
 |---|---|
 | OUDS Web | Not available yet |
 | OUDS Android | [S-ouds-android-content-card](https://r.orange.fr/r/S-ouds-android-content-card) |
-| OUDS iOS | Not available yet |
-| OUDS Flutter | Not available yet |
+| OUDS iOS | [iOS dev documentation](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscard/) |
+| OUDS Flutter | [Flutter dev documentation](https://flutter.unified-design-system.orange.com/components_card_ouds_card/OudsCard-class.html) |
 
 # Changelog
 
@@ -277,8 +276,8 @@ During the Skeleton state, the card must display non-interactive placeholders on
 | Figma | [Card component](https://r.orange.fr/r/S-ouds-design-content-card) | Live | 1.0.0 |
 | OUDS Web (former Boosted) | Not available yet | To do | – |
 | OUDS Android - Jetpack Compose | [Android dev documentation](https://r.orange.fr/r/S-ouds-android-content-card) | Live | 1.0.0 |
-| OUDS iOS - Swift | Not available yet | To do | – |
-| OUDS Flutter | Not available yet | To do | – |
+| OUDS iOS - Swift | [iOS dev documentation](https://ios.unified-design-system.orange.com/documentation/oudscomponents/oudscard/) | Live | 1.0.0 |
+| OUDS Flutter | [Flutter dev documentation](https://flutter.unified-design-system.orange.com/components_card_ouds_card/OudsCard-class.html) | Live | 1.0.0 |
 
 ## Design changelog
 

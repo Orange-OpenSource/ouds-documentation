@@ -320,7 +320,7 @@ Ensure the switch responds quickly to interactions to avoid confusion.
 
 | Platform | Resource | Status | Version |
 |---|---|---|---|
-| Figma | [Switch item component](https://r.orange.fr/r/S-ouds-design-switch-item) | Live | 1.5.0 |
+| Figma | [Switch item component](https://r.orange.fr/r/S-ouds-design-switch-item) | Live | 1.6.0 |
 | OUDS Web (former Boosted) | [Web dev documentation](https://r.orange.fr/r/S-ouds-web-switch-item) | Live | 1.5.0 |
 | OUDS Android - Jetpack Compose | [Android dev documentation](https://r.orange.fr/r/S-ouds-android-switch-item) | Live | 1.5.0 |
 | OUDS iOS - Swift | [iOS dev documentation](https://r.orange.fr/r/S-ouds-ios-switch-item) | Live | 1.5.0 |
@@ -330,6 +330,7 @@ Ensure the switch responds quickly to interactions to avoid confusion.
 
 | Date | Number | Notes |
 |------|--------|-------|
+| Nov 30, 2026 | 1.6.0 | **Version 2.10 of the design tokens is required for the development of this update.**<br>Component updates:<ul><li>Added a new boolean property “Helper link”, allowing an optional link to be displayed below the Switch item. The Helper link is hidden by default.</ul>Design token updates:<ul><li>Merged the Cursor width and height tokens in the .Switch.indicator component.<li>The following tokens have been renamed:<li>ouds-control-switch-size-width-cursor-selected → ouds-control-switch-size-cursor-selected<li>ouds-control-switch-size-width-cursor-unselected → ouds-control-switch-size-cursor-unselected</ul>The following tokens have been deprecated:<ul><li>ouds-control-switch-size-height-cursor-selected<li>ouds-control-switch-size-height-cursor-unselected</ul>The shared size tokens are now used for both the width and height of the Cursor. Token values remain unchanged.<br>Documentation updates:<ul><li>Updated the Overview and Component Specifications.<li>Added usage and accessibility guidelines for the Helper link.</ul> |
 | Nov 16, 2026 | - | <ul><li>Documentation update: Switch item Overview separation<ul><li>Created a dedicated Overview for Switch item, focusing on its properties, supporting content, layout behavior, and accessibility guidelines.</ul></ul> |
 | Sep 1, 2026 | - | <ul><li>Documentation writing: Motion & Animation accessibility rules.</ul> |
 | Apr 8, 2026 | - | <ul><li>Documentation writing: Rich text</ul> |

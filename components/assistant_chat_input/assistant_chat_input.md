@@ -401,7 +401,7 @@ Work is in progress to deliver this content.
 | Platform | Developer documentation |
 |---|---|
 | OUDS Web | Not available yet |
-| OUDS Android | Not available yet |
+| OUDS Android | [Android dev documentation](https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-assistant-chat-input.html) |
 | OUDS iOS | Not available yet |
 | OUDS Flutter | Not available yet |
 
@@ -413,7 +413,7 @@ Work is in progress to deliver this content.
 |---|---|---|---|
 | Figma | [Assistant chat input component](https://r.orange.fr/r/S-ouds-design-assistant-chat-input) | Early Access | 1.0.0 |
 | OUDS Web (former Boosted) | Not available yet | To do | – |
-| OUDS Android - Jetpack Compose | Not available yet | To do | – |
+| OUDS Android - Jetpack Compose | [Android dev documentation](https://android.unified-design-system.orange.com/core/com.orange.ouds.core.component/-ouds-assistant-chat-input.html) | Live | 1.0.0 |
 | OUDS iOS - Swift | Not available yet | To do | – |
 | OUDS Flutter | Not available yet | To do | – |
 
