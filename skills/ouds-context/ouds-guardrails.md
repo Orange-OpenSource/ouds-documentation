@@ -1,6 +1,6 @@
 ---
 name: ouds-guardrails
-description: Rules every OUDS skill and AI tool follows: exactness, tokens, code, links, language, destructive actions.
+description: Rules every OUDS skill and AI tool follows - exactness, tokens, code, links, language, destructive actions.
 version: 0.4.0
 updated: 2026-12-03
 status: draft
